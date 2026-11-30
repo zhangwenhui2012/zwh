@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-11-30T19:49:44.358166+00:00",
-  "updated_at_display": "2026-11-30 19:49 UTC",
+  "updated_at": "2026-11-30T20:00:46.118603+00:00",
+  "updated_at_display": "2026-11-30 20:00 UTC",
   "quotes": [
     {
       "symbol": "NVDA",
-      "price": 150.98,
+      "price": 150.92,
       "prev_close": 150.49000549316406,
       "high_52w": 243.37,
       "currency": "USD",
       "yahoo_name": "NVIDIA Corporation",
       "exchange": "NasdaqGS",
-      "day_change_pct": 0.3255993680312445,
-      "drawdown_pct": 37.96277273287587,
+      "day_change_pct": 0.2857296106986037,
+      "drawdown_pct": 37.98742655216338,
       "name": "NVIDIA",
       "news": [
         {
@@ -42,14 +42,14 @@
     },
     {
       "symbol": "META",
-      "price": 632.315,
+      "price": 632.96,
       "prev_close": 628.9600219726562,
       "high_52w": 779.8200073242188,
       "currency": "USD",
       "yahoo_name": "Meta Platforms, Inc.",
       "exchange": "NasdaqGS",
-      "day_change_pct": 0.5334167371753337,
-      "drawdown_pct": 18.91526325803691,
+      "day_change_pct": 0.6359669752615348,
+      "drawdown_pct": 18.83255186387646,
       "name": "Meta Platforms",
       "news": [
         {
@@ -80,14 +80,14 @@
     },
     {
       "symbol": "AVGO",
-      "price": 326.675,
+      "price": 327.06,
       "prev_close": 312.3399963378906,
       "high_52w": 495.0,
       "currency": "USD",
       "yahoo_name": "Broadcom Inc.",
       "exchange": "NasdaqGS",
-      "day_change_pct": 4.58955107580962,
-      "drawdown_pct": 34.005050505050505,
+      "day_change_pct": 4.712814187967532,
+      "drawdown_pct": 33.92727272727273,
       "name": "Broadcom",
       "news": [
         {
@@ -118,14 +118,14 @@
     },
     {
       "symbol": "AMD",
-      "price": 431.7,
+      "price": 431.72,
       "prev_close": 424.5400085449219,
       "high_52w": 658.52001953125,
       "currency": "USD",
       "yahoo_name": "Advanced Micro Devices, Inc.",
       "exchange": "NasdaqGS",
-      "day_change_pct": 1.6865292577767717,
-      "drawdown_pct": 34.443906457499324,
+      "day_change_pct": 1.6912402389793648,
+      "drawdown_pct": 34.440869344062094,
       "name": "AMD",
       "news": [
         {
@@ -156,52 +156,52 @@
     },
     {
       "symbol": "RKLB",
-      "price": 54.7,
+      "price": 54.86,
       "prev_close": 50.880001068115234,
       "high_52w": 151.0,
       "currency": "USD",
       "yahoo_name": "Rocket Lab Corporation",
       "exchange": "NasdaqGS",
-      "day_change_pct": 7.507859378325824,
-      "drawdown_pct": 63.77483443708609,
+      "day_change_pct": 7.822324780529328,
+      "drawdown_pct": 63.66887417218543,
       "name": "Rocket Lab",
       "news": [
+        {
+          "title": "Rocket Lab's Selloff Is Hiding Something Much Bigger (NASDAQ:RKLB) - Seeking Alpha",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQS01VLUhhQ2JIZ0FwaVJjZnJsVW9ra1ZFdWIzTDc2Z2pjME1DSzBtNTZjVGdydnZPZHJTUmhvbkxRMHBsNVdqX2ZZYVZfeXFZdlFiN3pEM3YwcXdNQVV0QUlmdnpIaXR5NG9TWU1taHlxUkRkNTcyckZyREZHbjF0WGxQcmVMNk1SWHhzZGVpZHQwZw?oc=5",
+          "pub": "Mon, 30 Nov 2026 12:59:47 GMT",
+          "source": "Seeking Alpha"
+        },
+        {
+          "title": "Firefly Aerospace vs. Rocket Lab: Which Space Infrastructure Stock Is a Better Buy for 2027? - The Motley Fool",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQd2djTDBxdmh1SWJEMkNaNE9jTTVwdXp1bTlrUy1leXBPcEx4TGJQNnhLQmdMblp1cjdGa19ZdWZ1U1g5MGc3alBvT2czNy1NNE5McnNvSm9Ea3htWDJLQ01ObElMdXhlSzQwaW1SaGpJUHpsNUZUYktETHpXdWl6MTc1LWxXcDhOajhMWEpNdm0teXVCZHpwVGhsU3R1b1hxRm0xT01YNS1STEFDZWtCUGVrRV9hUWFEdkFPWkJpNW1LVEUycm5vZUFKN0FJcnZCOVI5ZGhnaFNkZw?oc=5",
+          "pub": "Sat, 28 Nov 2026 15:42:01 GMT",
+          "source": "The Motley Fool"
+        },
+        {
+          "title": "Why Is Rocket Lab Stock Rising Today? - Benzinga",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcFdOX25XaS1lQnFMajBNanlRR3h4TXJHVndHZ0Rwa0NLV09WZ0FveHZuaWRtWXRMM0xXUW1jcVJfek5SbWxkb3RsdEFTRlVKRlFHYTB1N3I1cEVRb202a1BpdTVteDExeUp1cS1FdzY3NUlTWVBmOE5UWTlScnhLM1pKc3Iwb1hJYkR0Mi1ZVnRETGM4T3BjNzhieFlPZw?oc=5",
+          "pub": "Fri, 27 Nov 2026 13:07:46 GMT",
+          "source": "Benzinga"
+        },
         {
           "title": "Rocket Lab Stock: The Roller-Coaster Month Is Getting Worse With Neutron Delayed - Barchart.com",
           "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdW5vQU5seEpJZWY5S3JOQ1N1N2ViMVQ4WWNwVmtzYlB3b0toUS1SbTR3alpHSEdpYW90WXZVNnZscWEyM2dfRHkyVXFiRG90RWMwQ1I2SGtVNUVKZkpuaU1hR0dDWGxzOUZvRnhZa2JubW9JOS12djhSRk9VdmpGbVp4RjAxNDVTUGJYTk5VeEdLRlZHYlcydDVsd01PcF9kQmhjRXBPT1ZVVkhvOEVwdVNxQkhUTUxxQ20weDRhajg?oc=5",
           "pub": "Mon, 30 Nov 2026 14:44:07 GMT",
           "source": "Barchart.com"
-        },
-        {
-          "title": "Rocket Lab Plummeted 27% This Year: It Will Double According to This Analyst, Others Close Behind - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMTZ6SWdHWUJGVGlrSU5aVjM2a0VBeE4xQ1VrLUVXcWQ0bUpFRnh0dXJFR2t0MlFEMnU2QnZfOE9TdmwtNi1mSjVta25DM201Q25JXzBCTlZydGx2ZTI4RFpQbmpVUUw2aW4wWU50azN2ZENRazJJdFJhTFFqejhxbTB4SEp3cDNTajFNN2psZ1J3cGdlOEZfVlNnRQ?oc=5",
-          "pub": "Mon, 30 Nov 2026 17:45:01 GMT",
-          "source": "Yahoo Finance"
-        },
-        {
-          "title": "Rocket Lab Stock Jumps. Its Next Big Growth Driver Is Still Waiting in the Wings - TradingView",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPRmVIOWZZdDN6Unc5VXZmaDJINWJhV000dlhobzBuVGkxWVAwUTY1RnRCa0g3VjFLVUwyc0lSWnRNOEhpMWpsam14Uk5nOC0xTHdhZGoyRDFBNy1pOUM0SEFpc05ndmI0NXRMOUUwVXdHRWlfODVDV3VPYjNYYUIxeHlLZmU0NTdRYU1pbzkyUU5vUzN2X3o1cC1ZRy1Hc0lucEV0OFZlQ29PREtOd0tYY2NVdmhuZk5hVU5VeXlPQVNqbFJmdG9ONXlnc0FNeWlkWHVaMmpn?oc=5",
-          "pub": "Mon, 30 Nov 2026 17:35:50 GMT",
-          "source": "TradingView"
-        },
-        {
-          "title": "Could Investing $10,000 in Rocket Lab Make You a Millionaire? - The Motley Fool",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONTBlRlJMNVNDQXgwVWlibTJqZFF1YXhBQUpJRE54UHNJUmRfNjFidjBjY3lWMDFMU25LRUd4WUY0ME5kTDBwTHhIVVVVNVV6ek8yVG02VnJRTnRsVnctc1R5dDVKYmJfY0htTWlFM254OXdiVGFHWVpLb1dmM1NNZEVvOGJCX0hoMlVJUmk2UEhIOTd5OEhIX0R1VHo5S2lveEZkV1UxOFU?oc=5",
-          "pub": "Mon, 30 Nov 2026 12:11:02 GMT",
-          "source": "The Motley Fool"
         }
       ]
     },
     {
       "symbol": "IREN",
-      "price": 15.055,
+      "price": 15.095,
       "prev_close": 13.609999656677246,
       "high_52w": 70.70700073242188,
       "currency": "USD",
       "yahoo_name": "IREN LIMITED",
       "exchange": "NasdaqGS",
-      "day_change_pct": 10.61719603066865,
-      "drawdown_pct": 78.70790749989102,
+      "day_change_pct": 10.911097581065652,
+      "drawdown_pct": 78.65133601533411,
       "name": "IREN",
       "news": [
         {
@@ -287,22 +287,22 @@
           "source": "StockInvest.us"
         },
         {
+          "title": "Invisio (OM:IVSO) - Stock Analysis - Simply Wall St",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE93ZmJFT0Npbm1EaHQ4MUIyRDVyQ3hQUXVBTXM0TElJbTNjc2drSF9FZDdEY05naHo2anVkU19wT0R6WnI5MzBfZ2xuQTlnVWNRWUxFZlZJaWw0ZWthd2dJZ0diYmJ6MGN4cFBSejhrckltdTdkRTNRcw?oc=5",
+          "pub": "Fri, 27 Nov 2026 08:00:00 GMT",
+          "source": "Simply Wall St"
+        },
+        {
           "title": "Invisio (OM:IVSO) Stock May Still Trade At A Discount To Cash Flow - Yahoo Finance",
           "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNUhlR3g0cmtST1VtWTJIcUVEazIydXZLQjZKLUx4M2NjQURSMUZ0MHl3MDNfSEJEeE96bUgtdldXTV96VjJqb25XUXkyMDdTZ2xrRm4yMWlFOXIyREdkSDJCQ2k5dm1GQUxhdmhjLWRvZXhHbWdTVTgwTzNxTkRxbll0QlNLTmlIQm8yYWRjVjcwZzlQ?oc=5",
           "pub": "Sat, 17 Oct 2026 07:00:00 GMT",
           "source": "Yahoo Finance"
         },
         {
-          "title": "INVISIO Q3 2026 Earnings Call Is Live - TradingView",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUFpOOFhpMVpQSVRmcFZ2RWlxX3IyMDhPZ3lMTmRNTzB1RHpza2g0c01mRjJ1dVNZdTJUOFR1ejB4RjZ4RkpVRXFBbVFPNlBQdm85UUwwMmoyeGFCdHdENmJZdUZKVThpOFNONl9teVg2RzcyZzUzLTNIeTJrTER5dnNyRnc2S1B0V0JuTzhQMXdxQXNWSEFMV0c4VkxMTkQyYzdpVFZDQnpjQQ?oc=5",
-          "pub": "Tue, 03 Nov 2026 08:00:00 GMT",
+          "title": "IVSO Forecast — Price Target — Prediction for 2027 - TradingView",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1keUhnMUVzX0VnclVQS3Ywd29Ka1hUdVMzRndVV01Qb2xGYllhOFlfb0IyNEk1Q2VGYWViMkJXSVZDYi1FQWdLRzZqQTFlUnVocmdGRDM5ejdhaF9mQWlhaGVDZ29rZE9hdnNzU0FzVnpPX1pENHlDbl9n?oc=5",
+          "pub": "Thu, 25 Jun 2026 19:04:11 GMT",
           "source": "TradingView"
-        },
-        {
-          "title": "How Investors May Respond To Invisio (OM:IVSO) Stronger Q3 Profitability - Yahoo Finance Singapore",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdG1SazlLa0FTdXZHQ1AyTGVzQ0l1NGhYdTg3b3BGNTVMWGNVTUtLbE91UlRwRndCdXZuUGdsM2x5V3J2VENYZjE0QjFZN001Slk5WWV4OWdxZVhzcUdLakhhYXNBQktFX0JaMWgzdElZSktPR3dabGZoOGNYODVNSkVMV0RGUTVw?oc=5",
-          "pub": "Wed, 04 Nov 2026 08:00:00 GMT",
-          "source": "Yahoo Finance Singapore"
         }
       ]
     },
