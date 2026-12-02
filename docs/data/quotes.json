@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-02T18:00:51.483499+00:00",
-  "updated_at_display": "2026-12-02 18:00 UTC",
+  "updated_at": "2026-12-02T18:30:43.302905+00:00",
+  "updated_at_display": "2026-12-02 18:30 UTC",
   "quotes": [
     {
       "symbol": "NVDA",
-      "price": 152.265,
+      "price": 152.751,
       "prev_close": 156.6699981689453,
       "high_52w": 243.37,
       "currency": "USD",
       "yahoo_name": "NVIDIA Corporation",
       "exchange": "NasdaqGS",
-      "day_change_pct": -2.811641169610017,
-      "drawdown_pct": 37.43477010313515,
+      "day_change_pct": -2.501435000158263,
+      "drawdown_pct": 37.23507416690636,
       "name": "NVIDIA",
       "news": [
         {
@@ -27,29 +27,29 @@
           "source": "Barron's"
         },
         {
-          "title": "Stock market today: Dow, S&P 500, Nasdaq waver as investors mourn Warren Buffett, AI rally stalls - Yahoo Finance",
+          "title": "Stock market today: Dow, S&P 500 rise as investors mourn Warren Buffett, AI rally stalls - Yahoo Finance",
           "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNLWtZNWpreFdIckl4dTlqMV9JZHFmdU1SakJIeExPb3dBNHZoSGNwUUt1ME83Mkkwa0k3Rl93LXVkV0JFeUJjYTVudjQxeWpreE9CWTNyWnBzMWdFNV9pRUVWTG5rU25BRF9aYzYtSlh4Qm1uNTFSLXVEcEVibGp6OS05dmpWc0hqUGZsVHhLUUFVYWRYdE1LbndQUEVvcXhTcC1KNmJnWjlRelA4X3hMbkZzaXljRFBNSjBUSnRNLTJkbEpmak5VYTg2QkU3MlExelktcXltREc0SF9JUzBB?oc=5",
-          "pub": "Wed, 02 Dec 2026 17:33:06 GMT",
+          "pub": "Wed, 02 Dec 2026 18:15:13 GMT",
           "source": "Yahoo Finance"
         },
         {
-          "title": "President Trump Held Up to $58 Million of Nvidia Stock. Now He Has Floated a Government Stake. - The Motley Fool",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOem91QWd1SDB1YmZubUVXa2g2Q1ZRZmVxN1p1eDNZbFJVNGJZak5SdFFTT2lkZzBVZnRQQU9idUxDVmlwSFg0YXpGNW9kbU1vSkdsZWtLUU5JbGJPSjZIRHh6TjNnQS00bU9uOXFwbWpRZDUtZjVROU01OVlKYzFpQW5nSk1HSGYweGltNzIwTktEdXdtMVotbHRibGNkU2ZtTXVLakVPNVZjT20yLVY3SHVQSUNRck9IbUQzZER5eThNVkRudmFsclljcUV6ZTJyUzJr?oc=5",
-          "pub": "Wed, 02 Dec 2026 15:42:02 GMT",
-          "source": "The Motley Fool"
+          "title": "Jensen Huang Loses $4.2 Billion As Nvidia Stock Falls Following Hearing - Forbes",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcTBpMm1HSlMtcHlGdy1ndFV2NUl4RkRGRzNXQWJ6OWZrTXZVSVdXNlgxcFpXVnZ5RGstTXNValNhUXRPSllOcUxvYkNucnk5aGpiNExDc0JzQjBnejBIcjYtdGtDSnRiTEp2RTg5dzJWck82Z1JUUDNSajV5UHg2bGY5cG8ySzRkQUZka2k0ODBURTZ5YlQ3Q3VRLUVqS0J6TnN6dWxuN3Rfa2pqN3VYaXktZXM4eDZfQmxWX2JtZFM5TFE0VjVZdw?oc=5",
+          "pub": "Wed, 02 Dec 2026 18:15:13 GMT",
+          "source": "Forbes"
         }
       ]
     },
     {
       "symbol": "META",
-      "price": 644.68,
+      "price": 644.605,
       "prev_close": 647.969970703125,
       "high_52w": 779.8200073242188,
       "currency": "USD",
       "yahoo_name": "Meta Platforms, Inc.",
       "exchange": "NasdaqGS",
-      "day_change_pct": -0.507735057468024,
-      "drawdown_pct": 17.32964094982919,
+      "day_change_pct": -0.5193096679269853,
+      "drawdown_pct": 17.339258553801326,
       "name": "Meta Platforms",
       "news": [
         {
@@ -80,14 +80,14 @@
     },
     {
       "symbol": "AVGO",
-      "price": 343.04,
+      "price": 342.05,
       "prev_close": 341.8599853515625,
       "high_52w": 495.0,
       "currency": "USD",
       "yahoo_name": "Broadcom Inc.",
       "exchange": "NasdaqGS",
-      "day_change_pct": 0.34517483736039334,
-      "drawdown_pct": 30.698989898989893,
+      "day_change_pct": 0.05558259421385741,
+      "drawdown_pct": 30.8989898989899,
       "name": "Broadcom",
       "news": [
         {
@@ -97,16 +97,16 @@
           "source": "The Motley Fool"
         },
         {
-          "title": "Can the Tech Sector Keep Rallying Without Nvidia Stock? - Barron's",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNQ3k0QW1fWFc5MXNmaWMtMkY5ZVRITVR0X3JsUlhCV0gzUHA1LVIxMXlXS09vRXJRbmhWRzkxT2prcURmekdrQWRJM2Y3bExWaVYtc0tETU4wLVcyUExiUmJIc3JDTzVMZmlrNzVOTHRDTEIxdEhPM3FaLXZWRGV4cU53?oc=5",
-          "pub": "Wed, 02 Dec 2026 16:49:00 GMT",
-          "source": "Barron's"
-        },
-        {
           "title": "Nvidia, Broadcom lead $500B rally as chips get their best start to December in nearly 30 years - Yahoo Finance",
           "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQY3JWTktrMzBiNjdodUVwbm5WTkloUzUzVjk2RUNKQmRidHFGX3VWMUxXaGhzV1J4RXNWWFhtYXE0UklUc1BrWllGSExULVpvckkxVmdKUHFMUDhjX2lua2EwVEN0VjVOLU1OWDVzcEc0VEROZFVIMVVLeVlkUTBfYTV4Y2huMlE5N0RJbVhpYWlOdDJqYTh1cUhjREI0RXhpVHo3aHZiTjhBMzRqYlNCaXBtekNyYzE4NmVGTHNXWllFWEVlUnpxcHVuNnlBVE55TWxwM2tOZDdXWEZEaDVpVmt1MA?oc=5",
           "pub": "Tue, 01 Dec 2026 21:13:20 GMT",
           "source": "Yahoo Finance"
+        },
+        {
+          "title": "Broadcom Steals Spotlight From Nvidia as Morgan Stanley’s Favorite Chip Stock - Barron's",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSFZzNWN4cXNQRm92LUFNdnR1M1BiQWFlS1dYdnVwVXZ5VTJBazhQT040MlhzdFJoZ0JMT2Vfc0pYMHJmVTBUYS1FVTBUTnk4cm1nUkRBUW40WUR4ZzhVR1hGdzlweDZwWHJRX0YzTmRPVVRjQTFGLXRFZ2xLbWVTZ092SEhBMVlmbmNOdG1NOXM?oc=5",
+          "pub": "Mon, 30 Nov 2026 15:16:00 GMT",
+          "source": "Barron's"
         },
         {
           "title": "Broadcom Stock (AVGO) Rises as Top Analysts Say Buy Ahead of Q4 Earnings – Here’s Why - Yahoo Finance",
@@ -118,14 +118,14 @@
     },
     {
       "symbol": "AMD",
-      "price": 462.29,
+      "price": 463.97,
       "prev_close": 463.70001220703125,
       "high_52w": 658.52001953125,
       "currency": "USD",
       "yahoo_name": "Advanced Micro Devices, Inc.",
       "exchange": "NasdaqGS",
-      "day_change_pct": -0.30407853567225956,
-      "drawdown_pct": 29.79864145526375,
+      "day_change_pct": 0.05822466807446061,
+      "drawdown_pct": 29.543523926536846,
       "name": "AMD",
       "news": [
         {
@@ -147,23 +147,23 @@
           "source": "The Motley Fool"
         },
         {
-          "title": "What's Going On With NVIDIA, AMD, Broadcom Stocks Tuesday? - NVIDIA (NASDAQ:NVDA) - Benzinga",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOeEVZdVd2dDVoTFUyZ19TeTh2RTZIcDhoX3BrNWkxajdVYUZVdWs0TnhFSGhCLTBMQ3M4NXNKNnpfWnJFak43MmpHRnZneUJzLWhvYTlvUzNMVFBqQ2t5QlUtSlN6NG9RSVJqM09PZTd3YXF6TVI0VG42b29KSXZEZHZyRndRTGhkUlpYemtGd3RldWxWc3R1ajVXM1VfTW5WSXZVRmFNMkxsekc0d0E?oc=5",
-          "pub": "Tue, 01 Dec 2026 13:13:09 GMT",
-          "source": "Benzinga"
+          "title": "Greg Brockman Says OpenAI’s Model Gave AMD “a Year’s Worth” of Gains in Five Months. That’s a Huge Warning for Nvidia - TIKR.com",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNN3pjV3VySTdvMDVCQU9QWDU2U0JYb3NQQVBwM3hicTFQWEw5Y3d1QWRnTldaeGliOVU2TnJzZ3VRQWlQNTMwUlFNMTRZY19Dam85NFQ2X1VjQmRIMXJQdE1zQmpSNVE0a3pPVDhRQ1JOYWZKc0dUYllyVHI4OUFHNjMyUnk1bk9jeWF6MXBjUFZpUVpadTB3bVdVdFpjMU5UYXlHZTIwV1d6UXVLM2t3ZmhYLUpTd084NFh4dFppbVcxQmU0bTFlX2xrUHRxdXMwTGsw?oc=5",
+          "pub": "Tue, 01 Dec 2026 05:48:44 GMT",
+          "source": "TIKR.com"
         }
       ]
     },
     {
       "symbol": "RKLB",
-      "price": 58.21,
+      "price": 58.47,
       "prev_close": 58.189998626708984,
       "high_52w": 151.0,
       "currency": "USD",
       "yahoo_name": "Rocket Lab Corporation",
       "exchange": "NasdaqGS",
-      "day_change_pct": 0.034372527518562145,
-      "drawdown_pct": 61.45033112582781,
+      "day_change_pct": 0.48118470510239014,
+      "drawdown_pct": 61.27814569536424,
       "name": "Rocket Lab",
       "news": [
         {
@@ -194,14 +194,14 @@
     },
     {
       "symbol": "IREN",
-      "price": 16.31,
+      "price": 16.235,
       "prev_close": 15.779999732971191,
       "high_52w": 70.70700073242188,
       "currency": "USD",
       "yahoo_name": "IREN LIMITED",
       "exchange": "NasdaqGS",
-      "day_change_pct": 3.3586836248254768,
-      "drawdown_pct": 76.9329771719178,
+      "day_change_pct": 2.8833984456800543,
+      "drawdown_pct": 77.03904870546202,
       "name": "IREN",
       "news": [
         {
@@ -234,25 +234,25 @@
       "symbol": "MILDEF.ST",
       "price": 273.0,
       "prev_close": 261.0,
-      "high_52w": 274.8,
+      "high_52w": 274.9,
       "currency": "SEK",
       "yahoo_name": "Mildef Group AB",
       "exchange": "Stockholm",
       "day_change_pct": 4.597701149425287,
-      "drawdown_pct": 0.6550218340611395,
+      "drawdown_pct": 0.6911604219716179,
       "name": "MilDef Group",
       "news": [
+        {
+          "title": "Mildef Group AB (8QA.HM) Latest Stock News & Headlines - Yahoo Finance - Yahoo! Finance Canada",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4xVWl3Q1ZFdjFDT1RIMkFvc0Y5Wkd1YzhWMHhhZ09kdjdHZ1F2RmhodUFHNDVfTXA0T3M4WGxhMVF6OVBtanNTdG1BWlhtUDhoekNuelpiSDRzRWc?oc=5",
+          "pub": "Mon, 30 Nov 2026 04:18:34 GMT",
+          "source": "Yahoo! Finance Canada"
+        },
         {
           "title": "Mildef Group AB (8QA.HM) stock price, news, quote and history - Yahoo Finance UK",
           "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5FcWkyNDlMQmZ3aklUR3ZIY05HQ3RQbXJqdUZLckxZNldIOG5Wcm5yZFFnN2hYaVRPelQwb1JTcXhPTGVSXzFrRTkwVjBsSDZxMXNGdkhBREtjZW1UQTEwakhmSEM?oc=5",
           "pub": "Mon, 30 Nov 2026 05:40:07 GMT",
           "source": "Yahoo Finance UK"
-        },
-        {
-          "title": "Mildef Group AB (8QA.HM) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE93WUJ6a2s2X1A5bUJKYTFoQnhZMF8zQ1FLV1VqaWpiZjVPcFdzVGFISnl5RFU1VEw5U1FaaXloVUZydDhsbEVFc01YWDJlYVZYSkR3Qm1IZ1Y5ZkVoQlhRUUt5SW0?oc=5",
-          "pub": "Fri, 27 Nov 2026 09:19:07 GMT",
-          "source": "Yahoo! Finance Canada"
         },
         {
           "title": "Making Battlefield Tech Fuels an 80% Rally for Swedish Stock - Bloomberg.com",
@@ -261,9 +261,9 @@
           "source": "Bloomberg.com"
         },
         {
-          "title": "Mildef Group AB (8QA.HM) Stock Forum & Discussion - Yahoo Finance - Yahoo! Finance Canada",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9Ya281VFRPMV9FdUVLX0hpWW9vVWRBZVNUd2lKUnJZQ1piaWMwdkhobXN6RWhzd0NBTE9GTnlyQWJlNTBic2tuVUItRzhmM2E2UVZRWkxMLWNlWDdNN3BOUDZ3?oc=5",
-          "pub": "Mon, 30 Nov 2026 04:49:48 GMT",
+          "title": "Mildef Group AB (8QA.HM) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE93WUJ6a2s2X1A5bUJKYTFoQnhZMF8zQ1FLV1VqaWpiZjVPcFdzVGFISnl5RFU1VEw5U1FaaXloVUZydDhsbEVFc01YWDJlYVZYSkR3Qm1IZ1Y5ZkVoQlhRUUt5SW0?oc=5",
+          "pub": "Fri, 27 Nov 2026 09:19:07 GMT",
           "source": "Yahoo! Finance Canada"
         }
       ]
@@ -281,16 +281,16 @@
       "name": "Invisio",
       "news": [
         {
+          "title": "INVISIO Communications AB (SE0001200015.SG) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE90b1NuUXJqbHZtM3JjNEU2RTlQRVZjTklVSFIzZHpTM2tPSDdtSzdYSkppSnV1dUlITk0ybWxJbFMydV9lNmNpbEpQWlZuekg5ZkwwdGh2Vm9laUVrb2htRFE1OFNjNjQ0YjFvUjZTZw?oc=5",
+          "pub": "Wed, 02 Dec 2026 13:01:53 GMT",
+          "source": "Yahoo! Finance Canada"
+        },
+        {
           "title": "Invisio: End of an era as CEO retires, but good conditions for a smooth transition - TradingView",
           "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOQ3pZU090SWhVUW94U3NGRUZ6eTlNYlc5R2ZNeXp5anlQQ2g3TVlKUFRYYTZJZDVrZzlPTXRKYUIwWW00ajY0bE85QzNfNHRBWXJiZnVMQkgtRzVycTJDY0ttX3RBRjR5YlozLUZSXzJwSnI1RjhmbWZEZUh3dU5DTVNRbDQ2QUlRU3MwUFMtTFM2M0Mzckg3S2VfLUFLeEROdG5mOXFMWXJhTTZuanM4X25UeDcwMUJaQTJ5RXJDa2xjN0M1T0lzVXoteDVnRmJTelZrT09Wb2JBQlZ1LVpPLWVjQzV2c0FJSmFGdXpLWHVjdy1zY0szOA?oc=5",
           "pub": "Wed, 02 Dec 2026 11:14:00 GMT",
           "source": "TradingView"
-        },
-        {
-          "title": "Invisio Ab (publ) Stock Price Forecast. Should You Buy IVSO.ST? - StockInvest.us",
-          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB4TDdmU1pueHhLVkwtazJqekZvZHJLczVxXzdEZzVWMzNFUkhNNEZFVDlQOUZOSG5PbjdFaUVia3hCbGtleWRhNVk1aHk?oc=5",
-          "pub": "Fri, 27 Nov 2026 17:20:58 GMT",
-          "source": "StockInvest.us"
         },
         {
           "title": "Invisio (OM:IVSO) Stock May Still Trade At A Discount To Cash Flow - Yahoo Finance",
