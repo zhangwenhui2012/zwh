@@ -1,19 +1,25 @@
 {
-  "updated_at": "2026-12-03T19:01:00.247758+00:00",
-  "updated_at_display": "2026-12-03 19:01 UTC",
+  "updated_at": "2026-12-03T19:30:41.430394+00:00",
+  "updated_at_display": "2026-12-03 19:30 UTC",
   "quotes": [
     {
       "symbol": "NVDA",
-      "price": 149.79,
+      "price": 149.36,
       "prev_close": 151.72000122070312,
       "high_52w": 243.37,
       "currency": "USD",
       "yahoo_name": "NVIDIA Corporation",
       "exchange": "NasdaqGS",
-      "day_change_pct": -1.2720809419818093,
-      "drawdown_pct": 38.45174014874471,
+      "day_change_pct": -1.5554977601602304,
+      "drawdown_pct": 38.62842585363849,
       "name": "NVIDIA",
       "news": [
+        {
+          "title": "Nvidia stock trims losses as Jensen Huang appears before Congress, rest of chip sector rallies - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMkhYN1p4ZEVZM1dySWE4LTMxMV9LcC1HTVlHRTg4LUVtOEZpR0VNLVR0OGVmVHh2SFNpbFJHcnh2NzJJeW04LTVKOElIdWZwd3VEYzFRYzJaYkNrWkN6SUtpbkxWc2V1cktkNlp5T1RIbGpUdnkybkJRNF8zd2ZMNHBkQ2RtZzBxazRUWnFKc0dCcTdaVkM0ckNocUg4NFh5QkZkRkllRkFPZXNmbzlmYlRwUXJKSFE1dXpubGhLeXB4UQ?oc=5",
+          "pub": "Thu, 03 Dec 2026 17:04:49 GMT",
+          "source": "Yahoo Finance"
+        },
         {
           "title": "Jensen Huang holds $52.5 million less in Nvidia stock than he did in September, and his filings don’t explain why - Fortune",
           "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1FNmJOWW40R0pzenBLb0ZfMTRNbnVMT2JrV1I5dk11ZXBvSDJNSmxKU1BxZUJjeG52RWxHLVdDdjhnX285R2VOT0Z5MG56R3NxdElSMFF5OW9kYWdMdkktakVzYS1xV29TbFoxWDJ3TVljMjFHOUgtT3pKUzg?oc=5",
@@ -21,48 +27,42 @@
           "source": "Fortune"
         },
         {
-          "title": "Jensen Huang’s Net Worth Falls Alongside Nvidia Stock Price Following Hearing - Forbes",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcTBpMm1HSlMtcHlGdy1ndFV2NUl4RkRGRzNXQWJ6OWZrTXZVSVdXNlgxcFpXVnZ5RGstTXNValNhUXRPSllOcUxvYkNucnk5aGpiNExDc0JzQjBnejBIcjYtdGtDSnRiTEp2RTg5dzJWck82Z1JUUDNSajV5UHg2bGY5cG8ySzRkQUZka2k0ODBURTZ5YlQ3Q3VRLUVqS0J6TnN6dWxuN3Rfa2pqN3VYaXktZXM4eDZfQmxWX2JtZFM5TFE0VjVZdw?oc=5",
-          "pub": "Wed, 02 Dec 2026 18:15:13 GMT",
-          "source": "Forbes"
+          "title": "Jensen Huang Says He \"Did Not See Clearly Enough.\" Is Nvidia Stock Still a Buy? - The Motley Fool",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOU043ODNCckNQX3dVbnlXcVNCU21QcUxFZTJwWDlBcjRfY1VMa3BoZUxwcGNULVlfNXBMTjlqeUxPRktvZzFFeDA1dlJYUXFrb1dvUVJMdDhJSEMzYnM2VTFxR1RIbnlZREVkVUhtMzNJWlV2UF8tWVUyUEVTbXFYZFN1YVlWUlFzc2hmYkd6enR1QmZOc29LcE9FZF80TkVPcHcwU3ZmY1NpNk8xYVlRb2pMYUkzNzdLQkE?oc=5",
+          "pub": "Thu, 03 Dec 2026 18:58:48 GMT",
+          "source": "The Motley Fool"
         },
         {
-          "title": "Nvidia at $145 or Alphabet at $285: Which AI Stock Could Turn $1,000 Into More Money by 2036? - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQeU9GN1Vvb05ZVzEzS2hGRjJ2OEM1ZnBBbU5aVGh4NEJXM0dPTmdqeENsUGg1c1RpR010My1LVVlGQkhlcVdILUQ3dU5IRmVjZFNKX0pZUC00a1VMSUNpbExCQk55MmxSc2hiQkM2ZDF6aXZ3OVdJb3pzVEpxRnRIS1FmZlVLZnhWOWVmU0tSY200OTR3RkE?oc=5",
-          "pub": "Thu, 03 Dec 2026 18:24:02 GMT",
-          "source": "Yahoo Finance"
-        },
-        {
-          "title": "Bitcoin falls sharply, while US stocks swing in the wake of Nvidia’s moves - AP News",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPV1hUa19SaHBnMWYzSFVqZW5uSTZqX1AyTVVkLXlLbVZwVXZjNVB6bkliaFZMdF9ieHpabDJLTkJ4THV4czZZeEQtWGdaVDhGZ19xWk1VVHE2clh1d3dPUVNvWTBHaFhGZnV3Y1BENmtFdHA3NkpVU2lOLVhGeWNjbjZfTHAyelBDenBuQWtZREJlbGstOWgwV1pn?oc=5",
-          "pub": "Thu, 03 Dec 2026 17:04:00 GMT",
-          "source": "AP News"
+          "title": "Nvidia at $145 or Alphabet at $285: Which AI Stock Could Turn $1,000 Into More Money by 2036? - Nasdaq",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOakZHNnYxQmhhV0pKblI4ekNldW5RTnJpTTJHMWFVMXBzM0xpQnRSU3VnRE16MXRpTWpJYU9LaEZtU2lsSmxWXzdQYXUzMmgteXZMcTd1UGVNY1hRSjU0WDc2TG5GQ2ljN0phWjNhcDBkb0NxemxGNHlSWGFoVzBYMS1lekJQS1NhVmh4TFhaMm82a01vLS01akd4MTRzWlFtREl0QXRTaF8?oc=5",
+          "pub": "Thu, 03 Dec 2026 18:24:00 GMT",
+          "source": "Nasdaq"
         }
       ]
     },
     {
       "symbol": "META",
-      "price": 629.86,
+      "price": 628.2,
       "prev_close": 646.2999877929688,
       "high_52w": 779.8200073242188,
       "currency": "USD",
       "yahoo_name": "Meta Platforms, Inc.",
       "exchange": "NasdaqGS",
-      "day_change_pct": -2.5437085105183397,
-      "drawdown_pct": 19.230079494725146,
+      "day_change_pct": -2.800555181004696,
+      "drawdown_pct": 19.44294912930863,
       "name": "Meta Platforms",
       "news": [
         {
-          "title": "1 Stat That Makes Meta Platforms Hard to Ignore This December - Nasdaq",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOblZ6MU9XVDJfemVVcERfbnZmdldrNnRkSmNpRVhkT0xISENLdDZTcmt4MkJvdktuNWdwQ3MtU3dqNVdMb01BVF9kMWdnQUJQNURON1ZKV2pNMGRpQXd4TW5BWHdXcDBvOGRBZ3F4ZmFrSDh0VWVWSVZraVZrSmlhNU9HT1lhcXM?oc=5",
-          "pub": "Thu, 03 Dec 2026 16:05:00 GMT",
-          "source": "Nasdaq"
+          "title": "If You Invest $1,000 in Meta Today, Here’s What It Could Be Worth by 2029 - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPY3pBYkg3b21hR2FuczJSRDZNQzlXUnVyemtZbFpwZEZQZ2pNSEctRF9idDNwS19TSGVhTHBsMjVTdTA0TzRiUldWUXFScUhjSUZEQ1hacV9laWRsT0lVM29tRkx0QmRPUlVodEhNRHhHcG1PUU9rVzBsNFdBS0N1dXVPem5rbkdLcnp0MDZMT0pWUQ?oc=5",
+          "pub": "Wed, 02 Dec 2026 12:17:44 GMT",
+          "source": "Yahoo Finance"
         },
         {
-          "title": "Why is Meta Platforms stock sliding today? - Investing.com",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNN2xlVjZxV0dwOXJCUDd4TVFkdnl0TFpyNW9tVDhJX0VVSVlaNTJlOERGWW5rOGIzcHJ0eGdDZTF6OElYUlc3RlBkc21keFNnTnNEcG4tWjE2QkJhU2RsRWo3bGpRclI0bVlHNWItMEc5UThUbWhsbWVDNHJQZUZqUHRNbG11NW1nMXBacVFacUhla21yaFpRcnk2ZWhOeXE4Y1drcDZ3?oc=5",
-          "pub": "Thu, 03 Dec 2026 15:23:05 GMT",
-          "source": "Investing.com"
+          "title": "Meta Platforms (NASDAQ:META) Stock: Insider Javier Olivan Sells 837 Shares - MarketBeat",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOaVlpbEctRFV3WGNfYWhPY3A4NzIyTXJzNWlQZDlxV3I1X1RGSDVfSF9yNXFQaWpqdW1HS2tuajMzM2VQbmVIT3RqRnJqX1hZd0s0NHV5bWx3VkRNVGNkWVFpeFRMdmR4OVpNT2pFbDY2QnpsRFRNRTFQaHFPcWN5U01tOHdmTHlvS2E4bmkydFQ2MHVSUWVtNFBLelBVdTJUZU1zR1RNQmlabkFQNmVBZXk4eGQ5Snd1bm9QVkFhcGVjVW52cmNoVEttS21YQQ?oc=5",
+          "pub": "Thu, 03 Dec 2026 02:13:04 GMT",
+          "source": "MarketBeat"
         },
         {
           "title": "1 Stat That Makes Meta Platforms Hard to Ignore This December - The Motley Fool",
@@ -80,14 +80,14 @@
     },
     {
       "symbol": "AVGO",
-      "price": 339.825,
+      "price": 342.17,
       "prev_close": 340.3599853515625,
       "high_52w": 495.0,
       "currency": "USD",
       "yahoo_name": "Broadcom Inc.",
       "exchange": "NasdaqGS",
-      "day_change_pct": -0.15718221136069144,
-      "drawdown_pct": 31.348484848484855,
+      "day_change_pct": 0.5317941962442874,
+      "drawdown_pct": 30.874747474747473,
       "name": "Broadcom",
       "news": [
         {
@@ -97,9 +97,9 @@
           "source": "Barron's"
         },
         {
-          "title": "Broadcom Stock Is Down 29% From Its Record. Buy Before Earnings? - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVVRqMW15bFBJWGlPaDJaWnRjTUJfOUszQVd3YXRRbkhxbEFTdzJwYlRmTEtTLWJDUlRxd1JtOXcwbjBLV2gtbTlhbHkxRVNTMUl6NERPc3R5dVlyVnhqcGdaVmxyVkluWUU2a2R1cVNqVkR6NlN2ek1pLWNqUzZLWEx3NlVtRTNCdkh3UDFocWZNU0RsejlXTy1B?oc=5",
-          "pub": "Wed, 02 Dec 2026 12:57:11 GMT",
+          "title": "Broadcom Promised $21.7 Billion in AI Sales. December 9 Will Show If Google Worries Were Overdone - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOU0s2cHV3MzRqQ3BWeDd6QXdMT29OMUFIRXBORDFtLXhpRndIcElPdHBtSjdTbFRHZVNXQXFSVTM4RmJyZlJhcmd0RHVTMmV2Q0pudGExY3lHVUVpQmtVTVNwSTBFYkg3RVRxMjZVRzhoTkszZHpUN3R3RUNsMDFtMzNBT3AydTdwZ2VpRm9WUlk1ZHNoaGpfN0l3?oc=5",
+          "pub": "Thu, 03 Dec 2026 16:20:37 GMT",
           "source": "Yahoo Finance"
         },
         {
@@ -118,14 +118,14 @@
     },
     {
       "symbol": "AMD",
-      "price": 482.04,
+      "price": 482.94,
       "prev_close": 457.75,
       "high_52w": 658.52001953125,
       "currency": "USD",
       "yahoo_name": "Advanced Micro Devices, Inc.",
       "exchange": "NasdaqGS",
-      "day_change_pct": 5.306389950846537,
-      "drawdown_pct": 26.7994919360041,
+      "day_change_pct": 5.503003823047514,
+      "drawdown_pct": 26.66282183132898,
       "name": "AMD",
       "news": [
         {
@@ -156,14 +156,14 @@
     },
     {
       "symbol": "RKLB",
-      "price": 60.525,
+      "price": 60.4,
       "prev_close": 58.560001373291016,
       "high_52w": 151.0,
       "currency": "USD",
       "yahoo_name": "Rocket Lab Corporation",
       "exchange": "NasdaqGS",
-      "day_change_pct": 3.355530363093897,
-      "drawdown_pct": 59.91721854304636,
+      "day_change_pct": 3.1420740839466563,
+      "drawdown_pct": 60.0,
       "name": "Rocket Lab",
       "news": [
         {
@@ -194,14 +194,14 @@
     },
     {
       "symbol": "IREN",
-      "price": 16.515,
+      "price": 16.27,
       "prev_close": 16.260000228881836,
       "high_52w": 70.70700073242188,
       "currency": "USD",
       "yahoo_name": "IREN LIMITED",
       "exchange": "NasdaqGS",
-      "day_change_pct": 1.5682642529439892,
-      "drawdown_pct": 76.64304831356361,
+      "day_change_pct": 0.06149920650309424,
+      "drawdown_pct": 76.98954865647472,
       "name": "IREN",
       "news": [
         {
