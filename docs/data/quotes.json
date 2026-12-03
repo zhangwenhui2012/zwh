@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-03T16:30:52.483871+00:00",
-  "updated_at_display": "2026-12-03 16:30 UTC",
+  "updated_at": "2026-12-03T17:00:51.630078+00:00",
+  "updated_at_display": "2026-12-03 17:00 UTC",
   "quotes": [
     {
       "symbol": "NVDA",
-      "price": 150.42,
+      "price": 151.15,
       "prev_close": 151.72000122070312,
       "high_52w": 243.37,
       "currency": "USD",
       "yahoo_name": "NVIDIA Corporation",
       "exchange": "NasdaqGS",
-      "day_change_pct": -0.8568423479064304,
-      "drawdown_pct": 38.192875046225915,
+      "day_change_pct": -0.3756928658825631,
+      "drawdown_pct": 37.892920244894604,
       "name": "NVIDIA",
       "news": [
         {
@@ -21,37 +21,43 @@
           "source": "Fortune"
         },
         {
-          "title": "Jensen Huang Loses $4.2 Billion As Nvidia Stock Falls Following Hearing - Forbes",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcTBpMm1HSlMtcHlGdy1ndFV2NUl4RkRGRzNXQWJ6OWZrTXZVSVdXNlgxcFpXVnZ5RGstTXNValNhUXRPSllOcUxvYkNucnk5aGpiNExDc0JzQjBnejBIcjYtdGtDSnRiTEp2RTg5dzJWck82Z1JUUDNSajV5UHg2bGY5cG8ySzRkQUZka2k0ODBURTZ5YlQ3Q3VRLUVqS0J6TnN6dWxuN3Rfa2pqN3VYaXktZXM4eDZfQmxWX2JtZFM5TFE0VjVZdw?oc=5",
-          "pub": "Wed, 02 Dec 2026 18:15:13 GMT",
-          "source": "Forbes"
-        },
-        {
-          "title": "Meta's Multibillion-Dollar Chip Bet Raises Stakes for Nvidia - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUWJSOVZHTFd2aS1tNTRvd2Z5MDBiU3VJcS1rMjU1MmdwUGlXY2xQMk1DV1FrMThhR3Bad2FEOHpRSVBjZjhKVk9QRW5ZdlJCZ2FRLUxMZjZycW5QOXpqNUpEbUdScGVuMWhxc080SmxJeFNjaFFoZnpGVDBKZGFXTHA4cGN6X2hxOUZRMHVIdHhxV0s3XzBVblVwUQ?oc=5",
-          "pub": "Thu, 03 Dec 2026 15:57:31 GMT",
+          "title": "Nvidia stock falls as Jensen Huang appears before Congress, rest of chip sector rises - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMkhYN1p4ZEVZM1dySWE4LTMxMV9LcC1HTVlHRTg4LUVtOEZpR0VNLVR0OGVmVHh2SFNpbFJHcnh2NzJJeW04LTVKOElIdWZwd3VEYzFRYzJaYkNrWkN6SUtpbkxWc2V1cktkNlp5T1RIbGpUdnkybkJRNF8zd2ZMNHBkQ2RtZzBxazRUWnFKc0dCcTdaVkM0ckNocUg4NFh5QkZkRkllRkFPZXNmbzlmYlRwUXJKSFE1dXpubGhLeXB4UQ?oc=5",
+          "pub": "Thu, 03 Dec 2026 15:05:32 GMT",
           "source": "Yahoo Finance"
         },
         {
-          "title": "Bitcoin drops toward $53,000, and US stocks slip after a warning about AI threats to encryption - AP News",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPV1hUa19SaHBnMWYzSFVqZW5uSTZqX1AyTVVkLXlLbVZwVXZjNVB6bkliaFZMdF9ieHpabDJLTkJ4THV4czZZeEQtWGdaVDhGZ19xWk1VVHE2clh1d3dPUVNvWTBHaFhGZnV3Y1BENmtFdHA3NkpVU2lOLVhGeWNjbjZfTHAyelBDenBuQWtZREJlbGstOWgwV1pn?oc=5",
-          "pub": "Thu, 03 Dec 2026 15:41:00 GMT",
-          "source": "AP News"
+          "title": "Michael Burry Nailed the Nvidia Short. Here Are 5 Stocks He's Buying Now. - The Motley Fool",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPV0lEOVVzaklQNEhHVFI3TEhJRnZrNWszV0tlSzJiRzJmdG1zeEZzbFVSQWVYVEZtdjB1TFIwY0NvWUx3R2E4Ti12QTdEWHZSM01KdXAybENBQjlmLU1MUUItc0xDSUg0cURHcFcxMHJ4WjBlU0Uxc19TdVNTUE1ySWtGLVVPa0VxTC0yUjdEazdYVUI4YllFRDRmdWNGM3N2cjBOMDFsR1ZwZl96cE9iMHFjMlE?oc=5",
+          "pub": "Thu, 03 Dec 2026 16:45:02 GMT",
+          "source": "The Motley Fool"
+        },
+        {
+          "title": "Senator Warren calls Trump ownership of Nvidia stock 'huge corruption scandal' - Kansas City Star",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBHeEI1ZEdULTdjb1RqUWNnZ1M5VF9VTWwzUEgwazFRUWVFMlFfeDJ6OWM3SUVqeEtXUFZwUXZXVEdfUVA4ZXhFczN4ejI3bXROc0RMQzJPYjBBY3ZjUVNoX01wMXBTeTI0TU5DanZXNA?oc=5",
+          "pub": "Thu, 03 Dec 2026 16:36:13 GMT",
+          "source": "Kansas City Star"
         }
       ]
     },
     {
       "symbol": "META",
-      "price": 634.125,
+      "price": 631.685,
       "prev_close": 646.2999877929688,
       "high_52w": 779.8200073242188,
       "currency": "USD",
       "yahoo_name": "Meta Platforms, Inc.",
       "exchange": "NasdaqGS",
-      "day_change_pct": -1.883798239660311,
-      "drawdown_pct": 18.683158415509137,
+      "day_change_pct": -2.261331899893284,
+      "drawdown_pct": 18.996051131402947,
       "name": "Meta Platforms",
       "news": [
+        {
+          "title": "1 Stat That Makes Meta Platforms Hard to Ignore This December - Nasdaq",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOblZ6MU9XVDJfemVVcERfbnZmdldrNnRkSmNpRVhkT0xISENLdDZTcmt4MkJvdktuNWdwQ3MtU3dqNVdMb01BVF9kMWdnQUJQNURON1ZKV2pNMGRpQXd4TW5BWHdXcDBvOGRBZ3F4ZmFrSDh0VWVWSVZraVZrSmlhNU9HT1lhcXM?oc=5",
+          "pub": "Thu, 03 Dec 2026 16:05:00 GMT",
+          "source": "Nasdaq"
+        },
         {
           "title": "Why is Meta Platforms stock sliding today? - Investing.com",
           "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNN2xlVjZxV0dwOXJCUDd4TVFkdnl0TFpyNW9tVDhJX0VVSVlaNTJlOERGWW5rOGIzcHJ0eGdDZTF6OElYUlc3RlBkc21keFNnTnNEcG4tWjE2QkJhU2RsRWo3bGpRclI0bVlHNWItMEc5UThUbWhsbWVDNHJQZUZqUHRNbG11NW1nMXBacVFacUhla21yaFpRcnk2ZWhOeXE4Y1drcDZ3?oc=5",
@@ -65,12 +71,6 @@
           "source": "The Motley Fool"
         },
         {
-          "title": "1 Stat That Makes Meta Platforms Hard to Ignore This December - The Globe and Mail",
-          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPMnlRZms3alpXTEZKZXN4a19uM2YzTjdGX1U5aWM1MmR2VTZPRGFMczhQOGdzY1JsdnpUcFp2Q3NtNlgyUk5VLXZOcHN4NlZaR1BfMXZ1U1lyUzRta1dZR0FPRGh0WUdwc3NvS2JNeEZKV3pFbkJjS3ZtVFhDWFhTbmo0bU5VWmwzM2o4VE1TTmdKblNJQTRQNktxUkxuRHBIQUlaWW01TWduUTk2R2liWHJTMzhUT2FlYVREZVZRb2dENk5YMmFRTUlVOWVMb05oVWxyaGxSSnJnZUhaQ1Nj?oc=5",
-          "pub": "Thu, 03 Dec 2026 16:07:26 GMT",
-          "source": "The Globe and Mail"
-        },
-        {
           "title": "What's Going On With Meta Platforms Stock Wednesday? - Benzinga",
           "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZlp1NTA4cmJFbTNNMFNqamZYeENQYW5UdENUWENfRTNIWHZ6UUJxT0s3dHdpeVZpLVp4Y0loRDkyekpCUnp3TjJ0X3lLUS02Sy1ZUEtjMVhPdDdJdWlCZW5sOGc0QUZCSE5nak9rZk91U05GdXBSYnlEYnd5LTdwZHJWYWZLUGtTQV9wYWNHckZhWTQ0eERscUY4eVJNMXhjVnBhc21QZ3k?oc=5",
           "pub": "Wed, 02 Dec 2026 15:49:43 GMT",
@@ -80,14 +80,14 @@
     },
     {
       "symbol": "AVGO",
-      "price": 344.96,
+      "price": 343.53,
       "prev_close": 340.3599853515625,
       "high_52w": 495.0,
       "currency": "USD",
       "yahoo_name": "Broadcom Inc.",
       "exchange": "NasdaqGS",
-      "day_change_pct": 1.3515145276804679,
-      "drawdown_pct": 30.311111111111117,
+      "day_change_pct": 0.9313711319981168,
+      "drawdown_pct": 30.600000000000005,
       "name": "Broadcom",
       "news": [
         {
@@ -109,23 +109,23 @@
           "source": "Nasdaq"
         },
         {
-          "title": "A Once-in-a-Decade Opportunity: Broadcom Is One of the Smartest Stocks You Can Buy Right Now - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORVBIZC1iTlp2YlgzU21MMEJrVnpKRzU4cF9vN1J1TGpsZW9nUkdTb0VkQnViVUh6bnFOejcxSEJRZHpreEQ5SERxZGlNV1JKZ21wZTExd1NyUDc1NjlrcXJ6bUhVM0RzcnpxSWw4akxMTHBYQzZZaldhbWY2WU1laG14Rk5ydzdBcjhmSW1IMXdMMEdvMlVTdDBrNXJ6WnVSa3dJ?oc=5",
-          "pub": "Thu, 03 Dec 2026 15:05:02 GMT",
+          "title": "NVIDIA Falls 3% Ahead of Jensen Huang’s Senate Hearing as Cathie Wood Trims Stake; Broadcom Holds Steady, AMD Little Changed - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNGVDb2NySkFjYjR2UFM2bGhXX01EWG5oRTJqQ1Jub0p6SXZfYVFyZ2hOYWRZVElYdmpuYXluVDBkb1R3bDIyenZjWHJxS3FoT19LaXNEMXJ0TWtVMTlNallpa0YxM25FTHhScXpOeko3RFFibGZiWVZjWkJqbXJKMG1nMHBfZjdsTDVxRENmQllmMGZvbTJJ?oc=5",
+          "pub": "Thu, 03 Dec 2026 14:11:54 GMT",
           "source": "Yahoo Finance"
         }
       ]
     },
     {
       "symbol": "AMD",
-      "price": 490.67,
+      "price": 490.74,
       "prev_close": 457.75,
       "high_52w": 658.52001953125,
       "currency": "USD",
       "yahoo_name": "Advanced Micro Devices, Inc.",
       "exchange": "NasdaqGS",
-      "day_change_pct": 7.191698525395962,
-      "drawdown_pct": 25.488977487841534,
+      "day_change_pct": 7.206990715456037,
+      "drawdown_pct": 25.478347590811246,
       "name": "AMD",
       "news": [
         {
@@ -156,14 +156,14 @@
     },
     {
       "symbol": "RKLB",
-      "price": 60.6,
+      "price": 61.04,
       "prev_close": 58.560001373291016,
       "high_52w": 151.0,
       "currency": "USD",
       "yahoo_name": "Rocket Lab Corporation",
       "exchange": "NasdaqGS",
-      "day_change_pct": 3.483604130582246,
-      "drawdown_pct": 59.867549668874176,
+      "day_change_pct": 4.234970233180529,
+      "drawdown_pct": 59.57615894039736,
       "name": "Rocket Lab",
       "news": [
         {
@@ -194,14 +194,14 @@
     },
     {
       "symbol": "IREN",
-      "price": 16.89,
+      "price": 17.055,
       "prev_close": 16.260000228881836,
       "high_52w": 70.70700073242188,
       "currency": "USD",
       "yahoo_name": "IREN LIMITED",
       "exchange": "NasdaqGS",
-      "day_change_pct": 3.874537283210655,
-      "drawdown_pct": 76.11269064584253,
+      "day_change_pct": 4.889297416527983,
+      "drawdown_pct": 75.87933327204526,
       "name": "IREN",
       "news": [
         {
@@ -211,22 +211,22 @@
           "source": "Yahoo Finance"
         },
         {
-          "title": "Jim Cramer: This Tech Stock Is A Spec, GFL Environmental Is A ‘Really Good Idea’ - Benzinga",
-          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPdDZ4Ykk4cFlSRlpYWElWWmxTdVZXeGMyblI2RDJtbk1xckVXdkREZktGdHo2SGQtdW9SeUdZV19UR1dZRlAxX1BfYlU4Znl3UmdVRXB6RmVUOUpUMUp1VzJmcnlzTmRqcHI2U0lLYTlUYk5VU2JxZUV1eWVJeU00dmJmQmtNUHBDa3FKMEVBOVJXVkZqVTdPZ3VrWXdwY1dTSzcwd0xoQkFTMkduN01mYXlCYzliejFFNG80YV9NaUVxdGVLclVuZGRzQ2dTUGloY2hPMkRRT1Y?oc=5",
-          "pub": "Tue, 01 Dec 2026 12:56:54 GMT",
-          "source": "Benzinga"
+          "title": "IREN: The $4 Billion Story Wall Street Misunderstands (Rating Upgrade) - Seeking Alpha",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOeWZaNW9INFE2QndLa2NwLTZ4UlZQNTR1V2prcWNmNWpFMkljMXUwRGFVXzZRMGhSNUV1aU5VbnlRRlJnUWtTd29UM0J5dzVnSmUyamJUU1V2MkJDVzdfM2tjcHhBUmxFZzdNUEJNNmZHS3hiSEpJVXlJZVAtbl9RTTR2SWt5LVZiYVZXRTl2UXd4cExRWnFJ?oc=5",
+          "pub": "Mon, 30 Nov 2026 14:13:53 GMT",
+          "source": "Seeking Alpha"
         },
         {
-          "title": "Iren Stock Rallies as Funding Fears Fade. Wall Street Eyes a Neocloud Bargain. - Barron's",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9tZ2FwZENsUVptQ01qa0pSWm5VcG1IY1lsTVRNYmw1enZPc1FSQUhNamJJblRjUG5wYlQ4M3lRTzdNYWpLOTZla1pmWkthWEc3YUVDa3hzLWV2UVBtSlR2N1BFYUFpcmRaTFZsa0dPSjh3Yl9WaGVmTQ?oc=5",
-          "pub": "Tue, 01 Dec 2026 15:33:00 GMT",
-          "source": "Barron's"
+          "title": "IREN Limited (IREN) stock price, news, quote and history - Yahoo Finance UK",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9wOGNBVEtpVy1BWm1pejVnVU8zVXJsa2gwT1pJMHhnNHNLa25waUxVSmpGMWRxZGplYWdPZlRfOWlobWhHVFZ2VF9Hck81MlJCMlE?oc=5",
+          "pub": "Tue, 01 Dec 2026 05:27:57 GMT",
+          "source": "Yahoo Finance UK"
         },
         {
-          "title": "Why Is IREN Stock Surging Tuesday? - Benzinga",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQN2pEVUVoQjRaSExsdzVtU0hxVEFublVIcFFpMVVjbnlSWHphQzB3MmlVLUlyYUd6OVFONUttZEdrcElhSE9fOUpmV2kyWjFMWUh4TmZILWdMYVpWdF9Va3QzNkVoS25TSVhQUlhtUlNYVXBuS2tIbFQ1TmVqY0s0TDVfM0JTMGlCZUlYM3Nfcm1ZRk1YcC1wZkduUks?oc=5",
-          "pub": "Tue, 01 Dec 2026 15:41:26 GMT",
-          "source": "Benzinga"
+          "title": "The 1 Simple Reason to Buy IREN Stock - Nasdaq",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8tR2EtUWM2SWNnSmdVNGNPdnRrRlF5bzY3MndTTk02TVptd0wyLWNoRzVtbEZ1em90MVVtSVdxUGhyODhCVW9MWVg5T1VPTm5kYzhVOEotNmt4ODJHZjhXZjNNR0tGWnI0M0Q1SEoyNA?oc=5",
+          "pub": "Wed, 02 Dec 2026 01:35:00 GMT",
+          "source": "Nasdaq"
         }
       ]
     },
