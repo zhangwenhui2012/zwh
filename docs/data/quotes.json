@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-04T15:30:39.086577+00:00",
-  "updated_at_display": "2026-12-04 15:30 UTC",
+  "updated_at": "2026-12-04T15:31:32.137053+00:00",
+  "updated_at_display": "2026-12-04 15:31 UTC",
   "quotes": [
     {
       "symbol": "NVDA",
-      "price": 137.21,
+      "price": 137.52,
       "prev_close": 150.57000732421875,
       "high_52w": 243.37,
       "currency": "USD",
       "yahoo_name": "NVIDIA Corporation",
       "exchange": "NasdaqGS",
-      "day_change_pct": -8.87295389144198,
-      "drawdown_pct": 43.62082425935817,
+      "day_change_pct": -8.66706959515415,
+      "drawdown_pct": 43.493446193039404,
       "name": "NVIDIA",
       "news": [
         {
@@ -42,52 +42,27 @@
     },
     {
       "symbol": "META",
-      "price": 629.31,
+      "price": 628.96,
       "prev_close": 627.510009765625,
       "high_52w": 779.8200073242188,
       "currency": "USD",
       "yahoo_name": "Meta Platforms, Inc.",
       "exchange": "NasdaqGS",
-      "day_change_pct": 0.2868464576441166,
-      "drawdown_pct": 19.30060859052089,
+      "day_change_pct": 0.23107045494248096,
+      "drawdown_pct": 19.345490742390894,
       "name": "Meta Platforms",
-      "news": [
-        {
-          "title": "Meta Stock Moves Lower: What's Going On? - Benzinga",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMGQxdHBJdVE3XzFoRDB2d1d2aHVMUkxYWjZjSnNrWkd2b2Z5OHJJZFlKVktsNUR4UWVOOWhaY3oxdF9ZaFpVSzVwc0RpeE5MR1EzUURJbUE1eVRVTGdHNjZtTF91UkhzTFoyd0pQRUQ2X3lYOEtoekFpWGdLOER6eF9QRE5JQi1FLU5xQ3BkTG5vZEJKWHhUZ0RQYTBuUEU?oc=5",
-          "pub": "Thu, 03 Dec 2026 19:53:54 GMT",
-          "source": "Benzinga"
-        },
-        {
-          "title": "Meta Stock Slips Despite the Launch of Muse Charm for $299 - TipRanks",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPU2x4ckl6RHVBcm5kcU9WamlnQnhTTXlGOEluLV9yX0hVdVdxNHBQakxWNFZSQWhJWS11SWlWVHNDRjducGlRVDBnYUpacXRWdzBuZ1dqaHZjVDJjM1B2b2Y3UGlaMm5NRk5ibFdSdTlURi1QZEI4bUlJUkRmTjNRT3pfM3ZWaXpqekRuZEFIQkg?oc=5",
-          "pub": "Thu, 03 Dec 2026 16:40:07 GMT",
-          "source": "TipRanks"
-        },
-        {
-          "title": "Meta Platforms (META) Stock Sinks As Market Gains: Here's Why - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQjZ3c2tkNXRjeXVBeERBV0VZMWhlNW44VEtDSnR1QU9VRmV4UFhsWDF5MEpLOEpSeS1aNDJWNHJROEVkUTVLRGhfdm1xTWU4eFhKdEFoOFFUSlFRSGhWaU1ncGxNS0NSekJMM2pKRlRVaTBfLU9HTGxjZHpST1YwM0J5cmZRX25wZ09RU1poYzg3alVjaUEzWkk0eUE?oc=5",
-          "pub": "Thu, 03 Dec 2026 21:45:03 GMT",
-          "source": "Yahoo Finance"
-        },
-        {
-          "title": "Meta Stock Could Post Only Its 3rd Full-Year Loss as a Public Company. History Says What Came Next. - The Motley Fool",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOV05QV0ZUWnNWVlM5bFZMdU9uNGJ2LWxlSGpWUmVGeW5lNFoyb19mS21fTHVod1BvME5aLV9DbTlTODY1VncyQWJISkFWek5HOXNMMEtaMFdJckozN21jRnVYOFRVVXNENEZ3bV9yVmIxaGdyME10Z2ZsX0tKMG11VGJoRDEyRjFnWWpDUDdUSHNEZzBCMG9JeVFGV0l4ZUJ6V2tNYWVPdUJZWm4ybVJ4aW9yWWVYNUdpRFdJNFczNFVod19FSUgtMWpxM3dBZExDVTZHdTBsTQ?oc=5",
-          "pub": "Fri, 04 Dec 2026 01:53:00 GMT",
-          "source": "The Motley Fool"
-        }
-      ]
+      "news": []
     },
     {
       "symbol": "AVGO",
-      "price": 313.985,
+      "price": 314.27,
       "prev_close": 344.0799865722656,
       "high_52w": 495.0,
       "currency": "USD",
       "yahoo_name": "Broadcom Inc.",
       "exchange": "NasdaqGS",
-      "day_change_pct": -8.746508877796904,
-      "drawdown_pct": 36.56868686868687,
+      "day_change_pct": -8.663679300046931,
+      "drawdown_pct": 36.51111111111112,
       "name": "Broadcom",
       "news": [
         {
@@ -97,35 +72,35 @@
           "source": "Yahoo Finance"
         },
         {
-          "title": "What to Watch for in Broadcom Earnings as AI Jitters Pressure Shares - Morningstar",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSVIyd3ZGUVdxRERpaUdJMDFjMm91T2RMampaWjB1MFNJWWlpVU9IN2ZGTlBiYnNNVF9GUTk1djNsWGxLQV9XQTYxYXQwdm9qdDdnYkFpbEtLNEQzcWRzS1dqcHhTd3VnaUNtUF8yYVNNX2JaeE9vdU43aktxdUVlVVZ6MHY4ZnpWT3JRdEcydGY2SGhM?oc=5",
-          "pub": "Thu, 03 Dec 2026 20:13:54 GMT",
-          "source": "Morningstar"
+          "title": "Is Broadcom Stock a Buy Before Its Dec. 9 Earnings Report? - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTjhaUlZ5Nl81X0pnSUJXYjVHNmJLTUVvWVg3TWpjU3lMTGJXS0JLTFo5UVYtcHZuWXVacGduckRRNXY4YVA1REVIVmhwdjRUb2RuUDRCc190bWtybzNpUWNnMS1SeEFNejlZdmo2Uk82Y0RRQ19GakFHb2JiWXFlTU5waUhhakFPRTZsR3JsNGxoX3M?oc=5",
+          "pub": "Thu, 03 Dec 2026 13:41:01 GMT",
+          "source": "Yahoo Finance"
         },
         {
-          "title": "Broadcom vs. NVIDIA: One AI Giant May Offer Investors a Better Opportunity Heading Into 2027 - The Motley Fool",
-          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPZDVGaWw2N0M4ejdZbFRzbHhaamVUNlpwS2o0bml5WTBfc3Itd19NTkZtYWFmNTJ6VDJIMF9Va0UyWDhBZ0ZnZlA5Snl1V2RQc3pfczQ3UFVJTFRGaWhJSTJWSS0zcVBPTWZpLVJ3V1ktb3RmRHBKekZFMVlQMUhNVm52WmIzTVhSNlRISEQ0ZlVGRk1LLVdxcTlpNkZtazBLeWtERmY2UU9kMGp6OWM4Z1FsQVhUVC1uTjFmSTZKM1VFMHNpSUlia3ZGWTdCNzNuVnB4T0c1MmljcjA?oc=5",
-          "pub": "Thu, 03 Dec 2026 17:52:17 GMT",
-          "source": "The Motley Fool"
+          "title": "What's Going On With AMD, Intel, and Broadcom Stocks Wednesday? - TradingView",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbmk2SWwwdzN2THJ2WGdTWjE3eXhsQkV2SVVKRVFBTGJZT0xjTGJjQV9aczR5MzVvYkdyT2JtS2dwWlp1X0xXX1o2OFlMVGltU2lob0pzNEV0N0xLQlBITGtNT2Q1OU1LMFJCUlZxZlFkX0c0bGhJTk4yN3YzYkpBbm5xYjJMQVZBdXpRWlBUSDYzOFBYLTFINnY5WllFbVI3aDF2UjdwOGNncF9kU09ZU0dqazhMZEJrd25r?oc=5",
+          "pub": "Wed, 02 Dec 2026 12:21:02 GMT",
+          "source": "TradingView"
         },
         {
-          "title": "Broadcom Q4 Earnings Preview: Here’s What Options Traders and Analysts Expect from AVGO Stock - TipRanks",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQS3ByMXZpbEhWVE5PaGNReGp2aklKMkl1aVZjck9IQ2FKQXNCS3ZXM1dsVFRuaWgzV0F4LVNUeTdzRzB3NkpZcUtTVEg1ckJfQmJNUHZOTmNjc0NnWjZ6RkZTTlFPS1UzVEFHY0tkMkJwVUhpVmVRekxYMXQ5c2p1c0Jxc0V4UnctU2xsNExKalZuSjdNWWtYQUJLRENFWWVWMzNxOWFLcVNBOXZtZTY2MUdsRm8tdjZZSkZNUnVB?oc=5",
-          "pub": "Fri, 04 Dec 2026 13:00:00 GMT",
-          "source": "TipRanks"
+          "title": "Cathie Wood, George Soros and Another Famous Investor Own Broadcom. Here’s Who Bought and Sold Recently - TIKR.com",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPVFk1VHNGOTRRTlA3Mk1kbjI3c3pyNHJvRDZKMzU0ZG9UT3dqRkdDbVRwNWd2cVBXZXRvc2xlZjdoSzNfbUhfeGpXU016NHVNa09zLTVxeV9Yd3ZzVHhMYTVfUlZvUGR1bjBWUXpRbGFOcHVjc0NjWFlhUHB1Zjg3U3drZ2YtVld6YlNoLUxNMk9nLVJTVERxamlnazNNNUZ6dTZiQVhxelQ1d0dQUlBBYWkzYTk4RGRtQkdvYmxKMGp0dGtW?oc=5",
+          "pub": "Wed, 02 Dec 2026 16:49:24 GMT",
+          "source": "TIKR.com"
         }
       ]
     },
     {
       "symbol": "AMD",
-      "price": 445.85,
+      "price": 446.565,
       "prev_close": 490.42999267578125,
       "high_52w": 658.52001953125,
       "currency": "USD",
       "yahoo_name": "Advanced Micro Devices, Inc.",
       "exchange": "NasdaqGS",
-      "day_change_pct": -9.089980902789657,
-      "drawdown_pct": 32.29514870066266,
+      "day_change_pct": -8.944190471805014,
+      "drawdown_pct": 32.18657189528187,
       "name": "AMD",
       "news": [
         {
@@ -156,14 +131,14 @@
     },
     {
       "symbol": "RKLB",
-      "price": 56.715,
+      "price": 56.76,
       "prev_close": 60.130001068115234,
       "high_52w": 151.0,
       "currency": "USD",
       "yahoo_name": "Rocket Lab Corporation",
       "exchange": "NasdaqGS",
-      "day_change_pct": -5.67936305912704,
-      "drawdown_pct": 62.44039735099337,
+      "day_change_pct": -5.60452520913429,
+      "drawdown_pct": 62.410596026490076,
       "name": "Rocket Lab",
       "news": [
         {
@@ -185,25 +160,31 @@
           "source": "Nasdaq"
         },
         {
-          "title": "RKLB Stock Slips Overnight: Rocket Lab CFO Files To Sell $7.6M In Shares — Traders Weigh Upside Against SpaceX - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWXJTeVlFd1NpT3dZREZRTDV2alU2eFgyT3BDMHU3MUF2cDJVcEEzemNpdUpoalVGc3BfZDJ2eWt0SC1Tb2lCQTVSZnQ2SEVzakVjazVTLVhsRmdxR25ENHFtQTZuX0xDLTdRa1JwZlkyeHNfZEdOdGczLXNKZnB0bVVYYWxQelhxbVJTajVweWRDbWJOUzVrekhTa3BFbEU?oc=5",
+          "title": "RKLB Stock Slips Overnight: Rocket Lab CFO Files To Sell $7.6M In Shares — Traders Weigh Upside Against SpaceX - TradingView",
+          "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQck82VTJhZTROcjFXdEpnTUtucXZlSm9KTUdnWjV5MDFHS0RkVk1qZEM4N1NVTWhjSHM0Mk1nV0Z5eHpUNTZTa1hDNWlweE1rbHBBSlI2a29vVS1rYUp3NDZPZTdRSjE4YmRLMklLSU9VQ3dLelJxVXlfdVZaVUUxM0wtOTJLTHlqYTFIUkdNUVlEM0pXY0hLaXpEd1I3VFA3QmlnVHNnblNjRHVNaXhIekFER2Vadk1yRkpqYnAybHRUanU1YmE2eEF3V3dWcTRzUEV4cmJFSFZEQy1HYjhlY1duYXJSNzI3SU9MVDNMaXlZYkVkUDZva3VXVQ?oc=5",
           "pub": "Wed, 02 Dec 2026 01:56:00 GMT",
-          "source": "Yahoo Finance"
+          "source": "TradingView"
         }
       ]
     },
     {
       "symbol": "IREN",
-      "price": 14.135,
+      "price": 14.16,
       "prev_close": 16.299999237060547,
       "high_52w": 70.70700073242188,
       "currency": "USD",
       "yahoo_name": "IREN LIMITED",
       "exchange": "NasdaqGS",
-      "day_change_pct": -13.282204530035127,
-      "drawdown_pct": 80.00905164470007,
+      "day_change_pct": -13.12883028972744,
+      "drawdown_pct": 79.97369446685201,
       "name": "IREN",
       "news": [
+        {
+          "title": "Why CoreWeave, Nebius, and IREN Stocks Are Falling in Pre-Market Today, December 2 - TipRanks",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQeWZPMm1tZXlxQ2pCNkt5REhkS3VMMW82REIxX3VYM1EteUh5LTFDMzJ3a2VLV3VjdTRURzZ5ZUw2UmdPRzlNNG42NkRiTVNxQjNnbmFlWkNPMzhrLTdvVDMzeDY1RnVaamtOb2g1aHZLNGRMT1JxQmpQS0xQOTFuTkhPMGt4NlQ3N214TWRJSnJDNVgzNG81TEFLRnltbG1WWEFCY1dmSzJsbS1mWmc?oc=5",
+          "pub": "Wed, 02 Dec 2026 10:11:06 GMT",
+          "source": "TipRanks"
+        },
         {
           "title": "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness - CNBC",
           "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1FNTl0azRJWkpTSEtaN2RBVzhDRHpmcDdoRkNBb0NKcFc2TTZBTGFIOUlDVkYxdDNSdmo1cHozVDlPU0ktLU5tc3luYklTWFNSOVZGWDdEUkU0Ty1mVnd5eVVua0dhZS0tNW9kYlUxONIBdEFVX3lxTE9aUzhwMjhEM2xnbUhpdGV1UFVzN2g4enNvSWRnVkl1bTZDTndyNGFYcW5VS01MUktJdUlIYzNhUGd6Qjk3OC1pUFlneHczQWthVXd2d1Bic1gtOVVFR1RfZEVoUnJQRjZhMXBxSDFzS1JXS3I5?oc=5",
@@ -211,35 +192,29 @@
           "source": "CNBC"
         },
         {
-          "title": "IREN Stock Falls in Pre-Market as Top Analyst Cuts Price Target by 22% — Here’s Why - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNU5QTTBLcHdubzgyNWZTVmN5ZjFGN3B4aXNHc2VMNlNIVFB5MW5NTEhEYWQzZ0M3dWVQNXI3OGhXamNJYWw4aUZMWnkwUTZYdTlpdEplbjN2c1dIb0ZKLVc3S0tfWmFQekplVzhaNGZuckdvT01ZT3lSWWpEa3hIMll4WlRiY3FOUnIxNTQtYzB4YjBoM3Mw?oc=5",
-          "pub": "Wed, 02 Dec 2026 21:36:29 GMT",
-          "source": "Yahoo Finance"
+          "title": "What's Going On With IREN Stock Friday? - Benzinga",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOeXJZWFU4YmNILTlvVDBDOXFnUTVaNWVYWk45SmVjR0JBRnpmMzFscnNROHpuYVdCRzRnLVJPdnhjRzZkRlZQOXhLWmlJSkNjY3VsbWlpd1AtSnJ5MllPMWN1eFE4S0IyQUoyTE16LXJHQXJUTnU4SHh2eDAxUEMza2VwaWJjWFBnTUtuYVRwS0VlbzRUTjBveVhCdWxMTkhGS2c?oc=5",
+          "pub": "Fri, 04 Dec 2026 14:33:12 GMT",
+          "source": "Benzinga"
         },
         {
           "title": "Nebius Surges 10%, CoreWeave Gains 6% After Dylan Patel Says They’ve ‘Struck Gold’; IREN Rises 3% - Yahoo Finance",
           "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMEJMUnRsRWVLdTA5dERNT0k2VmhyN3JkdEV4Sng5N2hFejVsaVJLSFh6UW5HU1pTWGduWUw3OWQ5aVEzcjIzZzZGZVotVnZrdEJLbDFWRTFoTE1DbHJyZDVlcHdlT1hjV0F5QWJ2TEtKcnJiX1FpdGwxZlZvR3lMM0NDVkpxc2d4dDh6eThKM1dzVXdWZFFncjRlOVhoZw?oc=5",
           "pub": "Thu, 03 Dec 2026 16:57:06 GMT",
           "source": "Yahoo Finance"
-        },
-        {
-          "title": "NBIS, CRWV, or IREN: The Neocloud Winner May Not Be the One Wall Street Expects - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPazMwWkdQbnJWMGtuLWtHTS16ZVBBTURfd1ZRbC14VzRDQ1BCcXZla0dIQzh1T3l3ZUZja1lacFcxZ3N0U2pSaW5GUTFVbEVEb0FiWTlRUGxKNHhVNERpd0h0RTl5V3VZUDFxZFFjOUZxbGxwNGlkVEYxUnVYMm9vWUpfREpITDZfS3htdnZJLTRWeGtHTTM1UzNB?oc=5",
-          "pub": "Wed, 02 Dec 2026 18:37:35 GMT",
-          "source": "Yahoo Finance"
         }
       ]
     },
     {
       "symbol": "MILDEF.ST",
-      "price": 275.8,
+      "price": 275.4,
       "prev_close": 278.29998779296875,
       "high_52w": 282.5,
       "currency": "SEK",
       "yahoo_name": "Mildef Group AB",
       "exchange": "Stockholm",
-      "day_change_pct": -0.8983068281082767,
-      "drawdown_pct": 2.3716814159291997,
+      "day_change_pct": -1.04203662241125,
+      "drawdown_pct": 2.5132743362831937,
       "name": "MilDef Group",
       "news": [
         {
