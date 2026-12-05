@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-05T14:30:39.525689+00:00",
-  "updated_at_display": "2026-12-05 14:30 UTC",
+  "updated_at": "2026-12-05T15:00:47.728859+00:00",
+  "updated_at_display": "2026-12-05 15:00 UTC",
   "quotes": [
     {
       "symbol": "NVDA",
@@ -53,16 +53,16 @@
       "name": "Meta Platforms",
       "news": [
         {
+          "title": "Meta Announces Quarterly Cash Dividend - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMlJORk9udGJ0NWJERkREZWNwME1nNVBOdUtVZnNaYkJubDdfeTdRd3d5djZBbzBEeTA3UUtNVGtBdzVvVlRSd3lqS3RLcTVCT19WV3M4ekZPT0NOWDV1NHM4RTRXcVVSSkVaN2NNX3hMS3RYUk1GMmQ1aF9LR0lpWkJWYW5DMnp1ZVNzX01QYnNDeG5WejloQ1gwaVdPVjdfYjR4X01B?oc=5",
+          "pub": "Thu, 03 Dec 2026 23:00:00 GMT",
+          "source": "Yahoo Finance"
+        },
+        {
           "title": "Meta Stock Could Post Only Its 3rd Full-Year Loss as a Public Company. History Says What Came Next. - The Motley Fool",
           "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOV05QV0ZUWnNWVlM5bFZMdU9uNGJ2LWxlSGpWUmVGeW5lNFoyb19mS21fTHVod1BvME5aLV9DbTlTODY1VncyQWJISkFWek5HOXNMMEtaMFdJckozN21jRnVYOFRVVXNENEZ3bV9yVmIxaGdyME10Z2ZsX0tKMG11VGJoRDEyRjFnWWpDUDdUSHNEZzBCMG9JeVFGV0l4ZUJ6V2tNYWVPdUJZWm4ybVJ4aW9yWWVYNUdpRFdJNFczNFVod19FSUgtMWpxM3dBZExDVTZHdTBsTQ?oc=5",
           "pub": "Fri, 04 Dec 2026 01:53:00 GMT",
           "source": "The Motley Fool"
-        },
-        {
-          "title": "Meta Platforms (META) Stock Sinks As Market Gains: Here's Why - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQjZ3c2tkNXRjeXVBeERBV0VZMWhlNW44VEtDSnR1QU9VRmV4UFhsWDF5MEpLOEpSeS1aNDJWNHJROEVkUTVLRGhfdm1xTWU4eFhKdEFoOFFUSlFRSGhWaU1ncGxNS0NSekJMM2pKRlRVaTBfLU9HTGxjZHpST1YwM0J5cmZRX25wZ09RU1poYzg3alVjaUEzWkk0eUE?oc=5",
-          "pub": "Thu, 03 Dec 2026 21:45:03 GMT",
-          "source": "Yahoo Finance"
         },
         {
           "title": "Meta Stock Moves Lower: What's Going On? - Benzinga",
@@ -91,6 +91,12 @@
       "name": "Broadcom",
       "news": [
         {
+          "title": "Broadcom Q4 Earnings Preview: Here’s What Options Traders and Analysts Expect from AVGO Stock - TipRanks",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQS3ByMXZpbEhWVE5PaGNReGp2aklKMkl1aVZjck9IQ2FKQXNCS3ZXM1dsVFRuaWgzV0F4LVNUeTdzRzB3NkpZcUtTVEg1ckJfQmJNUHZOTmNjc0NnWjZ6RkZTTlFPS1UzVEFHY0tkMkJwVUhpVmVRekxYMXQ5c2p1c0Jxc0V4UnctU2xsNExKalZuSjdNWWtYQUJLRENFWWVWMzNxOWFLcVNBOXZtZTY2MUdsRm8tdjZZSkZNUnVB?oc=5",
+          "pub": "Fri, 04 Dec 2026 13:00:00 GMT",
+          "source": "TipRanks"
+        },
+        {
           "title": "What to Watch for in Broadcom Earnings as AI Jitters Pressure Shares - Morningstar",
           "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSVIyd3ZGUVdxRERpaUdJMDFjMm91T2RMampaWjB1MFNJWWlpVU9IN2ZGTlBiYnNNVF9GUTk1djNsWGxLQV9XQTYxYXQwdm9qdDdnYkFpbEtLNEQzcWRzS1dqcHhTd3VnaUNtUF8yYVNNX2JaeE9vdU43aktxdUVlVVZ6MHY4ZnpWT3JRdEcydGY2SGhM?oc=5",
           "pub": "Thu, 03 Dec 2026 20:13:54 GMT",
@@ -107,12 +113,6 @@
           "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQaVpjT2Q5ZExLcmRQUTVYWWpXTlM3ZWtDWFhzUnhqU1V5c1hrR2Q1eVd3Qzh1ekY1Y1FTR1huak9NV1VDTUEySVhmR2tPdG9GT3pwSlJNNWlvLURBWF9tVnFsbmFBNXhqSl8wVjBGUk1YNEU4TGt6Q0c2ZENuZUhXMXJkVEJYYTFZclRxVG5STFlXOTJaNm9waEJ5c2hmSXNGRkhVMVRjYWtYdlZQZTdTSWlmcTE1Y3l1M0xkSmdjYXlNeHgwQ3ViZUpCRzgxdw?oc=5",
           "pub": "Fri, 04 Dec 2026 22:46:00 GMT",
           "source": "Investor's Business Daily"
-        },
-        {
-          "title": "Why Nvidia Stock Is Down Today and Broadcom, Oracle and AMD Are Falling With It After a Report That OpenAI’s Revenue Stalled at $50 Billion - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUzdVSmg1dzd5blVScHktcWo3d2pVY09KYU1MNE82R0dsMHlZaTM1cEh6cmlYNldVNDVDcGxybnFHUEpJdTJSZlZabTZVUW92cFlBYzFwXzhwZ1Y0bVlnUmxobzBELXQxLW56X1JCYXVGWkRGQXlDb19IamtCdDhHVlhuNW1vVk9VajNUZFJyek85QTcyMnRr?oc=5",
-          "pub": "Fri, 04 Dec 2026 10:53:00 GMT",
-          "source": "Yahoo Finance"
         }
       ]
     },
@@ -147,10 +147,10 @@
           "source": "TradingView"
         },
         {
-          "title": "Advanced Micro Devices (NASDAQ:AMD) Stock Rating Lowered by Wall Street Zen - MarketBeat",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOMmZycFhGa2xZTlJ3UXZwdGJfbjVfa1M1WGlLZEpSbFRuaVhKNUdnN2JMYUp2SHFYelI0VnJtbm5qcFBpWmRUNHY4Y0dLV2FMMHFjd3FWZl9PMkhpaUtWbVQ3UzR0RjU4ZjFvblVFUWU4QngtLVp0T2RuZGxHZlhWQ3o3OGxIbHRsMjFremxzakFRY3Y4XzB0a3R3bEZxN1JmMUdKazN5ZVFBVnVmV3FNZmUtdG9hQlRDLVVWOGkwUU54Ny1Mc0NuQXFpN0RFN1Zp?oc=5",
-          "pub": "Sat, 05 Dec 2026 06:33:34 GMT",
-          "source": "MarketBeat"
+          "title": "AMD Rises 6%, Intel Advances 4% as Chip Traders Pick Winners; NVIDIA Dips as Jensen Huang Faces Senate Hearing - 24/7 Wall St.",
+          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNX2cyWHJ6akpQLUp5dGV6bEtXR0dmb3EwWmhJQ3VwaWNUTDdJOGVmZnZwa1FGZ3FrS1VEZk5rel9iYjFlcTRLeG80aHZsS01va1MxcC1xVnRiZGhmb1JVWG8yNU9HSjZkY1IwTUtkQzM4RTVNYlVUMWFtUG5XTmIwRTUtZFI5dzJvU2x6MHRrTnVfdlQ1QXlvaTFfMGJlMFU1VFJERHdaeWM0TVI5bWxjei13TUJQd2pKSk0wQVN2R3VMejVVbDNYSFNoQTdQX1JFNXc1T21yV2lNMkZHYkQybG03emE?oc=5",
+          "pub": "Thu, 03 Dec 2026 16:05:00 GMT",
+          "source": "24/7 Wall St."
         }
       ]
     },
@@ -205,16 +205,16 @@
       "name": "IREN",
       "news": [
         {
-          "title": "IREN Stock Falls in Pre-Market as Top Analyst Cuts Price Target by 22% — Here’s Why - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNU5QTTBLcHdubzgyNWZTVmN5ZjFGN3B4aXNHc2VMNlNIVFB5MW5NTEhEYWQzZ0M3dWVQNXI3OGhXamNJYWw4aUZMWnkwUTZYdTlpdEplbjN2c1dIb0ZKLVc3S0tfWmFQekplVzhaNGZuckdvT01ZT3lSWWpEa3hIMll4WlRiY3FOUnIxNTQtYzB4YjBoM3Mw?oc=5",
-          "pub": "Wed, 02 Dec 2026 21:36:29 GMT",
-          "source": "Yahoo Finance"
-        },
-        {
           "title": "What's Going On With IREN Stock Friday? - Benzinga",
           "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOeXJZWFU4YmNILTlvVDBDOXFnUTVaNWVYWk45SmVjR0JBRnpmMzFscnNROHpuYVdCRzRnLVJPdnhjRzZkRlZQOXhLWmlJSkNjY3VsbWlpd1AtSnJ5MllPMWN1eFE4S0IyQUoyTE16LXJHQXJUTnU4SHh2eDAxUEMza2VwaWJjWFBnTUtuYVRwS0VlbzRUTjBveVhCdWxMTkhGS2c?oc=5",
           "pub": "Fri, 04 Dec 2026 14:33:12 GMT",
           "source": "Benzinga"
+        },
+        {
+          "title": "IREN Just Plunged 10% as OpenAI’s Revenue Report Hits AI Cloud Stocks. Here’s What It Means for a 66-Year-Old With $100,000 in IREN - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQ1kwRVJualRYVnEyT3BpZURHalJINWFEdmtHbEVERno1eGVIc2p3RlBnNTBsQUZPMW1ZMVNRZURCeG43UWNURlg2TTFHSld6NVp1TEY4MGFpMHIyMGJfOS1UbzdVVVE0UVZ4WFBLODE1aEtJcFktVl9lcVF0UHVqUlU0cG9GSVlXaHo0aVVhQ2I0ZmMwR3c?oc=5",
+          "pub": "Fri, 04 Dec 2026 20:05:44 GMT",
+          "source": "Yahoo Finance"
         },
         {
           "title": "IREN Ltd.: A Cheaper Stock In A More Expensive Financing Environment, But I'm Waiting On The Sidelines - Seeking Alpha",
@@ -223,10 +223,10 @@
           "source": "Seeking Alpha"
         },
         {
-          "title": "IREN’s AI Cloud Revenue Hit $200 Million as Its Next Milestone Slipped - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeko3dVVscU15NjNuUktOLXlCMU5ieHZCanZ0WTJmS1pzZTlscWVYMFUzbWsxOEx0MzdYbTBWbEZFbU14el95bUd2TFEwdE9YOUpHVmNhN0QzS0xZVmhPUUJDb1JlOERqZ3pkVlBfMkhXeVdKSF9TMG5IZlRETDVPU2o4SjVYU0NUY3FNVDZUTF9HOW8?oc=5",
-          "pub": "Sat, 05 Dec 2026 13:00:47 GMT",
-          "source": "Yahoo Finance"
+          "title": "IREN stock gets a tough reality check from Wall Street - TradingView",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcjdlQkRNbE1MX0tXOVhlTDVLa21tVG1ySzAxeHZzajh1SkN0T0lyd3NQRFY1cFRIT2o5Snc0ZzdtaW41Qjh5M1Blc1dLYS1hX1NpbVQ3UFhTTUJ6SzhRekdtQjBvZnNLUGV5SWYxQWFzQjlaZjNGQ0Q5OUprTlBPQWtLUmhLZFpMeVp4dXNXcW5VNTZmckFsNnhlTThqNDN6bFpkdGlWSzJpVFo0QXMtNDItR1U?oc=5",
+          "pub": "Wed, 02 Dec 2026 16:57:42 GMT",
+          "source": "TradingView"
         }
       ]
     },
