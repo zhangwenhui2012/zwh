@@ -1,25 +1,19 @@
 {
-  "updated_at": "2026-12-07T18:00:54.412651+00:00",
-  "updated_at_display": "2026-12-07 18:00 UTC",
+  "updated_at": "2026-12-07T18:30:41.410830+00:00",
+  "updated_at_display": "2026-12-07 18:30 UTC",
   "quotes": [
     {
       "symbol": "NVDA",
-      "price": 129.5,
+      "price": 129.895,
       "prev_close": 138.80999755859375,
       "high_52w": 243.37,
       "currency": "USD",
       "yahoo_name": "NVIDIA Corporation",
       "exchange": "NasdaqGS",
-      "day_change_pct": -6.707007940594381,
-      "drawdown_pct": 46.78884003780253,
+      "day_change_pct": -6.42244630458306,
+      "drawdown_pct": 46.62653572749311,
       "name": "NVIDIA",
       "news": [
-        {
-          "title": "Nvidia’s stock drops as 10-Q delay raises fresh questions for investors - MarketWatch",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQem1WMmxfYlZIbktTTEhyNkg2YmdGbnc2ZjByaTAzYnlCSThYM1pPM3JRZ2U1QnExNFVrc0tEaGcwRlNUU1NlZUlNQnNSdUNSdGgycnQ2LWxjWVl4UWVhSWMwbXBYYmFzVjh0ZkxLUDVuNmtMT1JYMkg5Uks5SnR1d0l2THJVMm9XZkd1ZW4yVFhXeFQ0b2ZjQUxfT2J4ekZCbDJYbGVCR29CMEJqMUNQa2NVMA?oc=5",
-          "pub": "Mon, 07 Dec 2026 15:39:00 GMT",
-          "source": "MarketWatch"
-        },
         {
           "title": "23/5 trading's first night: Nvidia's overnight traders won back nearly $80 billion - Yahoo Finance",
           "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPdXQteDlicU4xNW9qWlFHeWhUN3cxb2lnMHZZY1l2ejN5QkJUQ3hIU2hicGtKTlN6TDZqZlowTnlPZV8tX1dWVGVIRGhsdDh6dDF6ZjlzbGp2TERYdTdCY1dLTmVUek9UaUg3VS1oT0hjQ3pTT3padUY5dnpOd3lKZTRzNXVlVTh6RGpJNEt5TlJ2aXNlS1hFMHc0M1VDX2x4WFNVRHZHdjBweTBINHctYWN6SnkxaXhXWWY3T2RvTmJWbzZjOTF4X192dnRkcGs?oc=5",
@@ -27,29 +21,35 @@
           "source": "Yahoo Finance"
         },
         {
-          "title": "Fox Business correspondent mocks Trump when Nvidia nose-dives at opening stock bell - The Independent",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTVdxRTZ4MjRZbm9YX3lzSXotMWZiYldBbmJ6R1hKd1I3TktDVlZxMWNzNEdMQWV6a0p1c3ljb2dVT3hLWk5ySFdYd3E4WVFZNGdfZnRvd01pemZEUXBfWHBLejc1NERZRnNRLWwtM2dyRmwyODYzMjZqa2hxTjlkb254UjVNVnU3VG1vU0Q0aktXWnZzNzdCcG5aYlF2VmdBekJXQzMtcTNHakM1b1EyUTBEQ0ZPdnRUYk4yRg?oc=5",
-          "pub": "Mon, 07 Dec 2026 17:38:00 GMT",
-          "source": "The Independent"
+          "title": "What Is Going on With Nvidia Stock? - The Motley Fool",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNUUhCelQxTUt5V1VqOFF3NlctdDRtYUg5YlBWQXhHb0JwMG9reTQxTUFYbklPRnd5UEpnUmtoRWE0WnlBSTU1QnExNjZ5UmFaSkpfUlN0N3phaEhrZExVeVYzOElxdlFqTl9pYzB4WVdtcU1UVE5CbTNBZk52N3dacV80Zw?oc=5",
+          "pub": "Mon, 07 Dec 2026 18:15:02 GMT",
+          "source": "The Motley Fool"
         },
         {
-          "title": "How Jensen Huang Avoids Paying Taxes on Billions Worth of Nvidia Shares - The New York Times",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOVDVGM2stbnNEMlFtQ0NocEhIc1dldVJBX0pZOTBTazRFME5hMEg2bFRuOU5zWFRPN1ByOHVMRDlVaWlwSTI4b1pWZWhBY2hRYmhfX1F5OGQ3X1Z1ZzN4R2tmY0xiUmJxUXZhbTBMX1RYQm9oa1ljS0RaTGZzbDYwUTl0S2c0TVJfeUE?oc=5",
-          "pub": "Mon, 07 Dec 2026 15:18:30 GMT",
-          "source": "The New York Times"
+          "title": "Jensen Huang's odds of exiting Nvidia again are nearly a coin flip as a key Nvidia filing deadline looms - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNOGd6Y0ViSWlzcnZaekdCTDdIMnM3RGw2ODI5NDduZjZrYWZWOGdWWkp2M2VycDZmTmxmZlVrVWg5QW43V3Nxa05udU9OMms1c2xWX3BzTUNkbEdBSlpFc0VpZWNCM05ZTk53ZjBMS2dBTWFhR1JYYlh4OTZ2ZEs2aXd2RktZaEVKWFRydkNUNDAzQzExcUctTWs5cXBEcEVxeTJXRmk2MzJoNlhoNnBvenlRTjRkbVlUOTljeEota1M3UjNsZFQ2aWg0YllqVVZRNU9FM3F2ZGtIR0tLekxobzBvNU5zcEphbEJTZTE4M0F3dw?oc=5",
+          "pub": "Mon, 07 Dec 2026 17:56:47 GMT",
+          "source": "Yahoo Finance"
+        },
+        {
+          "title": "Stocks fall as Tesla and SpaceX scrap merger talks, Nvidia pressured again: Live updates - CNBC",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1hU1NKZ1A4OWdGOTJMMzhmZi1OT3lkX3hnWnczRUlDZXQzLVYzRS1heE45aDJPeVRHVm96V2RhM0NmQlBMZUdacnVzYWZ6ZzJIYURGUVZxZTdhX2RxWjkyR2ZEWmg3UlQtV1VXSlZnQnZ6bW5mTjFR0gF8QVVfeXFMT042YU9QN01fWUxiTEpXNVJMc3lIOHl3ZjBOOG00X3ZmZXNxX3gzZDdodlQyY0VGbF9YMUh1WERBQTQtbURMSHV0bGFad2FJLVBDeWR3Z2tDdzJIaWRreDZST1hFNjRCUkYxT3JkQWcyX3JWVncyYXhUdTVnTg?oc=5",
+          "pub": "Mon, 07 Dec 2026 16:17:59 GMT",
+          "source": "CNBC"
         }
       ]
     },
     {
       "symbol": "META",
-      "price": 651.415,
+      "price": 653.5,
       "prev_close": 625.7000122070312,
       "high_52w": 779.8200073242188,
       "currency": "USD",
       "yahoo_name": "Meta Platforms, Inc.",
       "exchange": "NasdaqGS",
-      "day_change_pct": 4.109794996209805,
-      "drawdown_pct": 16.465980113130517,
+      "day_change_pct": 4.443021775708438,
+      "drawdown_pct": 16.198610722704863,
       "name": "Meta Platforms",
       "news": [
         {
@@ -57,6 +57,12 @@
           "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWE9oSW5uQXY4UkpsUndiZjRKWVFPRHV5TlVlWk80a3RwcWpQd3JFYjlaLTFqOTVnbmNfb1RNMGhKbXdSdlh1QUZRaTFFdHFPZkROQXlKREV6dkcwY0R6eFNRVU1LVXQ2cEM0cXM0bUw2QmkxSkU5UzkwcWhjRjNUcnpFNHFOSGlRZXpENzFidHQtTGF1bmo4?oc=5",
           "pub": "Mon, 07 Dec 2026 15:31:37 GMT",
           "source": "Benzinga"
+        },
+        {
+          "title": "Meta, Reddit, or AppLovin? Why Investors May Want to Pounce on 2 of These Ad Stocks Right Now but Wait on the Third. - The Motley Fool",
+          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxORldSbVBPZzdibW9NcnRpRXFkaXoxdEQ1Z0pBWDF3aXJ6WTlxSENwTWRDQ1MtSTM3MDBhc1EtTkd5OEtXUXFXVUFMbVRfY043NDRxMHA4NmZ1cm40T2xsRTJuRnd2NTN5M3lHWV8wRGFmMDdONWFFNG1HeDlMZ0p0TlRUMGcyb1FIQnZkWWp5YWszQ3ZsRDktNVdjaEY5NjFucXVnWmFJeFZQcUU3MVQyRUdYQVZMalIxbXhIcXdjaHZwOVJpbWNEWEhwdEdCRFdUWDQ1SWlMeGZBMmtLUkZqRlh5azVxbjhsemZz?oc=5",
+          "pub": "Sun, 06 Dec 2026 17:00:02 GMT",
+          "source": "The Motley Fool"
         },
         {
           "title": "Meta Platforms, Inc. Class A Common Stock (META) Stock Price and Data - Business Insider",
@@ -69,31 +75,31 @@
           "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9IS2FfbUIwT0FxZjV1MkxHbDFTclh6c19DcXJEYTJCUVJ2a2I5Z0xDUkdZMmpuWjlwSlB6SzFwY0JYdDJsa0FDODJrWVhyVHVJUFV4aWdTZ2tOTkxGaGZmT0RPREU2ejBEZDI0Uw?oc=5",
           "pub": "Mon, 07 Dec 2026 14:53:00 GMT",
           "source": "Barron's"
-        },
-        {
-          "title": "Meta, Reddit, or AppLovin? Why Investors May Want to Pounce on 2 of These Ad Stocks Right Now but Wait on the Third. - The Motley Fool",
-          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxORldSbVBPZzdibW9NcnRpRXFkaXoxdEQ1Z0pBWDF3aXJ6WTlxSENwTWRDQ1MtSTM3MDBhc1EtTkd5OEtXUXFXVUFMbVRfY043NDRxMHA4NmZ1cm40T2xsRTJuRnd2NTN5M3lHWV8wRGFmMDdONWFFNG1HeDlMZ0p0TlRUMGcyb1FIQnZkWWp5YWszQ3ZsRDktNVdjaEY5NjFucXVnWmFJeFZQcUU3MVQyRUdYQVZMalIxbXhIcXdjaHZwOVJpbWNEWEhwdEdCRFdUWDQ1SWlMeGZBMmtLUkZqRlh5azVxbjhsemZz?oc=5",
-          "pub": "Sun, 06 Dec 2026 17:00:02 GMT",
-          "source": "The Motley Fool"
         }
       ]
     },
     {
       "symbol": "AVGO",
-      "price": 307.78,
+      "price": 308.71,
       "prev_close": 317.17999267578125,
       "high_52w": 495.0,
       "currency": "USD",
       "yahoo_name": "Broadcom Inc.",
       "exchange": "NasdaqGS",
-      "day_change_pct": -2.9636146329664212,
-      "drawdown_pct": 37.82222222222223,
+      "day_change_pct": -2.6704057227339764,
+      "drawdown_pct": 37.634343434343435,
       "name": "Broadcom",
       "news": [
         {
-          "title": "Broadcom Reports Dec. 9. History Says What the Stock Usually Does the Month After Its December Report. - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNR0NTUzN3MHRzZnZuWFBWLVdxZXR1SUEyNl9tUkVGbHg2eWdtOS1maTRlMy1mUFUwcnJPT0JHUmFzcHBOUVJuWG5Obkp0elpnSno3eUs4QmVBdkVIZ21Sb0lKeEcyMGIweE40cFBya1FpSU05NWwtWlZOYy1BcXptWURWMUd6cWtyZE1PMFhKNU1nV19WcmxORU1Oaw?oc=5",
-          "pub": "Mon, 07 Dec 2026 04:56:00 GMT",
+          "title": "Broadcom Stock Outlook Ahead of Earnings: Will it Rebound or Fall Further? - Benzinga",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQV3N0LVZKRkNLUWRMS1NqdjRsZkJPc2w2WUhOZmRKWkRBZFVRRTU4emw5RmlFdy12Wk9USjZHUkxVTnZwdk9uMDlydUJwMEQ4OGpHMGJxQmlLdllKVGZtb09fVTQwZjVHcnliSFpRaklCc2RIMTd4OVN2RnJjcXVTT2pzUkkyMGpqVkNxLVIzanJuTnMtUjFRS0cyd3ktaHE1QkZzT0FOcWdtdGVOcVFEY2J3WTNlYjBLV2RnTHBSVkM2RXgwTnhodg?oc=5",
+          "pub": "Sun, 06 Dec 2026 18:45:05 GMT",
+          "source": "Benzinga"
+        },
+        {
+          "title": "Why Are Broadcom (AVGO) Shares Falling On AI Demand And Regulatory Worries? - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSmoyVERGYXpyOE5Wb1dkNEVQcXFjVkVWd1VuVmFKQWxSNlhGY0Q5Wk1CTUpzQWVQUTVPM3VZUWx3ZlV3dmlnOEphd0pUTUJFcnpIWVE4Ymhxc2hOY3c2MllMaUVXeUhVLWM0V3pITnpJZUZPTzhrYUhZcldqWmxaeXJWQTQ5TWlVY0wzeE9jcElGcmpGUUE2Nl8wRXc?oc=5",
+          "pub": "Sun, 06 Dec 2026 23:13:15 GMT",
           "source": "Yahoo Finance"
         },
         {
@@ -107,25 +113,19 @@
           "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYl9SVTJaclBySUo2bnhIRlNoX1hlYkFPV2ZMTDZpY014RmVqVXVnNDlyR2xlNklULXBzdmp1QXNWWmFXZTJxR0lmNUFwc05ic2d1OGdnZVUweUoyaGo1VEEwTlFoRWp6Z2JxRzB4NnhvanVLTEFyNXc2XzdESTBqSzNJZ2V0MkptaXdLX2s4VlZTeUZMeFN1alprdFFtbkZ0?oc=5",
           "pub": "Mon, 07 Dec 2026 10:30:59 GMT",
           "source": "Morningstar"
-        },
-        {
-          "title": "Opinion: 16x Earnings Would Put Broadcom Stock Back at $482. Its 5-Year Average Is 24x - TIKR.com",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQV3hVRkpsMi1uUkZ3ZmJOVUVSS1ItYXNpT2N2RXhRUzRTczZWc3NqYUs4YnNKQ09QSGwtM1RGQTgybU9pVC1QcjhqTmVQb3JzVGtGejZSM1dQTWxaNWNfY0FaaWRCMFNGQm5BSlRQdFJ1eXFaWnExRE1IZ3ZSaGZvcGJwMDVMSUFkNE1ocWhvM3ZGNXRremk3UjdGZGJUenBzM2tOeTZkVG9qYXMzdFE?oc=5",
-          "pub": "Mon, 07 Dec 2026 12:25:39 GMT",
-          "source": "TIKR.com"
         }
       ]
     },
     {
       "symbol": "AMD",
-      "price": 426.615,
+      "price": 428.29,
       "prev_close": 451.1400146484375,
       "high_52w": 658.52001953125,
       "currency": "USD",
       "yahoo_name": "Advanced Micro Devices, Inc.",
       "exchange": "NasdaqGS",
-      "day_change_pct": -5.436231292307165,
-      "drawdown_pct": 35.216092548913764,
+      "day_change_pct": -5.0649496623002825,
+      "drawdown_pct": 34.96173429854617,
       "name": "AMD",
       "news": [
         {
@@ -135,16 +135,16 @@
           "source": "Benzinga"
         },
         {
-          "title": "NVDA Vs. AMD: Why This Analyst Sees Nvidia Maintaining Its AI Chip Dominance Over AMD - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORFNURGplNUxsV1NPVTdVS3h3WGEyMnlnLTRSRGxFYUl0cUJXZ1RsMG9kYzlZUHF6dmJ5VlhSUmVGQ0doRGdvUnJlOVhrYnRTRFRIUTFOWE5xNTR6UFRGTFBDbmxUYUc4bnFWN1J2UTRud0t3WjJQMGNudWFaNC03eTVFb19GeG1VZmZfMlA1OUZuQQ?oc=5",
-          "pub": "Mon, 07 Dec 2026 05:15:00 GMT",
-          "source": "Yahoo Finance"
-        },
-        {
           "title": "Jim Cramer Says Sell Nvidia Stock and Calls AMD \"Such a Buy Here\" - 24/7 Wall St.",
           "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeUZDYnFnMGg3dmtERXlXb2o2NUFiOU9yVVRRWXYxSDNuTGIzbDVrc1Y1V01Hbkt4X1I0aDk5NW5ZQWEtdWhMZk1YTDVaMTc2d1dWSlNpNDNZaW5CZDNWcnJxSFd2eFZRdGpHempDWkxERWZoTm50Nk02UUtucVg0OU13ZGRlX3oxMENaSkFZeVJJNXhFcHVuVVRzZmlBWkpxeEZCNElwcEVtQ2s?oc=5",
           "pub": "Mon, 07 Dec 2026 13:13:00 GMT",
           "source": "24/7 Wall St."
+        },
+        {
+          "title": "NVDA Vs. AMD: Why This Analyst Sees Nvidia Maintaining Its AI Chip Dominance Over AMD - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORFNURGplNUxsV1NPVTdVS3h3WGEyMnlnLTRSRGxFYUl0cUJXZ1RsMG9kYzlZUHF6dmJ5VlhSUmVGQ0doRGdvUnJlOVhrYnRTRFRIUTFOWE5xNTR6UFRGTFBDbmxUYUc4bnFWN1J2UTRud0t3WjJQMGNudWFaNC03eTVFb19GeG1VZmZfMlA1OUZuQQ?oc=5",
+          "pub": "Mon, 07 Dec 2026 05:15:00 GMT",
+          "source": "Yahoo Finance"
         },
         {
           "title": "$1,000 in AMD 10 Years Ago Is Worth $52,889 Today. $1,000 in the S&P 500? Just $3,329 - TIKR.com",
@@ -156,14 +156,14 @@
     },
     {
       "symbol": "RKLB",
-      "price": 53.59,
+      "price": 53.9,
       "prev_close": 55.93000030517578,
       "high_52w": 151.0,
       "currency": "USD",
       "yahoo_name": "Rocket Lab Corporation",
       "exchange": "NasdaqGS",
-      "day_change_pct": -4.183801702856836,
-      "drawdown_pct": 64.50993377483444,
+      "day_change_pct": -3.629537446986078,
+      "drawdown_pct": 64.3046357615894,
       "name": "Rocket Lab",
       "news": [
         {
@@ -194,14 +194,14 @@
     },
     {
       "symbol": "IREN",
-      "price": 13.305,
+      "price": 13.38,
       "prev_close": 14.479999542236328,
       "high_52w": 70.70700073242188,
       "currency": "USD",
       "yahoo_name": "IREN LIMITED",
       "exchange": "NasdaqGS",
-      "day_change_pct": -8.114637979158793,
-      "drawdown_pct": 81.18290994925607,
+      "day_change_pct": -7.596682161679409,
+      "drawdown_pct": 81.07683841571183,
       "name": "IREN",
       "news": [
         {
@@ -325,9 +325,9 @@
           "source": "Yahoo! Finance Canada"
         },
         {
-          "title": "NORBIT – Mandatory notification of trade - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZ05ramhDRm9LMUhKX3VyV0ZvMWx2S2VhNHNvZ0RpTGhGWm8zbnJpMHhDZmFGRDVTbVNsVHVEYTlxbF9QQ0lsNHU5RWEtVUZ3Si16YlRld0tpLWtyWHMxbzVvQ2pHRWFLOGFyNUkzRy1vSGdqQ3Ewcl9RYk5hQmNRMVBxaFUtZzN2dzBsLVBIc0VYOGJIekphcWV3cl9VdmRSTWc?oc=5",
-          "pub": "Tue, 17 Nov 2026 08:00:00 GMT",
+          "title": "Key information relating to the cash dividend to be paid by NORBIT ASA - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQYUlXd1U0VUlXWktaQmc0Q1k3Zm45dXZGUWtXOUdua2s5N1p1SkZDWHcySEFYaW5lTm1uenpkVWRoNmhEWE92VDJYQWRBSnJjMEtDSktkR2xPSUtnUC15M3lnTWRUOEx0N3FwdVdtdGRuaFlTLVJmT2czT2VBRlNpOGVJWHhYUS1VcmhfQlhVcDhJeWxxa29OUEFmRFdRdXh6blRveTd3?oc=5",
+          "pub": "Wed, 11 Nov 2026 08:00:00 GMT",
           "source": "Yahoo Finance"
         },
         {
