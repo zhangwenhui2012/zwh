@@ -1,19 +1,25 @@
 {
-  "updated_at": "2026-12-08T14:30:41.518523+00:00",
-  "updated_at_display": "2026-12-08 14:30 UTC",
+  "updated_at": "2026-12-08T15:00:54.142878+00:00",
+  "updated_at_display": "2026-12-08 15:00 UTC",
   "quotes": [
     {
       "symbol": "NVDA",
-      "price": 131.905,
+      "price": 131.001,
       "prev_close": 130.8699951171875,
       "high_52w": 243.37,
       "currency": "USD",
       "yahoo_name": "NVIDIA Corporation",
       "exchange": "NasdaqGS",
-      "day_change_pct": 0.7908649204775366,
-      "drawdown_pct": 45.80063278136171,
+      "day_change_pct": 0.10010306999339037,
+      "drawdown_pct": 46.17208365862678,
       "name": "NVIDIA",
       "news": [
+        {
+          "title": "Nvidia stock poised to snap 4-day losing streak as Trump defends company, chip sector stabalizes - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZW1BZWFpbjl3SXFSMU9LcDRRbU5GbUdtc1I4X2MxZU5XNlBuZ25vOE1PUFJ6b0tZQW0tX2RNaGpONW9TLUh1bFQxV3JmX2JXaGQ1NWlHd2N6QzdoR0x2c1JxOTlpSGpyWEstbzY5M05GdXp3UzB1TG9wUU5UX2w1OFpuUkFkTDhJWWZ6NVR6dTgxbHJJQTQxelFiVUZqZU1MVlRWOTgydGZkWlRHOG1wTTBsaVQ5a0JyY0hJbzFQY19NaERaWFlwaWYycjJVLUFObktJbmcyRFlXaXJkUFFGMw?oc=5",
+          "pub": "Tue, 08 Dec 2026 14:46:22 GMT",
+          "source": "Yahoo Finance"
+        },
         {
           "title": "Trump faced up to $104 million in Nvidia-linked stock losses before helping reinstate Jensen Huang - CNBC",
           "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPT05SQ2lCQXZRaEJjT2VzLWUxOFRkUnNfalh5V19yRF9Yc0JLSDFLNEhGNk1iN0VJYkl1VG8wMzRBVUs3WXE4ZE1PNk1zZW1xcENwMzhMdU93QmJ4MWc3TjctcnUxb0ZWUlgxZVU0TFQtYzVsd2V6dGhxa1M0NGp6LVBhMDZJTWvSAYwBQVVfeXFMT09saHlrZzBiZnpnM1kzSmhIRzdjaXk5LUZ4R1lBaWF5S3lBemx4Nk82dDljdFg3dVVMamREMElreng3cjB6TUZrc2M2cWJFeDkyUTRhTmZheFZCanhPaHVyVnhVeHlLNndLSGpXLWk2dmhCXzR1Ylh3MURGOHNWUUQ4OUh4V1k1a1EzT3U?oc=5",
@@ -21,35 +27,29 @@
           "source": "CNBC"
         },
         {
-          "title": "Jensen Huang's odds of exiting Nvidia again are nearly a coin flip as a key Nvidia filing deadline looms - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNOGd6Y0ViSWlzcnZaekdCTDdIMnM3RGw2ODI5NDduZjZrYWZWOGdWWkp2M2VycDZmTmxmZlVrVWg5QW43V3Nxa05udU9OMms1c2xWX3BzTUNkbEdBSlpFc0VpZWNCM05ZTk53ZjBMS2dBTWFhR1JYYlh4OTZ2ZEs2aXd2RktZaEVKWFRydkNUNDAzQzExcUctTWs5cXBEcEVxeTJXRmk2MzJoNlhoNnBvenlRTjRkbVlUOTljeEota1M3UjNsZFQ2aWg0YllqVVZRNU9FM3F2ZGtIR0tLekxobzBvNU5zcEphbEJTZTE4M0F3dw?oc=5",
-          "pub": "Tue, 08 Dec 2026 09:42:03 GMT",
-          "source": "Yahoo Finance"
+          "title": "Nvidia's Greatest Asset Is Also Its Greatest Risk. Here's Why. - The Motley Fool",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOakNOc2s2TFg3OFktVlNyR0lpOTN3NXBvOEVaNk1yd2ItQ2lNUnZ3d1BQaEt6cXNLcG5qcGs1YVdrQVpnM29ITDJkeExfTHRHeUpLaHNCV3ZRSEtlUFhEVkpWQU1zUGFWc1JZMGlrS2ExZFFhNnhRc2NDTTBVRUhqTUpXOVhXSFNVM2Y2NjVob2RadHdWV0NLT0dPR2ctbzdQU3hjQlNB?oc=5",
+          "pub": "Tue, 08 Dec 2026 14:30:02 GMT",
+          "source": "The Motley Fool"
         },
         {
-          "title": "Jensen Huang's Return Sent Nvidia Soaring. Here Are 3 Artificial Intelligence (AI) Stocks That Didn't Bounce and Could Be Next. - Nasdaq",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZ3cySVNCQVJWaF9ZdXF3S3h5Zm9ibGNES1plYXhmZjNwbjVfUjQzVGtnSDVDS3pHTTNYNTNIUm0zZ0NQcUlpMG5sMURid0QwZ05CSUpBVHZXSktXM1dMUE1KSnJhSjVBSkNZak5WY2JvSWRhVXJmS0Y1bVRFTmZkZlJ3bk52cE15Mmp3N25CQ280VG9vYWtxWnJNT05iUWFialpoSURUcmpZNy1nMkZ2bURTYmtaMzFl?oc=5",
-          "pub": "Tue, 08 Dec 2026 14:02:00 GMT",
-          "source": "Nasdaq"
-        },
-        {
-          "title": "Tech Futures Rise; Market Nears Bearish Signal - Investor's Business Daily",
-          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOLUhjR21JcWJVYmR1SW9hQy1EaTdDelROVWxGcTh1WnBzUDJNdmJyc2pEY2Y2eTJiMDQxUDQ3WUZ3TTBDMEdZdXlYbncxeGphV2liQ1lhd1pud2VMNm1qVzhrdXlpZjMtbWF3MHhKYUtDejRhN3RLSVR1YlhfR1RpcE55WmNMR2hndlZRbG1NbWE4Z3RsREtzaFBORl9wLXBLbTc1TzcxQ0NFcy1QYk5JWmh5Mmd0QWlIWnlxTkdoUVNVQXEwRUVsaWo3WWJha2QwcGo5MzNYcGFia09P?oc=5",
-          "pub": "Tue, 08 Dec 2026 13:02:00 GMT",
-          "source": "Investor's Business Daily"
+          "title": "How Jensen Huang Avoids Paying Taxes on Billions Worth of Nvidia Shares - The New York Times",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOVDVGM2stbnNEMlFtQ0NocEhIc1dldVJBX0pZOTBTazRFME5hMEg2bFRuOU5zWFRPN1ByOHVMRDlVaWlwSTI4b1pWZWhBY2hRYmhfX1F5OGQ3X1Z1ZzN4R2tmY0xiUmJxUXZhbTBMX1RYQm9oa1ljS0RaTGZzbDYwUTl0S2c0TVJfeUE?oc=5",
+          "pub": "Mon, 07 Dec 2026 15:18:30 GMT",
+          "source": "The New York Times"
         }
       ]
     },
     {
       "symbol": "META",
-      "price": 659.785,
+      "price": 660.54,
       "prev_close": 650.5999755859375,
       "high_52w": 779.8200073242188,
       "currency": "USD",
       "yahoo_name": "Meta Platforms, Inc.",
       "exchange": "NasdaqGS",
-      "day_change_pct": 1.4117775528334957,
-      "drawdown_pct": 15.392655509839068,
+      "day_change_pct": 1.5278242832871871,
+      "drawdown_pct": 15.29583829651947,
       "name": "Meta Platforms",
       "news": [
         {
@@ -80,14 +80,14 @@
     },
     {
       "symbol": "AVGO",
-      "price": 311.42,
+      "price": 310.477,
       "prev_close": 310.2200012207031,
       "high_52w": 495.0,
       "currency": "USD",
       "yahoo_name": "Broadcom Inc.",
       "exchange": "NasdaqGS",
-      "day_change_pct": 0.38682186015567804,
-      "drawdown_pct": 37.086868686868684,
+      "day_change_pct": 0.08284403916110201,
+      "drawdown_pct": 37.27737373737374,
       "name": "Broadcom",
       "news": [
         {
@@ -103,29 +103,29 @@
           "source": "Yahoo Finance"
         },
         {
-          "title": "What to Watch for in Broadcom Earnings as AI Jitters Pressure Shares - Morningstar",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYl9SVTJaclBySUo2bnhIRlNoX1hlYkFPV2ZMTDZpY014RmVqVXVnNDlyR2xlNklULXBzdmp1QXNWWmFXZTJxR0lmNUFwc05ic2d1OGdnZVUweUoyaGo1VEEwTlFoRWp6Z2JxRzB4NnhvanVLTEFyNXc2XzdESTBqSzNJZ2V0MkptaXdLX2s4VlZTeUZMeFN1alprdFFtbkZ0?oc=5",
-          "pub": "Mon, 07 Dec 2026 10:30:59 GMT",
-          "source": "Morningstar"
-        },
-        {
           "title": "Opinion: 16x Earnings Would Put Broadcom Stock Back at $482. Its 5-Year Average Is 24x - TIKR.com",
           "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQV3hVRkpsMi1uUkZ3ZmJOVUVSS1ItYXNpT2N2RXhRUzRTczZWc3NqYUs4YnNKQ09QSGwtM1RGQTgybU9pVC1QcjhqTmVQb3JzVGtGejZSM1dQTWxaNWNfY0FaaWRCMFNGQm5BSlRQdFJ1eXFaWnExRE1IZ3ZSaGZvcGJwMDVMSUFkNE1ocWhvM3ZGNXRremk3UjdGZGJUenBzM2tOeTZkVG9qYXMzdFE?oc=5",
           "pub": "Mon, 07 Dec 2026 12:25:39 GMT",
           "source": "TIKR.com"
+        },
+        {
+          "title": "What to Watch for in Broadcom Earnings as AI Jitters Pressure Shares - Morningstar",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYl9SVTJaclBySUo2bnhIRlNoX1hlYkFPV2ZMTDZpY014RmVqVXVnNDlyR2xlNklULXBzdmp1QXNWWmFXZTJxR0lmNUFwc05ic2d1OGdnZVUweUoyaGo1VEEwTlFoRWp6Z2JxRzB4NnhvanVLTEFyNXc2XzdESTBqSzNJZ2V0MkptaXdLX2s4VlZTeUZMeFN1alprdFFtbkZ0?oc=5",
+          "pub": "Mon, 07 Dec 2026 10:30:59 GMT",
+          "source": "Morningstar"
         }
       ]
     },
     {
       "symbol": "AMD",
-      "price": 432.6,
+      "price": 419.11,
       "prev_close": 428.69000244140625,
       "high_52w": 658.52001953125,
       "currency": "USD",
       "yahoo_name": "Advanced Micro Devices, Inc.",
       "exchange": "NasdaqGS",
-      "day_change_pct": 0.91208041622762,
-      "drawdown_pct": 34.30723635282419,
+      "day_change_pct": -2.234715618943234,
+      "drawdown_pct": 36.35576936623243,
       "name": "AMD",
       "news": [
         {
@@ -156,14 +156,14 @@
     },
     {
       "symbol": "RKLB",
-      "price": 55.0,
+      "price": 54.695,
       "prev_close": 54.4900016784668,
       "high_52w": 151.0,
       "currency": "USD",
       "yahoo_name": "Rocket Lab Corporation",
       "exchange": "NasdaqGS",
-      "day_change_pct": 0.9359484415922542,
-      "drawdown_pct": 63.576158940397356,
+      "day_change_pct": 0.37621272750706125,
+      "drawdown_pct": 63.778145695364245,
       "name": "Rocket Lab",
       "news": [
         {
@@ -194,16 +194,22 @@
     },
     {
       "symbol": "IREN",
-      "price": 13.24,
+      "price": 13.03,
       "prev_close": 13.270000457763672,
       "high_52w": 70.70700073242188,
       "currency": "USD",
       "yahoo_name": "IREN LIMITED",
       "exchange": "NasdaqGS",
-      "day_change_pct": -0.22607729260566653,
-      "drawdown_pct": 81.27483861166105,
+      "day_change_pct": -1.8085941935537704,
+      "drawdown_pct": 81.57183890558485,
       "name": "IREN",
       "news": [
+        {
+          "title": "Why Is IREN Stock Sinking Monday? - TradingView",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMUM4MjJIYnFGdWxKS3AyNllDRFNfbjVKdHdVR3A3N0hmVzdBb3BwYjllS00zM09ES3owUEJUdVppNzRvVUhjZzRod3JzajZLQ2FBRThjUTlyOUxPU2k3eEVERzRGd2ZQRXM4cWR4cWg0Nkd1ZkJfUFdwVXVWS3lEcFhudTY2bEhOaS1QcUo5X3Z4VzQ4SVE?oc=5",
+          "pub": "Mon, 07 Dec 2026 15:54:19 GMT",
+          "source": "TradingView"
+        },
         {
           "title": "Why Is IREN Stock Sinking Monday? - Benzinga",
           "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVTBXakYxNHFZSWdrZzBNcmZRcUZXX3RhSEhFTEpNdU8yakRueDdJdHRiRmQ4dEV6V3hNN0IzVGdoUHRjUDYxQlVmOUZiNmVkSGxEdUFCdjRzNFNYSXM1UW5zNjN6VTZ2TkhlejV1bWZ0RU5FY2dUWlBVMnNpTEZtb1duX3E2QnY0Z3I3czRB?oc=5",
@@ -211,35 +217,29 @@
           "source": "Benzinga"
         },
         {
-          "title": "CoreWeave, Nebius, and Iren stocks sink as analyst cuts neocloud spending forecast - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxONmt0QzhUVDI1blJaaU14Mm1URlY0MENweV82QTBGdk9sdU5jOGpyNVpxRzFzbHFWekpZV1lYLXEzb2JOM2hMYmJyREhubUY1clR1SWdGNmZ6S2JkT2lpX3lUMW5abnhUYWZGaEhiN0xLVTdsYlpEUm44NXZudXNobDVaZUE5SEY1akdCWVFxeUNyTXVpakdCSU04T1A3ZVZwc2lsUkU2aF9tQmQyZlVMODlZeWJ6Z0I2WGpOSlUwUGszekhDNkZLOWt0WW1rNEFRWjY0?oc=5",
-          "pub": "Mon, 07 Dec 2026 15:50:17 GMT",
-          "source": "Yahoo Finance"
-        },
-        {
-          "title": "IREN Limited: The $6 Billion Question Behind The 70% Crash - Seeking Alpha",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNWR6Z2RmVlZVS2d5V19ISWVyai1YcXRvXzUxQzZaM0tGSnB0eFc1SU5QSmpLX0ZpYmJrSXFMWnFoOGt5QWZzQnYwLWgxV1V5S2V6N3JiX056UUQ0b28wdnN2STU2SUpWUjVEN0ZJWDNhYnJmOXY5T3NzSk5SUEJnTlZ6b1FhUjRYSmJfc3FzcTVpdGdVcU1xTE1qa2g?oc=5",
-          "pub": "Tue, 08 Dec 2026 09:59:50 GMT",
-          "source": "Seeking Alpha"
-        },
-        {
           "title": "Why is IREN stock sliding today? - Investing.com",
           "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSklZRFc0M1I5M0pvQ2xsa1dRaWgtdkNsM0VKVExvVk95UU9zQnk3YjVhTzBaWC1lVnhrUHBXd0wwZEEzb2VtOE5ETkduaGNPRnJocVRsdlJBRGpUSGFaMGRBM1RYQ3JlTEtfakhIa0FET3hDRGIwQUh4RTlvNzlnSGtodFZrTlBFYnlfbXJZWUNXR25fRTRROA?oc=5",
           "pub": "Mon, 07 Dec 2026 14:53:47 GMT",
           "source": "Investing.com"
+        },
+        {
+          "title": "IREN Is Signaling The Top Of The AI Spend Cycle (NASDAQ:IREN) - Seeking Alpha",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcDZ6enJSWUhfc2lZNFVoMVN5SURGck5HbG1lbmJoVVNjbXZFdUo3Z2JJVzhVWUEzY2tXRkptUjJ1UTBZZUwxUGgtM0ttdkRDdnB5MjRzMEFoaWh0NHBMN0E4SHlLVUNQZ2JtQnJ1cHo4ZFZQemJ3YTVqX09RalJpeFZ4VUxHd2M3YlZxLV9xYk5Jdw?oc=5",
+          "pub": "Mon, 07 Dec 2026 06:50:16 GMT",
+          "source": "Seeking Alpha"
         }
       ]
     },
     {
       "symbol": "MILDEF.ST",
-      "price": 268.4,
+      "price": 269.2,
       "prev_close": 268.6000061035156,
       "high_52w": 282.5,
       "currency": "SEK",
       "yahoo_name": "Mildef Group AB",
       "exchange": "Stockholm",
-      "day_change_pct": -0.07446243446419264,
-      "drawdown_pct": 4.991150442477884,
+      "day_change_pct": 0.2233782140172894,
+      "drawdown_pct": 4.707964601769916,
       "name": "MilDef Group",
       "news": [
         {
@@ -255,29 +255,29 @@
           "source": "Bloomberg"
         },
         {
-          "title": "Mildef Group AB (8QA.HM) cash flow - Yahoo Finance Australia",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5wQ1gyM3RxUnQ5aVZxanJSVEt5QVhCRWpQOFJuUUFhYmJBZ0FxMWJ3TTRGWEFLSUJPbWoteF9yalloaXI1bnhFeml6ZjlCSVZnU2dpMmVhNzA0MUNzV2taVlNn?oc=5",
-          "pub": "Fri, 04 Dec 2026 14:04:35 GMT",
-          "source": "Yahoo Finance Australia"
-        },
-        {
           "title": "MILDEF Forecast — Price Target — Prediction for 2027 - TradingView",
           "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9hWW9rMkp5VFlIZmlhT1RWd3k5bVQyVTVlLXktUHJfNm43Qld6bURaV0wwTDN1ZmJwZ0c2c2FPNV8wRVYyaVRRNndDaUZOeHdPQTkwS1doZUdWQ180N051Ym91OXZxYW9YRklxUFRIcVFJOFJxbXFVSEl2dWg?oc=5",
           "pub": "Thu, 25 Jun 2026 11:58:03 GMT",
           "source": "TradingView"
+        },
+        {
+          "title": "Mildef Group AB (8QA.HM) cash flow - Yahoo Finance Australia",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5wQ1gyM3RxUnQ5aVZxanJSVEt5QVhCRWpQOFJuUUFhYmJBZ0FxMWJ3TTRGWEFLSUJPbWoteF9yalloaXI1bnhFeml6ZjlCSVZnU2dpMmVhNzA0MUNzV2taVlNn?oc=5",
+          "pub": "Fri, 04 Dec 2026 14:04:35 GMT",
+          "source": "Yahoo Finance Australia"
         }
       ]
     },
     {
       "symbol": "IVSO.ST",
-      "price": 200.2,
+      "price": 201.0,
       "prev_close": 197.39999389648438,
       "high_52w": 332.0,
       "currency": "SEK",
       "yahoo_name": "INVISIO AB",
       "exchange": "Stockholm",
-      "day_change_pct": 1.4184428521228443,
-      "drawdown_pct": 39.6987951807229,
+      "day_change_pct": 1.8237113550284358,
+      "drawdown_pct": 39.45783132530121,
       "name": "Invisio",
       "news": [
         {
@@ -308,14 +308,14 @@
     },
     {
       "symbol": "NORBT.OL",
-      "price": 179.9,
+      "price": 179.7,
       "prev_close": 178.5,
       "high_52w": 244.8000030517578,
       "currency": "NOK",
       "yahoo_name": "NORBIT",
       "exchange": "Oslo",
-      "day_change_pct": 0.7843137254901992,
-      "drawdown_pct": 26.51143882462945,
+      "day_change_pct": 0.6722689075630188,
+      "drawdown_pct": 26.593138170016196,
       "name": "Norbit ASA",
       "news": [
         {
@@ -325,22 +325,22 @@
           "source": "Yahoo! Finance Canada"
         },
         {
-          "title": "4NK.HA Interactive Stock Chart | Norbit ASA N Stock - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBBZG9BOGdxVXBzckxsbU9ERm5GbEx6cVo2dnM3SGsxQ2JfY2FfbkdxcHZMWUc0LWtuWHRaQ1FPZlhGLW01cmlYdHFESXE3ZEE?oc=5",
-          "pub": "Mon, 07 Dec 2026 17:21:14 GMT",
+          "title": "NORBIT – Mandatory notification of trade - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZ05ramhDRm9LMUhKX3VyV0ZvMWx2S2VhNHNvZ0RpTGhGWm8zbnJpMHhDZmFGRDVTbVNsVHVEYTlxbF9QQ0lsNHU5RWEtVUZ3Si16YlRld0tpLWtyWHMxbzVvQ2pHRWFLOGFyNUkzRy1vSGdqQ3Ewcl9RYk5hQmNRMVBxaFUtZzN2dzBsLVBIc0VYOGJIekphcWV3cl9VdmRSTWc?oc=5",
+          "pub": "Tue, 17 Nov 2026 08:00:00 GMT",
           "source": "Yahoo Finance"
-        },
-        {
-          "title": "Learn Why The Bull Case For Norbit Stock Could Change Following Defence Contract Win - Webull",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBnNGRvcGtNV2dJY3EyemV2T0p3MXpDcFJUQkhnamNpQjV5LUp4T2xGcnhWX1VFejlhY0xodHZhMDRHMG0tNlJOUmlyTkV5djh3ampmYkp2Yjg?oc=5",
-          "pub": "Fri, 13 Nov 2026 08:00:00 GMT",
-          "source": "Webull"
         },
         {
           "title": "NORBT Forecast — Price Target — Prediction for 2027 - TradingView",
           "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1GWDVHdEMzX0ZmeXk5cEpuZ3F4WFNMZm5jMzhFOEsxc0Q5TnV5YUdWcWh0VXd1c29jdGl5R0hneDJTaXBwclB1V2E4Q2ZzWWpEYkZ5UDFPRTZGZjVxOXlNcUhJQ2V1ZTliemxPRnJZYzVsR3hKV3Rr?oc=5",
           "pub": "Fri, 26 Jun 2026 13:15:32 GMT",
           "source": "TradingView"
+        },
+        {
+          "title": "Earnings call transcript: Norbit posts record Q2 2026 results as shares slip - Investing.com",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOWHEtbDhsdG8wNFpzR2c3M2owbGJUMG83S3pydVBzMklzS1VNQVVKS3ZSN2FpeHRhTmstQ1R0ZVlSOElqd3BnQ1RvWUNyVzQwOXdKNkNBc2dZWG1PYTZlQUtaS28zRXJFQ0N2UmEyeV9FcmN0cTQ0VXVmWVhndEoxSldfMERMdzNnUDltam9IbFhucjBhZFk5d3FCamp2bURVMk8tUGdUNG4tN24xSVpTTkFvbzJNeE11NnJpeW9ISTZ4TDJxS2g4ZFJaSQ?oc=5",
+          "pub": "Thu, 13 Aug 2026 07:00:00 GMT",
+          "source": "Investing.com"
         }
       ]
     }
