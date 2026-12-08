@@ -1,19 +1,25 @@
 {
-  "updated_at": "2026-12-08T00:30:37.812399+00:00",
-  "updated_at_display": "2026-12-08 00:30 UTC",
+  "updated_at": "2026-12-08T01:00:51.537781+00:00",
+  "updated_at_display": "2026-12-08 01:00 UTC",
   "quotes": [
     {
       "symbol": "NVDA",
       "price": 130.87,
-      "prev_close": 138.80999755859375,
+      "prev_close": 150.57000732421875,
       "high_52w": 243.37,
       "currency": "USD",
       "yahoo_name": "NVIDIA Corporation",
       "exchange": "NasdaqGS",
-      "day_change_pct": -5.720047329618427,
+      "day_change_pct": -13.083619821973706,
       "drawdown_pct": 46.225911164071164,
       "name": "NVIDIA",
       "news": [
+        {
+          "title": "Nvidia stock leads chip sector lower as Micron gets a downgrade - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcEdETFVqbnRSOG1HV3VoejA5TjZFMkFucm5qejNhb1FQdWZINFBUUm1EUFVIWGZFX1pQV3o5elg0OE1ReGtXVlFNWjQ0RDAtSGpLNU5Za2ZOblEzM1F2UjZkLWk3SE1Ea3FoYlg1VnRWeTlMdzl4VFE1OEgwMmM4cUYzOTNka0Y5Y0ZqUlhjbmtNaFcyUlk0cjN4QmdDWG4tQXZVUmNRYUZuOFBlVldpSQ?oc=5",
+          "pub": "Mon, 07 Dec 2026 19:43:21 GMT",
+          "source": "Yahoo Finance"
+        },
         {
           "title": "NVIDIA stock slide worsens even as Vice President Vance supports Huang - NBC News",
           "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQekVJQmxpQlRnZ0FpOUFybE1zQ1pvWUMxWU40YWxubTJwVjE4NDN0b3hEclQ5YmxEWXhTWWswVFJ6Q1RuV2FPeUJqdUtETGlzTU5wY0h5VVR1SjFMVmphemZNLUIzQ28xSzBXdlBWOXBNNTRtN3ZuMlVlQW1kR19pOGpqZXhVR3pmNGFwam9JV1FkQjd2N1JHTGdVOXhxUjFJSnRVSlNDbDdYQThBRGhMWEVPQW5UNk9sRC1EdzBaX3B6VE9O?oc=5",
@@ -27,28 +33,22 @@
           "source": "The Motley Fool"
         },
         {
-          "title": "Nvidia Stock Has Lost About 45% Since Its October Record. Here's Why I'm Staying on the Sidelines. - The Motley Fool",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNa3FSeWVva0pxX0tUeGN4blhKeUJmWTZnMmxqTWsybi1ybjl3YVVTU3NyM2xqZF82TnRqRTBlUE15S1MwdUduZjNmUEhTcmVVSURoaTVCQXFKV3REUmUzajlHMTduY1gtTlV0NU1Ta2EwWXZuZjZQd3dFQzBKc0RJTE11ZXFZbHNLVFJvMGkwQy1YUVJCQmFZYWZibW5QOUQ0N3BqWHhxd3RXQUJwS2FJWkxNUXU3eWF4Uk1lVEEwWVpNM29XV016Q0NNZTZVbVh2Y3NlTA?oc=5",
-          "pub": "Tue, 08 Dec 2026 00:18:00 GMT",
-          "source": "The Motley Fool"
-        },
-        {
-          "title": "Stocks fall with Tesla, Nvidia; US yields and dollar ease ahead of Fed - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRjl1dU1ObkZRWVdHZ1VuZkNpU3NJeW5JS1BtSU95X3lXS01yXzY0MHBNWGZWbzItZTYwYUZBNzY2ZHMxUlMtWm5yUGUwMTduMjFkVWhCd2Y2QmhpaThLNG9hUVRXQ3ZyZnE4WGNPQUw4bko2eGFrdl8xeG14REJkdExaOA?oc=5",
-          "pub": "Mon, 07 Dec 2026 22:39:54 GMT",
-          "source": "Reuters"
+          "title": "Nvidia Shares Extend Losses as Accounts, Huang Future in Focus - WSJ",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTDZwcUtoZUJzWWkwcE41c1dFUDhmVVpvdklKenNfWjdGRnJ4LXJvOUYxeG5ITnZVTTJ3UklUUXRBY1FjZUY4cEgzNUFlbWlzZnV4ci1HQmt0c1RlNWxFb0NvR3FRQzdFS1E5bWRXVWZLWnJzcmVNcHNZdUR6VlZvekpvME1SMjltM01kOG11ZkZsWFh0M2thM3hrWC1KN0p1UzVIcG90clQ?oc=5",
+          "pub": "Mon, 07 Dec 2026 14:24:43 GMT",
+          "source": "WSJ"
         }
       ]
     },
     {
       "symbol": "META",
       "price": 650.6,
-      "prev_close": 625.7000122070312,
+      "prev_close": 627.510009765625,
       "high_52w": 779.8200073242188,
       "currency": "USD",
       "yahoo_name": "Meta Platforms, Inc.",
       "exchange": "NasdaqGS",
-      "day_change_pct": 3.979540883360232,
+      "day_change_pct": 3.6796210219816468,
       "drawdown_pct": 16.57049140962782,
       "name": "Meta Platforms",
       "news": [
@@ -81,12 +81,12 @@
     {
       "symbol": "AVGO",
       "price": 310.22,
-      "prev_close": 317.17999267578125,
+      "prev_close": 344.0799865722656,
       "high_52w": 495.0,
       "currency": "USD",
       "yahoo_name": "Broadcom Inc.",
       "exchange": "NasdaqGS",
-      "day_change_pct": -2.1943353416038662,
+      "day_change_pct": -9.84073119438876,
       "drawdown_pct": 37.329292929292926,
       "name": "Broadcom",
       "news": [
@@ -97,10 +97,10 @@
           "source": "Yahoo Finance"
         },
         {
-          "title": "Broadcom vs. Marvell Technology: Which Is the Better Custom ASIC Stock to Own for the Next 5 Years? - The Motley Fool",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQaFVHbmx2YjNVVmc3LTRxTDRrOHA1dGphWVRjU1VrcGtQZUROQ283TUhQamRja2loUXFaUGJJck9xOGVPSFVoOExIdXhoR3I2M283d1hzWE9QbVdYRXZYVlNvWFZRNTFxNkdBa1BhM0x5MXZCaFlORDk4UmwzQmFwYk96TU5feC1RTXNjVkRNRmdwZTViYUxrVk1hay1yMUZYbWxocmhXQUdzdXh2aDYtbHFLRFVZeVBuVUxGaEJ1Z2p3MmZBcUFqSEZBajh3QUlkbHVHRDJR?oc=5",
-          "pub": "Sat, 05 Dec 2026 17:15:02 GMT",
-          "source": "The Motley Fool"
+          "title": "Opinion: 16x Earnings Would Put Broadcom Stock Back at $482. Its 5-Year Average Is 24x - TIKR.com",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQV3hVRkpsMi1uUkZ3ZmJOVUVSS1ItYXNpT2N2RXhRUzRTczZWc3NqYUs4YnNKQ09QSGwtM1RGQTgybU9pVC1QcjhqTmVQb3JzVGtGejZSM1dQTWxaNWNfY0FaaWRCMFNGQm5BSlRQdFJ1eXFaWnExRE1IZ3ZSaGZvcGJwMDVMSUFkNE1ocWhvM3ZGNXRremk3UjdGZGJUenBzM2tOeTZkVG9qYXMzdFE?oc=5",
+          "pub": "Mon, 07 Dec 2026 12:25:39 GMT",
+          "source": "TIKR.com"
         },
         {
           "title": "What to Watch for in Broadcom Earnings as AI Jitters Pressure Shares - Morningstar",
@@ -119,12 +119,12 @@
     {
       "symbol": "AMD",
       "price": 428.69,
-      "prev_close": 451.1400146484375,
+      "prev_close": 490.42999267578125,
       "high_52w": 658.52001953125,
       "currency": "USD",
       "yahoo_name": "Advanced Micro Devices, Inc.",
       "exchange": "NasdaqGS",
-      "day_change_pct": -4.976285392447898,
+      "day_change_pct": -12.588951246421217,
       "drawdown_pct": 34.90099202980168,
       "name": "AMD",
       "news": [
@@ -157,12 +157,12 @@
     {
       "symbol": "RKLB",
       "price": 54.49,
-      "prev_close": 55.93000030517578,
+      "prev_close": 60.130001068115234,
       "high_52w": 151.0,
       "currency": "USD",
       "yahoo_name": "Rocket Lab Corporation",
       "exchange": "NasdaqGS",
-      "day_change_pct": -2.574647411619129,
+      "day_change_pct": -9.379678975435644,
       "drawdown_pct": 63.9139072847682,
       "name": "Rocket Lab",
       "news": [
@@ -195,12 +195,12 @@
     {
       "symbol": "IREN",
       "price": 13.27,
-      "prev_close": 14.479999542236328,
+      "prev_close": 16.299999237060547,
       "high_52w": 70.70700073242188,
       "currency": "USD",
       "yahoo_name": "IREN LIMITED",
       "exchange": "NasdaqGS",
-      "day_change_pct": -8.356350693982503,
+      "day_change_pct": -18.588953244681015,
       "drawdown_pct": 81.23240999824337,
       "name": "IREN",
       "news": [
@@ -211,9 +211,9 @@
           "source": "Benzinga"
         },
         {
-          "title": "VARA Kept Its IREN Bet. Can the Bitcoin Miner’s AI Cloud Pivot Pay Off? - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeVI4S0dCTFJoQms4emYyZ3B4S1FaVUl0d2ExSnpkaHVvZ0ZJNC14VXRCNU5OQUl2YXdrSXZiakpKRjc5NENydzhRdVlXLUFJaGw3TTFOV3VsNEVwU2JWYnV2cEVPS3NSRVp5dHpmbU1SOURBRC11b3NGSG80RGgzN2dsX2QxdzZtMGFoRW84YkVCVzFF?oc=5",
-          "pub": "Mon, 07 Dec 2026 01:02:00 GMT",
+          "title": "Hold IREN Between $11.50 and $17: Caught Between BlackRock’s Buying and Deep AI Data-Center Drawdowns - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOOWI1YXgteFlFSWExb1Z6ZHpCSENDS2ZoMUZlU0lBazFnY3lUQTlvZWdoZGZMYTJ6SWlrZklPeDNNcmtnRk1kU0J0Nk8wMnpXNk1YU0ZoaE80a052VVhVNkx0QXplNEZJcVFKeEQ4RTlteTFYQjZoS0RsNVM4OWVKaTI1dDVNNDVRTFlaMUF3Zjhldw?oc=5",
+          "pub": "Mon, 07 Dec 2026 15:45:11 GMT",
           "source": "Yahoo Finance"
         },
         {
@@ -223,10 +223,10 @@
           "source": "Seeking Alpha"
         },
         {
-          "title": "IREN Stock Sinks, but Still Offers 281% Upside — Here’s Why - TipRanks",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZ0hFU0V0NGJEcnNNY0h5Zk1FVmQ1Y3B2TEx6R2MzdTNZd0ZybTRvR3FZeUZPN0NmdDhDLTAzMkVDaW1WN3hxS2FFLVhIZ0o0ejN0OFhUOGR6czBVWV9VZzJkVkRTU0Z2OXZaTmMyZ2MxMktTcXNyZTFtRGVuVFZweFdWdHp5cnZ6YVhFRg?oc=5",
-          "pub": "Fri, 04 Dec 2026 21:29:59 GMT",
-          "source": "TipRanks"
+          "title": "'Nearly Every Enabling Condition Has Since Weakened,' Says Bloomberg Intelligence's Mandeep Singh of AI Cloud Spending. IREN Is Down 8% and Has Lost 65% This Year - 24/7 Wall St.",
+          "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxOY1VEYkh4bjlZbnRleXpueDFyRVVvZGZVdlFNMzJPeDduWTd2Q1VoRWNzYTh2Yl9kNklGQ243aUdIZV84aGJkTkFGNndwaTl0RjRjRzV0N20tMlBwNXk1c2ZoWEhFQ3pMNE9ENnJwZFYxbHpYM3l6SUpjeWVtb2lsN0taeHlMeWFBVUsybDFuVEJraDEzOXVkVkxQdGM2SHY4Q2xabTBLWTh4VHM2YVFST2RaM0ttNXhTN284YjJMTFVENDN0MC1oWGpYRUswcWNqa0FJa3RYTTJsT0Y0UWppRm9nQW40WERFSHZKSnZOcU51eXJtR01Najc0b2FzSGtGN3JJQVZBaDQ1VGxFNV9FZ2FFUmI5NUg2Vm9yX24weEhEcmZ6Q3c?oc=5",
+          "pub": "Mon, 07 Dec 2026 20:03:00 GMT",
+          "source": "24/7 Wall St."
         }
       ]
     },
