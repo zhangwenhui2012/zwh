@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-09T20:00:47.397589+00:00",
-  "updated_at_display": "2026-12-09 20:00 UTC",
+  "updated_at": "2026-12-09T20:30:45.266192+00:00",
+  "updated_at_display": "2026-12-09 20:30 UTC",
   "quotes": [
     {
       "symbol": "NVDA",
-      "price": 131.37,
+      "price": 129.715,
       "prev_close": 129.86000061035156,
       "high_52w": 243.37,
       "currency": "USD",
       "yahoo_name": "NVIDIA Corporation",
       "exchange": "NasdaqGS",
-      "day_change_pct": 1.1627902222018587,
-      "drawdown_pct": 46.02046267000863,
+      "day_change_pct": -0.11165917886188631,
+      "drawdown_pct": 46.70049718535563,
       "name": "NVIDIA",
       "news": [
         {
@@ -42,14 +42,14 @@
     },
     {
       "symbol": "META",
-      "price": 647.625,
+      "price": 644.02,
       "prev_close": 660.6199951171875,
       "high_52w": 779.8200073242188,
       "currency": "USD",
       "yahoo_name": "Meta Platforms, Inc.",
       "exchange": "NasdaqGS",
-      "day_change_pct": -1.96709079550072,
-      "drawdown_pct": 16.951989700522933,
+      "day_change_pct": -2.512790293948466,
+      "drawdown_pct": 17.414275864784067,
       "name": "Meta Platforms",
       "news": [
         {
@@ -71,25 +71,31 @@
           "source": "Barron's"
         },
         {
-          "title": "Meta Platforms: MTIA Just Got A $20 Billion Price Tag - Seeking Alpha",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRk8zcWViTVBYSlZkZE9EUGZUTUUtT1lfOTA4YXUxOEd3bUdmci15UDlIN2IwWEpodDdCX1IyZkMxUG5QOTVmZmxSNWdhZmJHUm51dUxmNDIyd25rQ0c1TnJlOW1sQlBiV0J4TnJzRWpVOU1EaDFGVE0zYVhQNkhhaXdNYnV2eEZIVzRJYmNDVGRpdWVqcElCejBucHc?oc=5",
-          "pub": "Tue, 08 Dec 2026 11:28:15 GMT",
-          "source": "Seeking Alpha"
+          "title": "Meta Stock Jumps: What's Going On? - Benzinga",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWE9oSW5uQXY4UkpsUndiZjRKWVFPRHV5TlVlWk80a3RwcWpQd3JFYjlaLTFqOTVnbmNfb1RNMGhKbXdSdlh1QUZRaTFFdHFPZkROQXlKREV6dkcwY0R6eFNRVU1LVXQ2cEM0cXM0bUw2QmkxSkU5UzkwcWhjRjNUcnpFNHFOSGlRZXpENzFidHQtTGF1bmo4?oc=5",
+          "pub": "Mon, 07 Dec 2026 15:31:37 GMT",
+          "source": "Benzinga"
         }
       ]
     },
     {
       "symbol": "AVGO",
-      "price": 311.76,
+      "price": 308.745,
       "prev_close": 312.0400085449219,
       "high_52w": 495.0,
       "currency": "USD",
       "yahoo_name": "Broadcom Inc.",
       "exchange": "NasdaqGS",
-      "day_change_pct": -0.08973482157868021,
-      "drawdown_pct": 37.01818181818182,
+      "day_change_pct": -1.0559570743145632,
+      "drawdown_pct": 37.627272727272725,
       "name": "Broadcom",
       "news": [
+        {
+          "title": "Prediction: This Stock Could Be the Next Broadcom - 24/7 Wall St.",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRjZCTzdQWnh4a0QxcWZZZERSNEFmTEdveFFsOVgzWHRUZzhZZmJ0ckFUeFhObWRiTGpyY2R3UnpNRlp3eE9ZVDhiUFZfd1p0dVZ0aERXeFRYTlo2aktyREpOYUJxV0hGbko0YnducDhCdlpzNlh2Y0d5dEpreG5QUm1KVno0WEhLQUpySU55MEpoRDlmVmhB?oc=5",
+          "pub": "Wed, 09 Dec 2026 17:33:00 GMT",
+          "source": "24/7 Wall St."
+        },
         {
           "title": "Why Nvidia Stock Is Rising While Chip Stocks Micron, SanDisk, and Broadcom Remain Volatile in Pre-Market, December 9 - TipRanks",
           "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRlE4bnlFRUdDWFQxYmc4ZmkwemxOYUlHMXdxMGlEOHZUcU4tbWktX0lQOWxQLWRMdUJScm9XNlBQUTdsamQwZm5UeEtEMFZxNnhJWThlWGh4bkZxN2tWeHRCRXEtZ25STjR5cXRLYzJxMXBobDdmQnVNQzJqb3UtUkkzbkR5a3EyUVhHWmdNRV9SQ0Q1RlRUeDM5SmZCNFl6bWxqSHlNZTdENEhNTHV0RXlwOXRPaDR3WGxjR3NwcU0?oc=5",
@@ -107,25 +113,19 @@
           "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPaEI4QURRbVhVQTYwQS1NVHFDX1Qxd0lmSW5BZXJCOTJmcXVMZVlIcDc4akVyZGpFVHotRE1lcEVBUlc3OE9GWXJqVkVfWklrd3dyZjg2N2JhMlRsTUVBWkJyNTc1d3UxQWh3Z0dmbl9SOFNfdl9iZ09iZ2h1UFhOeU4xLVBmaFM2RmF2ZDUzRjVwRlZsLUJhc3pnel9kTGVfMEYwLS11R0xlc05DdFc5Ymo1UGU3dEN2VWZVTmNxWmU?oc=5",
           "pub": "Wed, 09 Dec 2026 15:40:05 GMT",
           "source": "Yahoo Finance"
-        },
-        {
-          "title": "Nvidia, Micron, Broadcom, Coinbase, AeroVironment, and More Stocks That Explain Today’s Market - Barron's",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBGOEQyRmZDUDlCbjJTQWc1S2t5Ym90a2pQZXNfRVJVNXkzWXdoZEtTTko4cEY5MURsbDUwTC1JazdYUWRwYTNCb19rRVFRNjB6RldabkVkZ1BIUlpjME0wM2pTNkU?oc=5",
-          "pub": "Wed, 09 Dec 2026 17:09:00 GMT",
-          "source": "Barron's"
         }
       ]
     },
     {
       "symbol": "AMD",
-      "price": 429.72,
+      "price": 421.832,
       "prev_close": 418.9599914550781,
       "high_52w": 658.52001953125,
       "currency": "USD",
       "yahoo_name": "Advanced Micro Devices, Inc.",
       "exchange": "NasdaqGS",
-      "day_change_pct": 2.5682663653757536,
-      "drawdown_pct": 34.74458068778459,
+      "day_change_pct": 0.6855090231759784,
+      "drawdown_pct": 35.94241822742612,
       "name": "AMD",
       "news": [
         {
@@ -148,22 +148,22 @@
         },
         {
           "title": "Cathie Wood Just Bought $11 Million of Advanced Micro Devices Across 3 ARK Funds - TIKR.com",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSXdQYkRJcXdfN3gyb3ZvZHY5WWFKOVE5SDk2bkFUdnI1VS05YUpvYUVfOGEtLUYtMzZqYWp5TnpxWEFNUmx4eURvTzhCQm5DcXhRUGIzMjhmTHNVdDRrR2h0RDZNUkJsTF9KY2dXWnNlakFKR2ExVGhjbmgxMnoxd2JOWTU1Y1ViWTItWEtZcnhkOF9sZTNTMERsTTVEd1FJbDRCaFpMQ1hRMS1fTUtWajV5X3dZXy1IaVE?oc=5",
-          "pub": "Wed, 09 Dec 2026 18:00:00 GMT",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNT3ZxQmV5YVZTWVJaTjRLQTRiSVgtTlItVVMzU2RDajJKamV1aTBmU3gxbE5iUnJQdkE5TzVGdXZzLTBINnl5TzhFRThjZzY5cHlET19acjNVSzI2VzVOamFoSEFCZ2NtM0FqVXlJYWpoZUdMYmdLVEFZeTQ1Qjg1VnphdEc2dWl2dEV3VEZaOVVjOEJCZncxLTI0ZF9xWE0yTDFtc0l2b2k5cTFXT3dpQUhGRWhqSWlZTWNncTNwU0JjeWpwR2pQSkNLeXdIVC1Td0tVXzJRcVhFTFBjTEMw?oc=5",
+          "pub": "Wed, 09 Dec 2026 12:10:44 GMT",
           "source": "TIKR.com"
         }
       ]
     },
     {
       "symbol": "RKLB",
-      "price": 58.485,
+      "price": 57.1,
       "prev_close": 57.13999938964844,
       "high_52w": 151.0,
       "currency": "USD",
       "yahoo_name": "Rocket Lab Corporation",
       "exchange": "NasdaqGS",
-      "day_change_pct": 2.3538687866965993,
-      "drawdown_pct": 61.2682119205298,
+      "day_change_pct": -0.07000243275410749,
+      "drawdown_pct": 62.18543046357616,
       "name": "Rocket Lab",
       "news": [
         {
@@ -171,6 +171,12 @@
           "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWG1mSGFaWFc0QV84dVRoTWh2MDlESDNIUmZDTzhvS1JLTGs2dV92V2doWjdkWjNKXzI5TE5PaWJKMkZZY2lLMzBjZ2d4T3Zpc0VlbFptd01SVGh0Z2RmOTFpaFVRcHUtWGZ6OUVoVnFidWdEZVBaMURWRVhZUE1TekdNR1QxcDNxVUxic3dFbG5QSjYzVTdRV0FMeEkwQQ?oc=5",
           "pub": "Tue, 08 Dec 2026 18:00:04 GMT",
           "source": "Yahoo Finance"
+        },
+        {
+          "title": "Rocket Lab Is Down More Than 60% and Still Isn't Cheap. Here's the Price Where the Math Starts to Work. - Nasdaq",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNM0NrZlE5N0JicFVoSXhTckNLWmhtMExQYXlIZG03QUFKNkhPd3k2bVhzLUVEMUJQOE5qaVRZZlFKS3lLZUh0RlhGQVVhdmVjNllldFRKemYwLWNJM05GLVcyeXNZcGZYN1c0b1l1NnhFaTk5cGl2R2NBMlhGOWtQaWpVQXA2S3JsNjVVQVI5c182MjlQaUg0VzhudWhCS3FrV2hLMjZCREVXa21GNGZxSA?oc=5",
+          "pub": "Wed, 09 Dec 2026 19:20:00 GMT",
+          "source": "Nasdaq"
         },
         {
           "title": "Elon Musk’s SpaceX Will Launch Rocket Lab’s Satellites for the Space Force. Rocket Lab Just Rose 4%. Here’s What It Means for a 65-Year-Old With $100,000 in Rocket Lab - Yahoo Finance",
@@ -183,25 +189,19 @@
           "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaGdsSEJETHUtdy1teGIzWnNEdFU1dG5yZkhBd3ZjMUQ4a1JpSzh0LXFyVEpDM25RZnFJbWs3OVVlNlJLeWdFUEd1bWhldVNaREY3NXZxX2pYQzFQNmN6RHh2eURkaHYyLUt4aWZ3QWZvc3RVVkhyZTJFZmE4OE1wVUJVQUEwUDJTUS1qX2pYNzhGNEM2a0lhUmM4blQ5eU1LMmFydWkzd19ibHNNWDhLWktVTTNXdzdCWjB3SlpNUQ?oc=5",
           "pub": "Tue, 08 Dec 2026 17:15:02 GMT",
           "source": "The Motley Fool"
-        },
-        {
-          "title": "Rocket Lab Backlog Went to the Moon. The Stock Is Down Anyway. - Barron's",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4zTEhHLWx5TWVEM3pBUEJTNkpCbEJSR3ppeVpmVTUwaTNlRHlZa0kzeGVteGxUTmoxRWNhdHJjQnlBcDF0TExBWEpBMFdwRDhaRmpnVU5LSUdSUm54dFlxbkFmejRpRzZ2YWtwT25NdGtpSXpOVXNjYnlGa0JlUQ?oc=5",
-          "pub": "Tue, 10 Nov 2026 08:00:00 GMT",
-          "source": "Barron's"
         }
       ]
     },
     {
       "symbol": "IREN",
-      "price": 13.805,
+      "price": 13.74,
       "prev_close": 13.350000381469727,
       "high_52w": 70.70700073242188,
       "currency": "USD",
       "yahoo_name": "IREN LIMITED",
       "exchange": "NasdaqGS",
-      "day_change_pct": 3.408236745534695,
-      "drawdown_pct": 80.47576639229462,
+      "day_change_pct": 2.9213453736795914,
+      "drawdown_pct": 80.56769505469961,
       "name": "IREN",
       "news": [
         {
@@ -293,9 +293,9 @@
           "source": "TradingView"
         },
         {
-          "title": "INVISIO (Investment case): Strongest Q1 ever, new product ramp-up and Coast Guard catch-up in focus - Inderes",
-          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNUVVOQzBXNmhVb0FEWmFxRmJKRnphbk1tYTRMcnpvSjhmZjdnMGttQ29RcjBIdW5XZkc2MTdTQTlCR0NCRVl0YUdpS1NPZURHOW80NkNSV1RST1NYYmxzbFpYWnBVc2gwVTlSM0VHcVpLcHBndjA3MWp2VWFYVzVMR3gtb0tLaEJPTXg2bkdOeFdhS1Y1OXFobG1kMkhEbW0xV0RmTkZrdXRrUWJZa1RiN2Z4OEhWREx4MDRBelFZSGFZZERYTjVTVXlB?oc=5",
-          "pub": "Fri, 22 May 2026 07:00:00 GMT",
+          "title": "INVISIO (Investment Case): US recovery lifts Q3 orders, margins lag behind - Inderes",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZW9ZRndHZ3dhNnBwRENrRHNhYnlBVHh3WGxxdkxLaXhRZDhDY1lmSnc0bzg2SVVjVEtYUVRYZGdzSEV4Vm4taGpaU3R5Wi1DWDJSSTdWbi02SkJsTjEyaGtWU1A1dndKYnp6dmI0dUhwNUNJUXpFSHM2ZGNKT2swMWlRUzZXQ1VGSC0wYlhUYWhVMG5TTzlqenY3T184TkxDLXptcUR3bi0?oc=5",
+          "pub": "Tue, 10 Nov 2026 08:00:00 GMT",
           "source": "Inderes"
         },
         {
