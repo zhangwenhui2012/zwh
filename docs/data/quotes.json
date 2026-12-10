@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-10T14:00:48.685535+00:00",
-  "updated_at_display": "2026-12-10 14:00 UTC",
+  "updated_at": "2026-12-10T14:30:42.326723+00:00",
+  "updated_at_display": "2026-12-10 14:30 UTC",
   "quotes": [
     {
       "symbol": "NVDA",
-      "price": 132.82,
-      "prev_close": 129.86000061035156,
+      "price": 130.965,
+      "prev_close": 132.82000732421875,
       "high_52w": 243.37,
       "currency": "USD",
       "yahoo_name": "NVIDIA Corporation",
       "exchange": "NasdaqGS",
-      "day_change_pct": 2.2793773107471242,
-      "drawdown_pct": 45.42466203722727,
+      "day_change_pct": -1.396632451382571,
+      "drawdown_pct": 46.18687595019929,
       "name": "NVIDIA",
       "news": [
         {
@@ -42,14 +42,14 @@
     },
     {
       "symbol": "META",
-      "price": 651.17,
-      "prev_close": 660.6199951171875,
+      "price": 658.12,
+      "prev_close": 651.1699829101562,
       "high_52w": 779.8200073242188,
       "currency": "USD",
       "yahoo_name": "Meta Platforms, Inc.",
       "exchange": "NasdaqGS",
-      "day_change_pct": -1.4304736742809616,
-      "drawdown_pct": 16.497397619439525,
+      "day_change_pct": 1.0673122644233846,
+      "drawdown_pct": 15.606166318020694,
       "name": "Meta Platforms",
       "news": [
         {
@@ -80,14 +80,14 @@
     },
     {
       "symbol": "AVGO",
-      "price": 316.37,
-      "prev_close": 312.0400085449219,
+      "price": 327.35,
+      "prev_close": 316.3699951171875,
       "high_52w": 495.0,
       "currency": "USD",
       "yahoo_name": "Broadcom Inc.",
       "exchange": "NasdaqGS",
-      "day_change_pct": 1.3876398335166613,
-      "drawdown_pct": 36.086868686868684,
+      "day_change_pct": 3.4706214408055316,
+      "drawdown_pct": 33.868686868686865,
       "name": "Broadcom",
       "news": [
         {
@@ -109,23 +109,23 @@
           "source": "Investor's Business Daily"
         },
         {
-          "title": "Nvidia, Broadcom, Sandisk, Adobe, and More Stocks That Explain Today’s Market - Barron's",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBUOVI4eFk4SzN2MGFGQlF1TzdYSExSTVFaWjg1UVUwSjJENWN1b2QyM2ttTUdUVXdYRS1SaG45V3dLaTVRZ25mbmlNRXJTZTl1dXcyZTY2dlBzbS1hcUFKalRDVDA?oc=5",
-          "pub": "Thu, 10 Dec 2026 11:41:00 GMT",
-          "source": "Barron's"
+          "title": "Broadcom earnings, Micron's stock buyback, the Fed, & Nvidia: Key stories to watch - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPaEI4QURRbVhVQTYwQS1NVHFDX1Qxd0lmSW5BZXJCOTJmcXVMZVlIcDc4akVyZGpFVHotRE1lcEVBUlc3OE9GWXJqVkVfWklrd3dyZjg2N2JhMlRsTUVBWkJyNTc1d3UxQWh3Z0dmbl9SOFNfdl9iZ09iZ2h1UFhOeU4xLVBmaFM2RmF2ZDUzRjVwRlZsLUJhc3pnel9kTGVfMEYwLS11R0xlc05DdFc5Ymo1UGU3dEN2VWZVTmNxWmU?oc=5",
+          "pub": "Wed, 09 Dec 2026 15:40:05 GMT",
+          "source": "Yahoo Finance"
         }
       ]
     },
     {
       "symbol": "AMD",
-      "price": 437.85,
-      "prev_close": 418.9599914550781,
+      "price": 432.92,
+      "prev_close": 437.8500061035156,
       "high_52w": 658.52001953125,
       "currency": "USD",
       "yahoo_name": "Advanced Micro Devices, Inc.",
       "exchange": "NasdaqGS",
-      "day_change_pct": 4.50878578627891,
-      "drawdown_pct": 33.50999407555264,
+      "day_change_pct": -1.1259577560334821,
+      "drawdown_pct": 34.25864253782859,
       "name": "AMD",
       "news": [
         {
@@ -156,14 +156,14 @@
     },
     {
       "symbol": "RKLB",
-      "price": 58.06,
-      "prev_close": 57.13999938964844,
+      "price": 58.17,
+      "prev_close": 58.060001373291016,
       "high_52w": 151.0,
       "currency": "USD",
       "yahoo_name": "Rocket Lab Corporation",
       "exchange": "NasdaqGS",
-      "day_change_pct": 1.6100815893922347,
-      "drawdown_pct": 61.549668874172184,
+      "day_change_pct": 0.18945681038097265,
+      "drawdown_pct": 61.47682119205298,
       "name": "Rocket Lab",
       "news": [
         {
@@ -185,23 +185,23 @@
           "source": "The Globe and Mail"
         },
         {
-          "title": "AST SpaceMobile vs Rocket Lab: Which Space Stock Is Ready to Soar? - 24/7 Wall St.",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcE56OXRHOTNzcnJST1lqbGNjdDYxcUVuaC15bW1LVG5BLUw2QzdCUEF2cU16REFKdHBDRmpDaURhY2dBcG9kZDVaZUJSUDZRcksyWWdqZGpsTFc0TTJPZF92aEpOT1EtbjZCTGYtZzNjOUFkVWNySWNxMzRnUDk3RGl4UHNvUUI4R0pTaTloWVdCcmxBeWF4bGdMc0ZmNGpUY2xKWUJwSHRVVzJU?oc=5",
-          "pub": "Wed, 09 Dec 2026 15:48:00 GMT",
-          "source": "24/7 Wall St."
+          "title": "Rocket Lab Will Use “50% of Neutron’s Capacity” for Its Own Satellites: Straight Out of the SpaceX Playbook - TIKR.com",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNjlRUDNILUNHMjd3eWg5VFU2Q2kyNHE4TEpUS3ZqZmRUTldLbW04QnNZLWktam1WS2NkZHd0ODJQMU0tMHBmV0tQcXd3Znkxamp4WGVhVVdxZkFOV1RTdmZUdU85aVMwV3dablJodUVvbmZWNVNId2R1WDVndUJEMVdDVEtUT1hXWE9ybjM3YlV1UE1fTF9NWDdwRGd6dGJvMElWS0YxcVJxSGxlRGFhenhEQTBPVC1MSmlpa0hKSnhGb2pBTVRN?oc=5",
+          "pub": "Tue, 08 Dec 2026 22:42:20 GMT",
+          "source": "TIKR.com"
         }
       ]
     },
     {
       "symbol": "IREN",
-      "price": 14.29,
-      "prev_close": 13.350000381469727,
+      "price": 14.025,
+      "prev_close": 14.289999961853027,
       "high_52w": 70.70700073242188,
       "currency": "USD",
       "yahoo_name": "IREN LIMITED",
       "exchange": "NasdaqGS",
-      "day_change_pct": 7.041195443222799,
-      "drawdown_pct": 79.78983714204203,
+      "day_change_pct": -1.8544434049016165,
+      "drawdown_pct": 80.16462322723159,
       "name": "IREN",
       "news": [
         {
@@ -232,14 +232,14 @@
     },
     {
       "symbol": "MILDEF.ST",
-      "price": 283.2,
+      "price": 286.0,
       "prev_close": 282.20001220703125,
-      "high_52w": 285.1000061035156,
+      "high_52w": 286.3,
       "currency": "SEK",
       "yahoo_name": "Mildef Group AB",
       "exchange": "Stockholm",
-      "day_change_pct": 0.35435426991941965,
-      "drawdown_pct": 0.6664349571517624,
+      "day_change_pct": 1.34655833755987,
+      "drawdown_pct": 0.10478519035976647,
       "name": "MilDef Group",
       "news": [
         {
@@ -270,14 +270,14 @@
     },
     {
       "symbol": "IVSO.ST",
-      "price": 200.6,
+      "price": 201.2,
       "prev_close": 201.0,
       "high_52w": 332.0,
       "currency": "SEK",
       "yahoo_name": "INVISIO AB",
       "exchange": "Stockholm",
-      "day_change_pct": -0.19900497512438092,
-      "drawdown_pct": 39.57831325301205,
+      "day_change_pct": 0.09950248756218338,
+      "drawdown_pct": 39.397590361445786,
       "name": "Invisio",
       "news": [
         {
@@ -308,14 +308,14 @@
     },
     {
       "symbol": "NORBT.OL",
-      "price": 184.5,
+      "price": 184.1,
       "prev_close": 184.6999969482422,
       "high_52w": 244.8000030517578,
       "currency": "NOK",
       "yahoo_name": "NORBIT",
       "exchange": "Oslo",
-      "day_change_pct": -0.10828205281358609,
-      "drawdown_pct": 24.632353880734488,
+      "day_change_pct": -0.32484946299719114,
+      "drawdown_pct": 24.79575257150797,
       "name": "Norbit ASA",
       "news": [
         {
