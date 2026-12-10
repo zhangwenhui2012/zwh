@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-10T16:00:52.832885+00:00",
-  "updated_at_display": "2026-12-10 16:00 UTC",
+  "updated_at": "2026-12-10T16:30:43.143345+00:00",
+  "updated_at_display": "2026-12-10 16:30 UTC",
   "quotes": [
     {
       "symbol": "NVDA",
-      "price": 127.148,
+      "price": 127.502,
       "prev_close": 132.82000732421875,
       "high_52w": 243.37,
       "currency": "USD",
       "yahoo_name": "NVIDIA Corporation",
       "exchange": "NasdaqGS",
-      "day_change_pct": -4.270446477519886,
-      "drawdown_pct": 47.75526975387271,
+      "day_change_pct": -4.003920366633691,
+      "drawdown_pct": 47.60981222007643,
       "name": "NVIDIA",
       "news": [
         {
@@ -27,31 +27,37 @@
           "source": "The Motley Fool"
         },
         {
-          "title": "Stock Market Today: AI Trade Hit as Nvidia-Backed Nscale Pauses Anthropic Data Center - Barron's",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5RcVVla3Z3VDRmNFlaUHEyZy1BYUpoa0lVOEJZRjQzYnBCMXNFVWktLWxIbUxidmxDYkNOdjlZOUkyQW05X1RXNmVZSWJTTkJERlliVGdpZUF4Ny1PTFRJU2tUVnltVFBobllpeVlseHNwVUVqaGc?oc=5",
-          "pub": "Thu, 10 Dec 2026 15:23:00 GMT",
-          "source": "Barron's"
+          "title": "Nvidia board reduced Huang’s base salary to $1 after reinstatement - The Hill",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1yaDVnUUVQRG9wQ283OEdxV2x5ZFQwaENFazBCTmJoMFVvdm5HWk84MkhKeGRQZGxTUGQ4WW00SGtnVmVnQjdQRzZIc2ZlZEtuX2RPOXp1RnZoZkRBYlZHcWF4emNTLXQyWmw5SmJqRS1fcnRu0gF6QVVfeXFMUGxhMnVJYWVHazZGNFNRSXJCc01Sa2d5Y1h0aExGVmF1LUxDeTA2WXB1S1kzMVFmNjNPMlVLZ1FacUlic0NvY3RIVEE3dkVreVp5OFV4S1h4REtMMnZ5OWh3U19NSXJzN0Z1QnEzeHUyRHRNZl9KdUxrR1E?oc=5",
+          "pub": "Thu, 10 Dec 2026 02:09:00 GMT",
+          "source": "The Hill"
         },
         {
-          "title": "Nvidia’s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary - CNBC",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBzTjR6THFhMHlqM0NSSC1mWjZBTnU1Z3FUazNPLWZiV01UcTRCdGpwTWlnMW16MERHRkF3aUF1dGc2SEtfTE9zR0U1NERyZUlzN1lTNG9TaXIySXBVa2p3WUdTTXVyeFA00gFuQVVfeXFMT2Jla0RHODFsdURna2tpWF9ZMmJUVXRGNGZtQ2c1dEUtZVo1aXg2Ui03LU5OTWRIV3BJZjZXWW9RMzNySmQ3Y2oyQ3ZJU2RRQ2Y0ODZiZzV3UGF4emxlZDlLaVBkMU9tUk9pTmxtUFE?oc=5",
-          "pub": "Thu, 10 Dec 2026 03:04:00 GMT",
-          "source": "CNBC"
+          "title": "Stock market today: CPI report weighs on Dow, Nasdaq sinks with Jensen Huang's congressional hearing in focus - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNeVcwaXZETUI0WVFXY19BT0IwUEhhMUZtMjh4ZzVlUWppMjQzNVBEVnV1a2p5Rm9nS016eUZwVXNQS2E3VGVibWxLQnpyUmNRZTBNMnFCUmF1d25IakR0LWxRMmhGZnl5ZHZFQ0lPY3FSY2ZtV3ZUVFdCRURaMEd5aG9XN2FjWkFrMHA0emU4Y3VSTThOUW5ZZ1VqdmJPeTZKenBJcFg0bmRHMXdqNURxWUpnbXhpcVVFRXA2NjV6cW11RFBzYm02Q192RGt5ek1kQ1RmYjJ3a01uem5MOTVFRlp3SzBib0dDZXhGRkRRam56dw?oc=5",
+          "pub": "Thu, 10 Dec 2026 16:18:19 GMT",
+          "source": "Yahoo Finance"
         }
       ]
     },
     {
       "symbol": "META",
-      "price": 652.7,
+      "price": 653.74,
       "prev_close": 651.1699829101562,
       "high_52w": 779.8200073242188,
       "currency": "USD",
       "yahoo_name": "Meta Platforms, Inc.",
       "exchange": "NasdaqGS",
-      "day_change_pct": 0.23496431500204706,
-      "drawdown_pct": 16.301198498407743,
+      "day_change_pct": 0.39467683666222547,
+      "drawdown_pct": 16.167834389993995,
       "name": "Meta Platforms",
       "news": [
+        {
+          "title": "Meta Stocks Climb 3.98% as Muse AI Agent Launches Across the European Union - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNU2Q1WG1aT2JTdFRPdE82N1p2LXRQUXVCYjVoQ19EUXpVVFZtcjlMN3F6MjVndnZQRzBnRVBFZjRvZnVmdlFaYjhfOTNGLVJkRjhRSkJmNFRVVUlUWXk1djAtb2poSl9zcEd6NVBTeGxCNkhwMGJwZ0JnQUZQS0dMLVZReVduSko4NWowdmFJcS0?oc=5",
+          "pub": "Tue, 08 Dec 2026 18:37:14 GMT",
+          "source": "Yahoo Finance"
+        },
         {
           "title": "2 \"Magnificent Seven\" Stocks to Buy Hand Over Fist Heading Into 2027 - The Motley Fool",
           "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdVFjUXJQYVZvanlld1JHMnlkMlpOcGdPbGVfcm5TeXAyQy1TazQ5NWNWRnFlTjJUX1UtMy1yb183TjhRRDRydG9UWFlJLXlUVnZ3ZjlBZDlqSmJRWDY3ZHhUSWxSVldfcmhaVVVRSXVzNHJSSmV2cDVDV3RPMG16Yk5nRzhURTVmNmY4X21zMllVSFFJLXJNT3JTYjR5TW4wU1JN?oc=5",
@@ -59,73 +65,67 @@
           "source": "The Motley Fool"
         },
         {
-          "title": "$10,000 in Meta Stock vs. $10,000 in PLTR: Which Could Be Worth More by 2030? - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQaDFKTXhnQjhwaGxvYWRxMHRta1NDc0lZVmhXeEZBeHdzdDNjd3BxemtrdjhOam9DUUQtSENUcG8xdUk2aFhaVFVidC1SWU9JYkphSlRIN1Z5T2J0b0NFY0VscUV1NGE2THNueXZoWHN5OHJqVUFXODg3Y3RubDROSnNocHJrb3Q2T2dJZnhR?oc=5",
-          "pub": "Tue, 08 Dec 2026 16:33:21 GMT",
-          "source": "Yahoo Finance"
-        },
-        {
-          "title": "Meta Stock May Have Lost Its Muse Pop, but the AI Agent Hasn’t Lost Momentum - Barron's",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9IS2FfbUIwT0FxZjV1MkxHbDFTclh6c19DcXJEYTJCUVJ2a2I5Z0xDUkdZMmpuWjlwSlB6SzFwY0JYdDJsa0FDODJrWVhyVHVJUFV4aWdTZ2tOTkxGaGZmT0RPREU2ejBEZDI0Uw?oc=5",
-          "pub": "Mon, 07 Dec 2026 14:53:00 GMT",
-          "source": "Barron's"
-        },
-        {
           "title": "Meta Platforms: MTIA Just Got A $20 Billion Price Tag - Seeking Alpha",
           "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRk8zcWViTVBYSlZkZE9EUGZUTUUtT1lfOTA4YXUxOEd3bUdmci15UDlIN2IwWEpodDdCX1IyZkMxUG5QOTVmZmxSNWdhZmJHUm51dUxmNDIyd25rQ0c1TnJlOW1sQlBiV0J4TnJzRWpVOU1EaDFGVE0zYVhQNkhhaXdNYnV2eEZIVzRJYmNDVGRpdWVqcElCejBucHc?oc=5",
           "pub": "Tue, 08 Dec 2026 11:28:15 GMT",
           "source": "Seeking Alpha"
+        },
+        {
+          "title": "Meta Stock Jumped 4% on a Day the Nasdaq Sank. Here’s Why - 24/7 Wall St.",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNb3FqV0poUnZrMk1IaTFhbnF2eEt0R2lRZ2kyRDBVUEtVQW04dGZOQjRIb3A3MDZ4ZjFKN0M2MDRKY1BBb2JEZVZXeWJqRWJwWm5PSThOVmJiMG1PNU1CU0xxbWt2TDdRM19XMWYxRHhQTVVaWEtyZ2hGemVCX1d3ZWpKc2xTelU0bHhjV1pMalVid3RXNUh2WlVNdmtyNk0?oc=5",
+          "pub": "Tue, 08 Dec 2026 14:28:00 GMT",
+          "source": "24/7 Wall St."
         }
       ]
     },
     {
       "symbol": "AVGO",
-      "price": 326.807,
+      "price": 329.42,
       "prev_close": 316.3699951171875,
       "high_52w": 495.0,
       "currency": "USD",
       "yahoo_name": "Broadcom Inc.",
       "exchange": "NasdaqGS",
-      "day_change_pct": 3.2989869595397363,
-      "drawdown_pct": 33.978383838383834,
+      "day_change_pct": 4.1249186345812054,
+      "drawdown_pct": 33.45050505050505,
       "name": "Broadcom",
       "news": [
         {
-          "title": "Broadcom: Gigantic Growth, Crazy Valuation - Seeking Alpha",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVU1CdmxMNldQZzdzOUpUcHlIV1g0bWRlb2o5d2diN2FhUERhazQ2TXpoMFllNGVRWWRXdTBfcjl4NXRpaDFBWFk3cE1PODNNWjhILUVlSzhGYVdtNTlPVU5mb1NMbU1BbUhSbldRRS1uNG5jVXI1c0Z1cTZrUUlTWDU4VlJ4ek1r?oc=5",
-          "pub": "Thu, 10 Dec 2026 00:10:30 GMT",
-          "source": "Seeking Alpha"
+          "title": "Broadcom gives upbeat outlook, tops revenue and earnings estimates - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVDBBTzF4NFM1MjhUX21IZGdSRjY1dHJQZWpUeHRlNFB1Q29ud0M4Z0R1MHlHLTNiYnNxeEhqd1FpMEg5LV82Q292T2FHTFJUZTBoal9KVnR6UlBzV2VfUnJfM0U1b1NuV3pPSjlBQ1ZURjk4dGJ5S0NnLWxkLUN1UVFJdG9OM1BybnMtNmU1Q0c3TnI0V1NIT2h4VE91V0tiWl91TWFRbnRsNWNtc25JZUQ0MDlLNS1JWjVYQ3Jwaw?oc=5",
+          "pub": "Wed, 09 Dec 2026 21:39:22 GMT",
+          "source": "Yahoo Finance"
         },
         {
           "title": "Stocks making the biggest moves Thursday: Broadcom, Adobe, Target & more - CNBC",
           "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNN2x0Um9RUVliNjBka1o5M1JDQ28tbmQ5QW5UQkpXeDBiU3pQSDMxcm51RC1iSVFhMTlFcUFhUWtiQ3k0bS1YTk54TFlJal96b09MQnhQMi1XbzJENjgybjRYazg5S2NzcjkwWVBJRDhVSTJvUHF0ZmMyRTg0d0ItWnh3UDXSAYoBQVVfeXFMT1YxVnBXUXdYcTNkbFBGQk91YVcwbXFKTDR1eVdVb0NlVURiUTdXN0hacEg4cFNheGo4TXBDNXpvOGp2VUs0M1d6QTQ5MElfNF9hZmEtRFZ3SEtzYXVtd3llc0V0ZjBrUm1vNnMxWnBvT0o2MGo3TnotcllqTEg4X0psYzd2SmZlVWR3?oc=5",
-          "pub": "Thu, 10 Dec 2026 15:16:00 GMT",
+          "pub": "Thu, 10 Dec 2026 16:23:00 GMT",
           "source": "CNBC"
-        },
-        {
-          "title": "Why Broadcom Stock Popped Again Today - The Motley Fool",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOcDE4LURNUzRpYXR0SmtNbGdDTE1BQXhVTy1JU1lYd3RUdkZHTHdjemVSajBqVC1XclRNVF9VWGxSRkhlNHU4Nk1oWXJxVVZpRGwwS24yRklrVS1mZGIzU0pYUm1MQ3dQMnp0N2I0ejFUNjZoeVNPc0x2Q1N4Qk9UbnU4RWVoNzg?oc=5",
-          "pub": "Thu, 10 Dec 2026 15:23:21 GMT",
-          "source": "The Motley Fool"
         },
         {
           "title": "Dow Jones Futures Fall After Nvidia 10-Q Filing, Strong Broadcom Earnings; CPI Inflation Due - Investor's Business Daily",
           "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPaFZ2cnQ1dlY2QzZSNFJoSVFpVzNkQ3RzbXY3VmtKYjNqaU54dTNoYU5GVE9yOEs5UUdVZ3lhS3R2SXJReWxqLTFXTHJZTFlaam55RWE5TVZFQXlUcmtOeERfa0xFeUJ4R2sxLUs3RDBvRG9saGFfd3RPX1JwSDVzdlc2WkVuMUx4RXBxU1VJMDlVWE5zS2VNVnY3RjdNZUduVWpSZXFxMkRwODhnNDRWUERxdko5RTZOVDBoWUk1Tkl5WHZjby1B?oc=5",
           "pub": "Thu, 10 Dec 2026 12:59:00 GMT",
           "source": "Investor's Business Daily"
+        },
+        {
+          "title": "Most of Wall Street falls, but gains for Broadcom and other AI stocks keep the losses in check - Pittsburgh Post-Gazette",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONUFHT0o0cVQ1M1M4OXc2cTN5U0pPTXI4ekJHUkFPUVc2QU85WnVJUGsxUFQ2UzVTSkRBTWlLRV9FTVhjdy1wMDdjNnFYZ2hzc0d4dUN4aDhLQmpsT2NRZER4bHItTktGQ1dqcUk3VVBoV1k5dmQzeVVqOXZSU1FTVWhNZzlRSUVXbjVhM2UxcDFqaDVQc0ptejl3SDZZZmhDaXFTZXVtTGNJdjdtS3FvWmlkLW1zaDdHdUE?oc=5",
+          "pub": "Thu, 10 Dec 2026 15:10:00 GMT",
+          "source": "Pittsburgh Post-Gazette"
         }
       ]
     },
     {
       "symbol": "AMD",
-      "price": 418.01,
+      "price": 420.438,
       "prev_close": 437.8500061035156,
       "high_52w": 658.52001953125,
       "currency": "USD",
       "yahoo_name": "Advanced Micro Devices, Inc.",
       "exchange": "NasdaqGS",
-      "day_change_pct": -4.531233487941325,
-      "drawdown_pct": 36.5228106052798,
+      "day_change_pct": -3.9767056893449317,
+      "drawdown_pct": 36.15410503400069,
       "name": "AMD",
       "news": [
         {
@@ -135,35 +135,35 @@
           "source": "TheStreet"
         },
         {
-          "title": "AMD, Broadcom, or Nvidia: Which AI Chip Stock Is the Best Buy for 2027? - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZEdNdENQNkZxaUhaMWxmVVdsMF9ydjZuSm5EZDlPTlhQTHlZT1ZtZlh1Q0Jqa0xJdW5HSmhCOVo1TmJkUXBTa1ZCd1Rvbm1oUUZ3SjRMNDFxUmZzbmNod3RkMGk3THR0ZlRmbjBROTU5TnphM0txdmJFYnRhdnpGbmdfYnFEWWVmLXFCSnFwYWJFb1E0Smc?oc=5",
-          "pub": "Wed, 09 Dec 2026 20:50:01 GMT",
-          "source": "Yahoo Finance"
+          "title": "Where Could AMD Stock Be A Year From Now? - Trefis",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNG5pMzhvczBTNjV3SVR0YkVqVVZsYWZmamZPY0toVlY0VmQtSFVVUkR6ZnZkTTJRVDdQUFFIcERjdkpUNko3c3BSNDJhdG5wVlV0YjVuZ2FaZVNkWm9vcjFDdy1VcENtcVJLNmNPS3QxeHN0Qm9xWWk3NTNKYVNrV3VvMl9MQUk5dVA1b25iSk5XSVJ4ZWdlUHFXak1sQ0plTlE?oc=5",
+          "pub": "Thu, 10 Dec 2026 12:04:09 GMT",
+          "source": "Trefis"
         },
         {
-          "title": "Nvidia, AMD or Broadcom: The One AI Chip Stock I’d Own Through 2027 - TIKR.com",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSkRoYWVuWVhqQjhOeHZEOEZBNnJPQ0dXdmgxR0JGeExWYVJ2cFR2SnBYNllkUzR6NGFfcHpyX255UG1EMVBHSUVXVGJMNGExQ2ZjVEx2cmIwUVdicU9BenpiZi0zRmIwZGxoOFRzSXBFVldWS1ZaZXdJYndtUG9tX1Y5VE1mTGJpTmRoUlFKa1gzUEpt?oc=5",
-          "pub": "Wed, 09 Dec 2026 19:41:29 GMT",
+          "title": "AMD, Broadcom, or Nvidia: Which AI Chip Stock Is the Best Buy for 2027? - The Motley Fool",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQUo5czNOc2V4UUtHSDd2c2FoSE9kV1d1ZHNUVUVmWHBnYlZWZjRsbF9VNVdkaUY0V0VlMmtzSl9zcHZ3a1VxNDNsM0p0VGZ0QVhJVFdrNlpNWlEwOWRqNjB6enhTRnZoMXNkVS1RMnVTUTFMUFZXWnAtNHNpbGp4cDdBRDNuSkd4NzdVZ3B3cFZMMmlwM3ozNUpiYm55R25VMmo3VHE4ZGtJcVVwMkRN?oc=5",
+          "pub": "Wed, 09 Dec 2026 20:30:01 GMT",
+          "source": "The Motley Fool"
+        },
+        {
+          "title": "Cathie Wood Just Bought $11 Million of Advanced Micro Devices Across 3 ARK Funds - TIKR.com",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZ1RVeEdOWVM2d2x2bnVrNXlsTXdXVndKRXFEQzhzeVgtSzM0X1c4YVlYYlExOVNOekxvWmhpNmk0c3BQUjlNS1E3c1cxTEVrb01Pd0lldnhwWENmYXBncEMzTjVTMVI0VGdJZHVpRm1BcS1EUEE3SGVaaHBwQ0lSOXI5V0RBaDZ0VmJQX3ZGeGFmcnVSbFV0T2NCcHd5dU5EX3Q0ZFVXcE0?oc=5",
+          "pub": "Wed, 09 Dec 2026 14:10:55 GMT",
           "source": "TIKR.com"
-        },
-        {
-          "title": "AMD vs. Broadcom: Which Chip Stock Offers More Upside for 2027, According to Analysts? - TipRanks",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNOEFJSkVwRHhPaDA1T2tBZWtOSl9fQUJ5LW8tT1ZlVzloelV6WDlvVVNRRC1yeEpfRjFrQWpVY2hCLVBUaDZkUWZiVVYtdjFDZ0JiUjcxUktsbDZSX2JfQmtmX3M1WXFDZXZRbGt0MGo2NDZ5OERhR3NjeUdXd0d2bFBZeFNPU0I0WHdrOGRlSHA3bHotR1ZrcEx5TTdRU1JHZENLdEhfRDZrbnQ1M3FtY291TXBydDVXRWNlTw?oc=5",
-          "pub": "Thu, 10 Dec 2026 08:29:44 GMT",
-          "source": "TipRanks"
         }
       ]
     },
     {
       "symbol": "RKLB",
-      "price": 57.49,
+      "price": 57.32,
       "prev_close": 58.060001373291016,
       "high_52w": 151.0,
       "currency": "USD",
       "yahoo_name": "Rocket Lab Corporation",
       "exchange": "NasdaqGS",
-      "day_change_pct": -0.98174536653254,
-      "drawdown_pct": 61.92715231788078,
+      "day_change_pct": -1.2745459107609212,
+      "drawdown_pct": 62.039735099337754,
       "name": "Rocket Lab",
       "news": [
         {
@@ -173,9 +173,9 @@
           "source": "Yahoo Finance"
         },
         {
-          "title": "Cathie Wood Owns These 2 Space and eVTOL Stocks. Here's the One I'd Buy First. - The Motley Fool",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYU9URXNyeGxfOXhhTlNNS1BxTVZPcjVpZVkxNXM2VVI5ZjhMYzd1RVk1ZVF0M3VrWDJSVndTRE1qMFhheU9JbnpPWHdaOEtnTGZyRlhla1prMFR2YUNNd01NWjNMNm5RUHlCV3VJUnRmNzF3cGh2cHVvcDMtck1tU1pvMklMOU5Qb2RaSGVtMkt1ODdEVlV5UnhzWXU5TDFMTFVGQVhmVUdhbi1kSHpCT1RNWGJ4eW1QamNZ?oc=5",
-          "pub": "Thu, 10 Dec 2026 15:00:02 GMT",
+          "title": "2 Small-Cap Space Stocks That Could Be the Next Rocket Lab - The Motley Fool",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOaXdpUUdlRWtFd3hfMDZhZXVPT0RUOUIwY2pVdnA1LS1UU2pnOTJLQlhtdE5qek5XejJvNHcyYk1HY3hxSFcwTDNENjhoTm1Wbjh2VlNBUy1tUDk3WWJSZmhlUGF5ajVjdXpZZ04zaUxKb284VzBEb1NteERIZWdKRWw2a1QtWFFoVkx4cmFOSG0yS0hZdXhzMWl4YlM1X19PRVpR?oc=5",
+          "pub": "Thu, 10 Dec 2026 16:15:01 GMT",
           "source": "The Motley Fool"
         },
         {
@@ -185,23 +185,23 @@
           "source": "Trefis"
         },
         {
-          "title": "Where Could Rocket Lab Stock Be in 5 Years? Start With the Business It Already Has. - Nasdaq",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVnBtbkZSVThSTGNQLXExUU5OYWo0YmRmR0R1QW1RNE5jdDBIcXc5NUpPM0h0Zm5mV3p4UGVuRE9VVHRNdXU0QW8xRUhJbVFLZWpkQ0dQeGtiRlBIOVpZSUtBcUVWSHk2T1U2aFh3RjRpaWg5UkxWUl91WHdtekJKZFktSTFQdFFIcGdkREx0TC1tV2luanVha2E0QjN0R0V4WmFZ?oc=5",
-          "pub": "Sat, 05 Dec 2026 13:35:00 GMT",
+          "title": "Rocket Lab Declines 4.9% Over the Past Month: How to Play the Stock? - Nasdaq",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPaFctTGVCVU9FVGFQRzdqdFMzcUlWcWFEUko3dWJyeV9mY19ZcjAxVXkzVmp5anNzTTN5RU5VelBYUDZoUmdOdkdraGdTT1FsOXdILVFQNFBhZEpUaTFwQTRlbDZWRXNGZzF4YU9VanBYM0JNX3duZ19DRy1wajU5NDN6SzltOGNBVlJkR0ln?oc=5",
+          "pub": "Tue, 08 Dec 2026 13:09:00 GMT",
           "source": "Nasdaq"
         }
       ]
     },
     {
       "symbol": "IREN",
-      "price": 13.595,
+      "price": 13.82,
       "prev_close": 14.289999961853027,
       "high_52w": 70.70700073242188,
       "currency": "USD",
       "yahoo_name": "IREN LIMITED",
       "exchange": "NasdaqGS",
-      "day_change_pct": -4.863540683753116,
-      "drawdown_pct": 80.77276668621843,
+      "day_change_pct": -3.289013037842449,
+      "drawdown_pct": 80.45455208558577,
       "name": "IREN",
       "news": [
         {
@@ -232,14 +232,14 @@
     },
     {
       "symbol": "MILDEF.ST",
-      "price": 284.9,
+      "price": 282.2,
       "prev_close": 282.20001220703125,
       "high_52w": 286.8,
       "currency": "SEK",
       "yahoo_name": "Mildef Group AB",
       "exchange": "Stockholm",
-      "day_change_pct": 0.9567638824154009,
-      "drawdown_pct": 0.6624825662482685,
+      "day_change_pct": -4.325666454051463e-06,
+      "drawdown_pct": 1.603905160390524,
       "name": "MilDef Group",
       "news": [
         {
@@ -270,14 +270,14 @@
     },
     {
       "symbol": "IVSO.ST",
-      "price": 201.2,
+      "price": 200.2,
       "prev_close": 201.0,
       "high_52w": 332.0,
       "currency": "SEK",
       "yahoo_name": "INVISIO AB",
       "exchange": "Stockholm",
-      "day_change_pct": 0.09950248756218338,
-      "drawdown_pct": 39.397590361445786,
+      "day_change_pct": -0.39800995024876185,
+      "drawdown_pct": 39.6987951807229,
       "name": "Invisio",
       "news": [
         {
@@ -331,16 +331,16 @@
           "source": "Webull"
         },
         {
-          "title": "NORBT Forecast — Price Target — Prediction for 2027 - TradingView",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1GWDVHdEMzX0ZmeXk5cEpuZ3F4WFNMZm5jMzhFOEsxc0Q5TnV5YUdWcWh0VXd1c29jdGl5R0hneDJTaXBwclB1V2E4Q2ZzWWpEYkZ5UDFPRTZGZjVxOXlNcUhJQ2V1ZTliemxPRnJZYzVsR3hKV3Rr?oc=5",
-          "pub": "Fri, 26 Jun 2026 13:15:32 GMT",
-          "source": "TradingView"
-        },
-        {
           "title": "NORBIT – Mandatory notification of trade - Yahoo Finance",
           "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZ05ramhDRm9LMUhKX3VyV0ZvMWx2S2VhNHNvZ0RpTGhGWm8zbnJpMHhDZmFGRDVTbVNsVHVEYTlxbF9QQ0lsNHU5RWEtVUZ3Si16YlRld0tpLWtyWHMxbzVvQ2pHRWFLOGFyNUkzRy1vSGdqQ3Ewcl9RYk5hQmNRMVBxaFUtZzN2dzBsLVBIc0VYOGJIekphcWV3cl9VdmRSTWc?oc=5",
           "pub": "Tue, 17 Nov 2026 08:00:00 GMT",
           "source": "Yahoo Finance"
+        },
+        {
+          "title": "NORBT Forecast — Price Target — Prediction for 2027 - TradingView",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1GWDVHdEMzX0ZmeXk5cEpuZ3F4WFNMZm5jMzhFOEsxc0Q5TnV5YUdWcWh0VXd1c29jdGl5R0hneDJTaXBwclB1V2E4Q2ZzWWpEYkZ5UDFPRTZGZjVxOXlNcUhJQ2V1ZTliemxPRnJZYzVsR3hKV3Rr?oc=5",
+          "pub": "Fri, 26 Jun 2026 13:15:32 GMT",
+          "source": "TradingView"
         }
       ]
     }
