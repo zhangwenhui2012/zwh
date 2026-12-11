@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-11T12:00:49.656839+00:00",
-  "updated_at_display": "2026-12-11 12:00 UTC",
+  "updated_at": "2026-12-11T12:30:39.050935+00:00",
+  "updated_at_display": "2026-12-11 12:30 UTC",
   "quotes": [
     {
       "symbol": "NVDA",
@@ -27,16 +27,16 @@
           "source": "NBC News"
         },
         {
-          "title": "What Past CEO Scandals Say About Nvidia’s Future - WSJ",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPanB3MERlSFo0V0ktRDh5SDd1OFdzUm4zcFpCVVpzUldlaFdpWFVsN3BaQkdscFVUZC1aMlpFSGVpTWtfT0hZX3BBVnJwMG40YW5mOUluMG1CbVczOVRERjVmTnF4Yk9pX1ZHM0VnNURldzJycEw1UW5OejJhTTZoVFQ5ZzFPQllhTzY1OS1LQnJscHVmeVE?oc=5",
-          "pub": "Fri, 11 Dec 2026 10:30:00 GMT",
-          "source": "WSJ"
-        },
-        {
           "title": "Nvidia Stock Is Down 47% From Its High. History Suggests a $5,000 Investment Now Will Be Worth This Much by 2028. - Yahoo Finance",
           "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQU09LQWhqekl6RUdvTElUR01FNkJ2RGZOWEVRbUpGSlNSa19XUlR6eXlnSmtrQ093aFpvd2FHaWJfLVc0enNodThidk9ockZTdWdDRk55WlVtSHFYQ2RNRUZvQ3o5emdfMXhPMzNsaUtDa1N2bkRCaVlHMWx2ZlREeVA5ZXRrWEt2MkNuQXV4amhtTlB4?oc=5",
           "pub": "Fri, 11 Dec 2026 07:31:00 GMT",
           "source": "Yahoo Finance"
+        },
+        {
+          "title": "Tech Rout Calms as Nvidia Lifts Chip Stocks - Bloomberg",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeHVpbXNWWFF4VnIyVmNLVnVpbDZaUzVDRVktdmVKOE5aN2hVUUtvbTBMX05fRFA3QVllZ1lOVFFiLUdrVUhRSW1MZnlPSmYtQUtPZjR4X1BFdzlLdDE1dWFmcWdCODlId3d4SFJOTDNMWTZLSlhoTVZqQ0pJOVpsaWpObjZvV0ZYdmtEc21rSDJpdlZWWTRUcE56Z3pfZw?oc=5",
+          "pub": "Fri, 11 Dec 2026 12:21:33 GMT",
+          "source": "Bloomberg"
         }
       ]
     },
@@ -211,9 +211,9 @@
           "source": "Benzinga"
         },
         {
-          "title": "Dear IREN Stock Fans, Citi Just Initiated Coverage With a Buy Rating - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUXNkTXZPWktvWDZjc3RJTkU5dlRVd3A1Y0pHN05wYnZEMjRfelBNQzZpeHZtck9La2c0Ykt3STZXbUpkZTR2dXcwTjFlOEJTN3VMUDJuVGdPd0FhbmdzRE9Bal94WTd5SWk2YmMzNHpBc2R1S05tU3FReGVsd21RSGsyYTVlazNHLWxuNTMxU3hpd3c?oc=5",
-          "pub": "Tue, 08 Dec 2026 19:19:46 GMT",
+          "title": "How Neocloud Capex Cuts At IREN (IREN) Have Changed Its Investment Story - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObG9IWW5oTkRhNE1sTlJsYnRKNGhjVTdONG01M3hiTUlIUlh2aVhRTGFKLVJnSWFCa3k5NkR4dnZYQjVFS0RVZmliamhQQjlFM2Utc25ZYTRfY18zTXB3NnFib21rTW5PYkFmOUZieGdnX2QtV01CdDJoUmttRldJZUp6SUxXbVJpM3pzQ1Q1OXpSOElRM1dyOWR3?oc=5",
+          "pub": "Wed, 09 Dec 2026 20:13:29 GMT",
           "source": "Yahoo Finance"
         },
         {
@@ -232,14 +232,14 @@
     },
     {
       "symbol": "MILDEF.ST",
-      "price": 281.8,
+      "price": 280.9,
       "prev_close": 282.20001220703125,
       "high_52w": 286.8,
       "currency": "SEK",
       "yahoo_name": "Mildef Group AB",
       "exchange": "Stockholm",
-      "day_change_pct": -0.14174776390079546,
-      "drawdown_pct": 1.7433751743375174,
+      "day_change_pct": -0.4606704999280939,
+      "drawdown_pct": 2.0571827057182825,
       "name": "MilDef Group",
       "news": [
         {
@@ -270,14 +270,14 @@
     },
     {
       "symbol": "IVSO.ST",
-      "price": 203.2,
+      "price": 202.6,
       "prev_close": 200.1999969482422,
       "high_52w": 332.0,
       "currency": "SEK",
       "yahoo_name": "INVISIO AB",
       "exchange": "Stockholm",
-      "day_change_pct": 1.498503045698544,
-      "drawdown_pct": 38.79518072289157,
+      "day_change_pct": 1.1988027414297517,
+      "drawdown_pct": 38.975903614457835,
       "name": "Invisio",
       "news": [
         {
@@ -308,14 +308,14 @@
     },
     {
       "symbol": "NORBT.OL",
-      "price": 182.5,
+      "price": 183.1,
       "prev_close": 183.0,
       "high_52w": 244.8000030517578,
       "currency": "NOK",
       "yahoo_name": "NORBIT",
       "exchange": "Oslo",
-      "day_change_pct": -0.273224043715847,
-      "drawdown_pct": 25.449347334601864,
+      "day_change_pct": 0.054644808743166295,
+      "drawdown_pct": 25.204249298441656,
       "name": "Norbit ASA",
       "news": [
         {
