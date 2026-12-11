@@ -1,23 +1,23 @@
 {
-  "updated_at": "2026-12-11T15:00:50.510497+00:00",
-  "updated_at_display": "2026-12-11 15:00 UTC",
+  "updated_at": "2026-12-11T15:30:38.384302+00:00",
+  "updated_at_display": "2026-12-11 15:30 UTC",
   "quotes": [
     {
       "symbol": "NVDA",
-      "price": 124.46,
+      "price": 125.12,
       "prev_close": 125.56999969482422,
       "high_52w": 243.37,
       "currency": "USD",
       "yahoo_name": "NVIDIA Corporation",
       "exchange": "NasdaqGS",
-      "day_change_pct": -0.8839688600158349,
-      "drawdown_pct": 48.859760857952914,
+      "day_change_pct": -0.35836560955471786,
+      "drawdown_pct": 48.588568845790356,
       "name": "NVIDIA",
       "news": [
         {
-          "title": "Nvidia stock sinks 5% as chips, neoclouds take a hit amid hawkish Fed, financing worries - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOUk5WSlIzOWtNUjI4YjNjR0VYMVc1VU93aG9MWEhWRXhSTXA3NFowTGxOWkE5SXREcjNpdlJaWTMzTnBpbXdta0g4eEpoUW5wc0puVEdXa3duVmNtWnRxUU44VnExcmtNQ3hFNTFod0xyX0JIRW9UMG93VWc3Z1ZVQmVRajB1Y3dvQmZzY2htSnltUVRSU19kN2JzajNVbHplaXk5ZU1GMkg5d0dRRG4xNTZZLWU4a3NtTl9HMldrYXc1cm43UFBOamV2Sm52MHhDS24xanpNVjdOeGFreGVyeg?oc=5",
-          "pub": "Thu, 10 Dec 2026 21:11:35 GMT",
+          "title": "Nvidia just put a giant warning label on its own stock - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMlN5TW5rVlNNRE1qNFlRV0IwZ21SUkEtTXVQVHJTWUVhWUFHWTRXcExwTHpxaU9oSTUtUmVKRkFDb0hYUkhiem5SYnJuLUlGcXRiMjZ6enBSYUJQN1psUS15eWxoaWJqdnpoVFZEWGRYVi1SZEJWZXdXNUxHM0hUR29mcno0bF9CTEl6M2M2VWpFZ0ViMkxmSWE5ZFU0UUhEdFlSQmk1RTJCTmk0amVCaQ?oc=5",
+          "pub": "Thu, 10 Dec 2026 11:05:35 GMT",
           "source": "Yahoo Finance"
         },
         {
@@ -27,29 +27,29 @@
           "source": "Barron's"
         },
         {
+          "title": "U.S. Stock Market Movements | NVIDIA to Change Chip Supply Model; Dell (DELL.US) Falls Nearly 7% in Early Trading - Moomoo",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbmo5VThrSGR4eFlCd0stRnBWSUM0Y2ZvQnZWcXJLZGJwNFpBYy13OEZ1VlF2cDZjMExNekRKUHFHMjlBT0sxdTlpSDFWekwtZHg5TzJUcFZ3YmZGUi1ObUlNajUwOERpdzdFRWpMN1NFNkV2NGx1UEVuT09NckhPaUx4RE5nM2FvYVRIWUcyMzRXNkJhTWI3bGM2ZTlHQi1xY1EwQktXSQ?oc=5",
+          "pub": "Fri, 11 Dec 2026 15:08:11 GMT",
+          "source": "Moomoo"
+        },
+        {
           "title": "GOP Sen. Rand Paul called for a stock trading ban, after buying Nvidia shares amid the spy scandal - CNN",
           "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9tYzlKTkhYc05mOXg2YU1ZN0U3WWNRQUREeEd0d1pfdkJGdzFZS29vWHV2WHZrUnJjaVBFYkpEeWd4TlhxUkc5dUhZUlVzYlBxWHhXOExsMnc1c1R3cGhLVmRaNmlsSWdBM2FsUVQxQlVDUGVZVjdMRkE4V3Blbzg?oc=5",
           "pub": "Fri, 11 Dec 2026 10:00:20 GMT",
           "source": "CNN"
-        },
-        {
-          "title": "What Past CEO Scandals Say About Nvidia’s Future - WSJ",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPanB3MERlSFo0V0ktRDh5SDd1OFdzUm4zcFpCVVpzUldlaFdpWFVsN3BaQkdscFVUZC1aMlpFSGVpTWtfT0hZX3BBVnJwMG40YW5mOUluMG1CbVczOVRERjVmTnF4Yk9pX1ZHM0VnNURldzJycEw1UW5OejJhTTZoVFQ5ZzFPQllhTzY1OS1LQnJscHVmeVE?oc=5",
-          "pub": "Fri, 11 Dec 2026 10:30:00 GMT",
-          "source": "WSJ"
         }
       ]
     },
     {
       "symbol": "META",
-      "price": 667.25,
+      "price": 676.516,
       "prev_close": 649.3400268554688,
       "high_52w": 779.8200073242188,
       "currency": "USD",
       "yahoo_name": "Meta Platforms, Inc.",
       "exchange": "NasdaqGS",
-      "day_change_pct": 2.758180984354701,
-      "drawdown_pct": 14.435383327811508,
+      "day_change_pct": 4.185168327930612,
+      "drawdown_pct": 13.247160415732834,
       "name": "Meta Platforms",
       "news": [
         {
@@ -80,14 +80,14 @@
     },
     {
       "symbol": "AVGO",
-      "price": 331.805,
+      "price": 337.287,
       "prev_close": 322.6600036621094,
       "high_52w": 495.0,
       "currency": "USD",
       "yahoo_name": "Broadcom Inc.",
       "exchange": "NasdaqGS",
-      "day_change_pct": 2.834251606674902,
-      "drawdown_pct": 32.968686868686866,
+      "day_change_pct": 4.533253632888457,
+      "drawdown_pct": 31.861212121212123,
       "name": "Broadcom",
       "news": [
         {
@@ -118,14 +118,14 @@
     },
     {
       "symbol": "AMD",
-      "price": 406.0,
+      "price": 415.79,
       "prev_close": 407.45001220703125,
       "high_52w": 658.52001953125,
       "currency": "USD",
       "yahoo_name": "Advanced Micro Devices, Inc.",
       "exchange": "NasdaqGS",
-      "day_change_pct": -0.35587487141722746,
-      "drawdown_pct": 38.34659722433339,
+      "day_change_pct": 2.0468738601316083,
+      "drawdown_pct": 36.85993019681177,
       "name": "AMD",
       "news": [
         {
@@ -135,35 +135,35 @@
           "source": "TipRanks"
         },
         {
-          "title": "Jim Cramer makes blunt call on Nvidia stock, doubles down on AMD - TheStreet",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVDg5N3lHUHNudlBFal83Q3A3aW1oc0ZEY1VxbUJYZW15SUVhckNlYUlpSElpYUhraWFmVnJ4QW93SjRsTVhZcTZCMWJ3blBSMm95T3FUd3pndndjY1FKSGVrSEw1cWpiWC04bnJvRUtERzZxUWJuRG03WUVXaC1LQUNseWRVYlF4aHFDcTY4N0lRU25LbUpPYTlVUlpCbkZHeU9PanY4OUFiUQ?oc=5",
-          "pub": "Thu, 10 Dec 2026 02:03:00 GMT",
-          "source": "TheStreet"
-        },
-        {
-          "title": "Where Could AMD Stock Be A Year From Now? - Trefis",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNG5pMzhvczBTNjV3SVR0YkVqVVZsYWZmamZPY0toVlY0VmQtSFVVUkR6ZnZkTTJRVDdQUFFIcERjdkpUNko3c3BSNDJhdG5wVlV0YjVuZ2FaZVNkWm9vcjFDdy1VcENtcVJLNmNPS3QxeHN0Qm9xWWk3NTNKYVNrV3VvMl9MQUk5dVA1b25iSk5XSVJ4ZWdlUHFXak1sQ0plTlE?oc=5",
-          "pub": "Thu, 10 Dec 2026 12:04:09 GMT",
-          "source": "Trefis"
+          "title": "Prediction: This Will Be AMD's Stock Price by the End of 2027 - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNN05NS0d4LUFqdlRZWXVrZm9ZUnhtcVJWbnNIS29pd1hMUmN3QmduamJsU1pFN2FJOTRqckpwemQ2dVJpcnVpcXhRSjA3eHBZSnY2OUFaZFFnSXZQZ09mZlhud1pFTHdGRmJwdVdyM0pEOVlOeVplNWlqY1J6NjAzQmowU1NiaEZMNng2a2FRMTM5UzVzNHI3QlFSUnE?oc=5",
+          "pub": "Fri, 11 Dec 2026 13:25:01 GMT",
+          "source": "Yahoo Finance"
         },
         {
           "title": "Own AMD Or Nvidia? Both Valuations Roughly Halved - Trefis",
           "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUG9QblVxbmhnMUdpUHE1dDZ0MDRRZ1dJTl9rampkcVFxYTdrS0wzWEJnMVV3bl9qS2didTVpb09URmdrdUVzdWZVR19XWWwwT3hzRVFTU1hqbHhwYjljcEdTY3RDSTJnTU1SZmFtVUxWYlFBV2lmOW1hejh2Tm1fcVRRMUl0MWhJcjRoRHNZdEpUTkxGbTVvYTZRSUZXc1RSNmZpWDdiTk03VnU0?oc=5",
           "pub": "Fri, 11 Dec 2026 13:37:55 GMT",
           "source": "Trefis"
+        },
+        {
+          "title": "AMD Sinks 7% on AI Financing Fears After Nscale Pauses Anthropic’s $45 Billion Data Center - TIKR.com",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQREFja3k3Q2pRYkVQT2lpNzQ3VEtfdnpUektFcVo1ZjhyQnljUm5MT0dpUy0ybUFEZzJ1c2JUYVdCZGFsZ1lqaTkySlhqYmF4YVYxc2t5V29FcW54WHlaZnA1MGV5WDZ6a1MxVEtKM2d1eENTOUo3c2h5UW1rdU5WWWhrMU9ROVNrMG8wY0NPOGJDdk5aRGliR1hEb1Y5eVN0Q0FYTVVIdFlLSUZlUzZjeXMwWQ?oc=5",
+          "pub": "Thu, 10 Dec 2026 22:48:23 GMT",
+          "source": "TIKR.com"
         }
       ]
     },
     {
       "symbol": "RKLB",
-      "price": 54.323,
+      "price": 55.75,
       "prev_close": 56.66999816894531,
       "high_52w": 151.0,
       "currency": "USD",
       "yahoo_name": "Rocket Lab Corporation",
       "exchange": "NasdaqGS",
-      "day_change_pct": -4.141517989727848,
-      "drawdown_pct": 64.02450331125827,
+      "day_change_pct": -1.6234307370234995,
+      "drawdown_pct": 63.079470198675494,
       "name": "Rocket Lab",
       "news": [
         {
@@ -180,28 +180,28 @@
         },
         {
           "title": "Rocket Lab Is Down 51% in Six Months Even as It Lands a New Missile Defense Mission. What Will It Take to Get RKLB Stock Back to $100? - The Globe and Mail",
-          "link": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxQUzUxLVBpWjcxMTJkd2hDdzA4cFlmbnZibG5oRmtkR3FWOVRCTWhCOGdVTUJvLU9RZ29mN1JKZ2lYczNFbVdDcGZBMl9iWEg3TVUzWHVLN19xYmMtaW96V1ZKb29sZ0pqUmZkc0h4dE9GVlFxT0cwdWZMamg2QjRhN0VyYi1VakJ3Z1ZXWnc3NjBvTVJNSzBnVUpYMzAxMHUtLWhYV2tmYko4MllTRC12d29hWFZ2MDROdWF4LXJiY0pRd1hhMDN1NHFsWVVicjhGamcyeVBfVHhPN2wwMHRETFFmaTRDX1NOeHk0QlNKc0VzdXVNc0JpVHkyZk51Yy1FQk05TXJRblFkdEt0ZmJZWERkOHdvTVQxSXRSVWlKUl9zOHU4X3BoVHFQMmg4Xzl1UzhxTzNLdkpWMFU?oc=5",
-          "pub": "Fri, 11 Dec 2026 14:32:39 GMT",
+          "link": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxQWEtuNlVBQ3FvSnF0YkNsbDU0MW1waC05X3h1dW9yZUp2cndJcmVaclV5TGpobWNmY0tZem42YTdSaGcxYkxxRmYzLUE4RFpTV2J2djZpZzllQm0yMWl2QWJBVXBFY0VYYS1vZ2Q3a3ZCcFFBSTdfakNqTkFJUEl2NDd5Smp2RFZtNDBQZWNRVE5qaEtIZWl5cWl2aTR3akJwZ3hKQ0VfSmdNMnNZcDU0a2lia0tWMXdaMFpMUHVRZmp2cDlyckg0aE5MY1pNMmRtM2FVTTJCdmpaRXpvVXBscy1CUHdBWjYyYUNyS0JUejVLN2JZSjdBbGFBbDVJd0kxcTE5RnQ3dl9sZG1INWJNSlQ5V2tyeTdvZ2RkSXdxYXczU3NFMWxFdjkxS09UUXE0X2Via0U2RnZyVFk?oc=5",
+          "pub": "Fri, 11 Dec 2026 14:59:06 GMT",
           "source": "The Globe and Mail"
         },
         {
-          "title": "Musk: Starship’s 100 Tons Will “Cost Less Than a Rocket” Built for Half a Ton. Rocket Lab Has a Problem - TIKR.com",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbnpnenRkcmFIYUVhNW92NFZWWF9ISU5TTmlOUTc3VTdPNDBhV0wxNzBLMGtNMGdaV2FCTGxfT2FQOUlNa3kxUWl6SElkTnVxLWhSU0E3OFZFa2pjZTltS0h3RElSVF9abWY2SGNWbXpTT1kwSDFLaTIxVWtKMjZSM1NxQ2RNeE9pN1dScWd6bGdET1pzVFhBbDdMWENLSHZtYXBQY0c0QVQteUJNQ1AwVEFzOExLVmdOazlWZlFKeGYwUQ?oc=5",
-          "pub": "Fri, 11 Dec 2026 00:56:15 GMT",
-          "source": "TIKR.com"
+          "title": "AST SpaceMobile vs Rocket Lab: Which Space Stock Is Ready to Soar? - 24/7 Wall St.",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcE56OXRHOTNzcnJST1lqbGNjdDYxcUVuaC15bW1LVG5BLUw2QzdCUEF2cU16REFKdHBDRmpDaURhY2dBcG9kZDVaZUJSUDZRcksyWWdqZGpsTFc0TTJPZF92aEpOT1EtbjZCTGYtZzNjOUFkVWNySWNxMzRnUDk3RGl4UHNvUUI4R0pTaTloWVdCcmxBeWF4bGdMc0ZmNGpUY2xKWUJwSHRVVzJU?oc=5",
+          "pub": "Wed, 09 Dec 2026 15:48:00 GMT",
+          "source": "24/7 Wall St."
         }
       ]
     },
     {
       "symbol": "IREN",
-      "price": 12.425,
+      "price": 12.72,
       "prev_close": 13.739999771118164,
       "high_52w": 70.70700073242188,
       "currency": "USD",
       "yahoo_name": "IREN LIMITED",
       "exchange": "NasdaqGS",
-      "day_change_pct": -9.570595291291976,
-      "drawdown_pct": 82.4274826095082,
+      "day_change_pct": -7.423579243882007,
+      "drawdown_pct": 82.01026791090095,
       "name": "IREN",
       "news": [
         {
@@ -232,14 +232,14 @@
     },
     {
       "symbol": "MILDEF.ST",
-      "price": 278.5,
+      "price": 278.4,
       "prev_close": 282.20001220703125,
       "high_52w": 286.8,
       "currency": "SEK",
       "yahoo_name": "Mildef Group AB",
       "exchange": "Stockholm",
-      "day_change_pct": -1.3111311293341825,
-      "drawdown_pct": 2.894002789400283,
+      "day_change_pct": -1.346566988892778,
+      "drawdown_pct": 2.928870292887041,
       "name": "MilDef Group",
       "news": [
         {
@@ -270,14 +270,14 @@
     },
     {
       "symbol": "IVSO.ST",
-      "price": 202.2,
+      "price": 202.6,
       "prev_close": 200.1999969482422,
       "high_52w": 332.0,
       "currency": "SEK",
       "yahoo_name": "INVISIO AB",
       "exchange": "Stockholm",
-      "day_change_pct": 0.9990025385838857,
-      "drawdown_pct": 39.096385542168676,
+      "day_change_pct": 1.1988027414297517,
+      "drawdown_pct": 38.975903614457835,
       "name": "Invisio",
       "news": [
         {
