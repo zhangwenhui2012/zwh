@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-11T17:00:49.248671+00:00",
-  "updated_at_display": "2026-12-11 17:00 UTC",
+  "updated_at": "2026-12-11T17:30:38.059953+00:00",
+  "updated_at_display": "2026-12-11 17:30 UTC",
   "quotes": [
     {
       "symbol": "NVDA",
-      "price": 126.34,
+      "price": 126.54,
       "prev_close": 125.56999969482422,
       "high_52w": 243.37,
       "currency": "USD",
       "yahoo_name": "NVIDIA Corporation",
       "exchange": "NasdaqGS",
-      "day_change_pct": 0.613204035237027,
-      "drawdown_pct": 48.08727452027777,
+      "day_change_pct": 0.7724777474979713,
+      "drawdown_pct": 48.00509512265275,
       "name": "NVIDIA",
       "news": [
         {
@@ -21,35 +21,35 @@
           "source": "Yahoo Finance"
         },
         {
-          "title": "Nvidia Stock Has Almost Erased Its Huang Bump. What Happens Next. - Barron's",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE42bTBON3JMTlZuZk5KUzUyQTdvYkxHQTcyLTY2cVZmVzRiLWdkYWF6QnlIUWYwSE5aeUNKZV84MVhsb3BZa1Q3MVJBQnZ4ZHVwbDNrQ29VckxMeDI4RjdIaEpmWVRaT2FQRUdnWkdmMzdDNjQz?oc=5",
-          "pub": "Fri, 11 Dec 2026 15:39:00 GMT",
-          "source": "Barron's"
-        },
-        {
-          "title": "Oklo, Nvidia, and Los Alamos Are Teaming Up on Nuclear Fuel. Here's What It Means for Oklo Stock. - The Motley Fool",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPU00zcmZzbm5oZXNSamVFVzNZb0RIVkJfal9SQVA1akFiZ05DU2tySWZReTZVZ0FoYUl4V2M4TE10Nk5PUWU3QUtzMFBGTVppdDR3VEljcjU0U2ljQWRtM1pYZksxdk1Kdlk4UTVtZWhSbk1uMG1lODhzaUo1aV9XMHN6dlRlb2wySmhZU1ItRGFab2JXUHlVcUxtRnlteWpJS1NOOW5lVWVuUmpLWkpXVURDcy1ROUhzMDVkRUtGZmNMLUlMMkdmX0dBUk1nMDJh?oc=5",
-          "pub": "Fri, 11 Dec 2026 16:00:01 GMT",
-          "source": "The Motley Fool"
-        },
-        {
           "title": "Nvidia’s stock bounce fades under congressional scrutiny, legal risks - The Seattle Times",
           "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSGJ3SW1WOTc5THk2WHJCTkVMamNmc2VKTV9RSDB1cENjTGN3TEFiTkFkRWF4bGIzNVRZYXUtdkFEbEdLWkhSZEs4djBTNXROSGgwV0RkY0lucDdVYkZKbi1hbXBySnl0QzVrQ3NYbEg2cUlLQTAtOEZ1cEd0YUtqVXlObXF2Rm0tbXRDZ1YxSGlVNjlfbVN1U0lsTG5pVGpCV1BoenN6VnBjUQ?oc=5",
           "pub": "Fri, 11 Dec 2026 16:58:15 GMT",
           "source": "The Seattle Times"
+        },
+        {
+          "title": "Nvidia's stock bounce fades under congressional scrutiny, legal risks - WRAL",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSnF4RFdaTjBuTVFTaW1aazFEOGVENUJzU25MUGFScFZwS3hXcC1GOFd3WTdFMnNnZjVGNHZzb1hqdENzOGxiSXNOQlg5WEFLZTRZZ2VKaHhiS2NJc0w3VEtXMlczQklQeFB3QjFuUm56aVY0dHVVejZjVWJBbWdIRFp5QWloeVA5ZHlpM3Z3VEVhbmMwZ1lwOEdTM0JuU0lyWEJNcndn?oc=5",
+          "pub": "Fri, 11 Dec 2026 17:01:55 GMT",
+          "source": "WRAL"
+        },
+        {
+          "title": "GOP Sen. Rand Paul called for a stock trading ban, after buying Nvidia shares amid the spy scandal - CNN",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9tYzlKTkhYc05mOXg2YU1ZN0U3WWNRQUREeEd0d1pfdkJGdzFZS29vWHV2WHZrUnJjaVBFYkpEeWd4TlhxUkc5dUhZUlVzYlBxWHhXOExsMnc1c1R3cGhLVmRaNmlsSWdBM2FsUVQxQlVDUGVZVjdMRkE4V3Blbzg?oc=5",
+          "pub": "Fri, 11 Dec 2026 10:00:20 GMT",
+          "source": "CNN"
         }
       ]
     },
     {
       "symbol": "META",
-      "price": 682.85,
+      "price": 684.98,
       "prev_close": 649.3400268554688,
       "high_52w": 779.8200073242188,
       "currency": "USD",
       "yahoo_name": "Meta Platforms, Inc.",
       "exchange": "NasdaqGS",
-      "day_change_pct": 5.160620285000539,
-      "drawdown_pct": 12.434921701605225,
+      "day_change_pct": 5.488645651050258,
+      "drawdown_pct": 12.16178174879629,
       "name": "Meta Platforms",
       "news": [
         {
@@ -65,29 +65,29 @@
           "source": "The Motley Fool"
         },
         {
-          "title": "Meta's 2-for-1 Stock Split Arrives in January. Is It a Buy Before 2026 Is Over? - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWHpWc0pjNVZ2VGFKUkxVc1RnSlpMT1RRaFhDdGlHcVpSRlBfY2luUkRVcjFuQnV3YnpXRFJqaWNVNlVjaUxuQjMycGIwREFKQ3ZVWUduUEtRMmlocDJsaGJVWnJtN19abExUb1VsdkVBNGxuWWt6WjVrZWVyanhYZ21CT3N4dlEwYUU4SU9sNA?oc=5",
-          "pub": "Thu, 10 Dec 2026 21:50:01 GMT",
-          "source": "Yahoo Finance"
-        },
-        {
           "title": "Can Meta Bring Back The Buzz In Muse AI? Zuckerberg Eyes Expansion - Investor's Business Daily",
           "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRmRLLU5kZTU2RlV3ek92cUVaeG16TGF3YmJnRnNOWnFFXzRWcklkTHMweHBiNkp1WU85MlZIWkRVb1pYZlVMd3JSb0xQVGlPNlM3dXgxN1NmZE1ONnlwQ212OUI4S285Q3JGMXZZbjdYMzB1SXdYSXBYbGJfa3R3ZTRjeWpweGxhczE1aGl5d1ZaUQ?oc=5",
           "pub": "Fri, 11 Dec 2026 13:00:00 GMT",
           "source": "Investor's Business Daily"
+        },
+        {
+          "title": "Meta's 2-for-1 Stock Split Arrives in January. Is It a Buy Before 2026 Is Over? - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWHpWc0pjNVZ2VGFKUkxVc1RnSlpMT1RRaFhDdGlHcVpSRlBfY2luUkRVcjFuQnV3YnpXRFJqaWNVNlVjaUxuQjMycGIwREFKQ3ZVWUduUEtRMmlocDJsaGJVWnJtN19abExUb1VsdkVBNGxuWWt6WjVrZWVyanhYZ21CT3N4dlEwYUU4SU9sNA?oc=5",
+          "pub": "Thu, 10 Dec 2026 21:50:01 GMT",
+          "source": "Yahoo Finance"
         }
       ]
     },
     {
       "symbol": "AVGO",
-      "price": 344.2,
+      "price": 346.03,
       "prev_close": 322.6600036621094,
       "high_52w": 495.0,
       "currency": "USD",
       "yahoo_name": "Broadcom Inc.",
       "exchange": "NasdaqGS",
-      "day_change_pct": 6.675756552847304,
-      "drawdown_pct": 30.464646464646467,
+      "day_change_pct": 7.242917024932454,
+      "drawdown_pct": 30.094949494949503,
       "name": "Broadcom",
       "news": [
         {
@@ -97,35 +97,35 @@
           "source": "Yahoo Finance"
         },
         {
-          "title": "What investors are looking for from Broadcom's earnings today - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQN0p0M0hVU0gyeGEwczZEVExWNUFuRnhrdnlmME1ZNHJvSG1kS3lZZlhPMGFWTzd5NXREZ3NCSGtEN2V1dWJtWnRRRXVCZ3Iwa3FUcGR3b0xkY0IzVlZmY2RoLUNkMlZxSW1Na0tsek1SUFBZZ3Eta0R6RjJXY3dhYjNacUp0MnlPWmVRTHUzTU9nRVJNdE9YWDVUTF9jeXVSamNycW1KeEJzMWdybzBmZE9JdjVxU2ZV?oc=5",
-          "pub": "Wed, 09 Dec 2026 18:34:59 GMT",
+          "title": "Broadcom stock climbs on strong outlook, revenue and earnings beats - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPaEtKczF5Y2ZZY3BPZUZLbk1qRWtnSDRzakJjNzN2ZWZhdkZ6X0Uta0Q4TFF2WUZUQ2RiVGlmbDc5RmFRc3Izdks2MGFpQ1NYSGlySXJyTllJaDViRVg5VE9xYlZfVzllSFZEdmtHMklYWXh5eVlyYjRRRkF6cUVUZllTRVZ0X3FEeS1vSy1uYmZvTEh4MVZMTkZObTJldC1lMEM4RGU1dnUza2JRTy1vV1hDZzJxd180Q29tRjVzeUU?oc=5",
+          "pub": "Thu, 10 Dec 2026 09:43:54 GMT",
           "source": "Yahoo Finance"
         },
         {
-          "title": "Broadcom Pays Its Next Dividend on Dec. 31. Here's How Much $20,000 Earns Each Year After the Latest 11% Raise - The Motley Fool",
-          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQS3dIcUNWbnNUQmxPd0JONHRhOVNIakRKYlluVTZncmdYUHB1UE94ellaWU9PeG1DYTN3YU1hM0I2ZTIwNk9CMmxWWFVKdVJoRUFQUW43TjgtdjlvTThub2s3N2JFV1lFU3NGLXRReVJPZC01OXdnQVRKVUZxZ29sWFY5LWFCVWdKOVFnZHpLVWNRaXY2VTlRakx0RUxvMzNaaWVVay13TFlfVE40eDNPQUpCQzFyNjlxem1yTy1JT3EyUTlNeHZmQVpHYkZnM2E3MHBWbTdocW5RUnFDOGswZzVpLXdXYnM?oc=5",
-          "pub": "Fri, 11 Dec 2026 16:45:02 GMT",
-          "source": "The Motley Fool"
+          "title": "Stocks making the biggest moves Thursday: Caterpillar, Ciena, Strategy, Broadcom & more - CNBC",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNN2x0Um9RUVliNjBka1o5M1JDQ28tbmQ5QW5UQkpXeDBiU3pQSDMxcm51RC1iSVFhMTlFcUFhUWtiQ3k0bS1YTk54TFlJal96b09MQnhQMi1XbzJENjgybjRYazg5S2NzcjkwWVBJRDhVSTJvUHF0ZmMyRTg0d0ItWnh3UDXSAYoBQVVfeXFMT1YxVnBXUXdYcTNkbFBGQk91YVcwbXFKTDR1eVdVb0NlVURiUTdXN0hacEg4cFNheGo4TXBDNXpvOGp2VUs0M1d6QTQ5MElfNF9hZmEtRFZ3SEtzYXVtd3llc0V0ZjBrUm1vNnMxWnBvT0o2MGo3TnotcllqTEg4X0psYzd2SmZlVWR3?oc=5",
+          "pub": "Thu, 10 Dec 2026 19:39:07 GMT",
+          "source": "CNBC"
         },
         {
-          "title": "IREN Sinks 8% as Broadcom Snubs Neoclouds: “We Are Not Interested” - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdC1QSFgtQjRZNWo3M1dBbHRjdE1CSjNpM09NVGxOb2FLYk1IdjcwcmZ3Nk4ydGxHYW5zQ05sNk5BV3VCcC1PNWhrVkx4emFaR1p5Si00N190RTJQVUs3WUdwZ2pBQVY3ZUdjbDBheXdDeGdVYjVFOFVqYlZRZXB6ZTkxZ0Y4bjRnX3pfdlpaSEtMWmg4dmhj?oc=5",
-          "pub": "Fri, 11 Dec 2026 16:24:14 GMT",
-          "source": "Yahoo Finance"
+          "title": "Buy Broadcom and 4 Other Chip Stocks for 2027, According to Citi - Barron's",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeE54QTR2TjdiVzFjSWplUGxpYTlBZDBPbUhrUXM3a0JGcDNPVVNESEJLZmNTbC15UFlmYnJ3MjEtbTQ3dWhMRnlPLVNscHdRelFMMGl2NEtOZ1V5cXdCNlFaUVdqNGIwZkxsMF85bjdGMDNCVDF3bVNvSXRHYnJSS0JvZEtrZElBRWVvWA?oc=5",
+          "pub": "Thu, 10 Dec 2026 19:00:00 GMT",
+          "source": "Barron's"
         }
       ]
     },
     {
       "symbol": "AMD",
-      "price": 420.69,
+      "price": 422.5,
       "prev_close": 407.45001220703125,
       "high_52w": 658.52001953125,
       "currency": "USD",
       "yahoo_name": "Advanced Micro Devices, Inc.",
       "exchange": "NasdaqGS",
-      "day_change_pct": 3.2494753703041535,
-      "drawdown_pct": 36.11583740469166,
+      "day_change_pct": 3.693701642429117,
+      "drawdown_pct": 35.8409786386228,
       "name": "AMD",
       "news": [
         {
@@ -156,21 +156,21 @@
     },
     {
       "symbol": "RKLB",
-      "price": 56.05,
+      "price": 56.04,
       "prev_close": 56.66999816894531,
       "high_52w": 151.0,
       "currency": "USD",
       "yahoo_name": "Rocket Lab Corporation",
       "exchange": "NasdaqGS",
-      "day_change_pct": -1.09405009524964,
-      "drawdown_pct": 62.88079470198675,
+      "day_change_pct": -1.1116961166420984,
+      "drawdown_pct": 62.88741721854305,
       "name": "Rocket Lab",
       "news": [
         {
-          "title": "Rocket Lab Is Down More Than 60% and Still Isn't Cheap. Here's the Price Where the Math Starts to Work. - The Motley Fool",
-          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNRkRhMVA3MHF6RWtKUWtCZWMzdWd1NUwwZzhucDhza0JST3pYT0dzc3FsN1pmVXV0UDNCZUZfUE5XSEVHNUJfSFBtS3JFbWZ1YmJzX0VNLW52dk5jX0Ffa1E0U2R4RW1QZkJpUXpKWEFIdEprLWhvbmh3MTVreXFVQXBnNTZuMUoxODJ0U09VYXViUlJNU1NlUmxjdkRxdW1naHM2NFBONmo5enlxcmJOem1MakFMaERaRjNoY3ZJYWJ5d25Jd3cxbzhOOG1JTTBLM0M0cFFCYmU?oc=5",
-          "pub": "Wed, 09 Dec 2026 19:00:02 GMT",
-          "source": "The Motley Fool"
+          "title": "Rocket Lab Is Big Enough for the S&P 500. Here's the 1 Rule Keeping Its Stock Out. - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRG11SE44VVFiWGF1U1dXUzhuSGE4c1RxTVRpY2ZrMWxuaHhvc2hqRjM4eGZWUDJuUXp1UEpyOE5kcXBDOUFRYW1CTUJMNndyZGhKVXZDSTAtQzZUQUdKOGNyODdWWXE3WkZET2tfVWpuSjFib3ljcTFBOUd3djB0UDBEVVJfOTFqUW0zRmhWQzYxZw?oc=5",
+          "pub": "Thu, 10 Dec 2026 19:22:02 GMT",
+          "source": "Yahoo Finance"
         },
         {
           "title": "RKLB Stock In Spotlight As Lockheed Books Missile Defense Test — Rocket Lab Revisits Iridium’s FCC Clash With SpaceX - Yahoo Finance",
@@ -179,29 +179,29 @@
           "source": "Yahoo Finance"
         },
         {
+          "title": "Cathie Wood Owns These 2 Space and eVTOL Stocks. Here's the One I'd Buy First. - The Motley Fool",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYU9URXNyeGxfOXhhTlNNS1BxTVZPcjVpZVkxNXM2VVI5ZjhMYzd1RVk1ZVF0M3VrWDJSVndTRE1qMFhheU9JbnpPWHdaOEtnTGZyRlhla1prMFR2YUNNd01NWjNMNm5RUHlCV3VJUnRmNzF3cGh2cHVvcDMtck1tU1pvMklMOU5Qb2RaSGVtMkt1ODdEVlV5UnhzWXU5TDFMTFVGQVhmVUdhbi1kSHpCT1RNWGJ4eW1QamNZ?oc=5",
+          "pub": "Thu, 10 Dec 2026 15:00:02 GMT",
+          "source": "The Motley Fool"
+        },
+        {
           "title": "Rocket Lab Is Down 51% in Six Months Even as It Lands a New Missile Defense Mission. What Will It Take to Get RKLB Stock Back to $100? - The Globe and Mail",
           "link": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxQWEtuNlVBQ3FvSnF0YkNsbDU0MW1waC05X3h1dW9yZUp2cndJcmVaclV5TGpobWNmY0tZem42YTdSaGcxYkxxRmYzLUE4RFpTV2J2djZpZzllQm0yMWl2QWJBVXBFY0VYYS1vZ2Q3a3ZCcFFBSTdfakNqTkFJUEl2NDd5Smp2RFZtNDBQZWNRVE5qaEtIZWl5cWl2aTR3akJwZ3hKQ0VfSmdNMnNZcDU0a2lia0tWMXdaMFpMUHVRZmp2cDlyckg0aE5MY1pNMmRtM2FVTTJCdmpaRXpvVXBscy1CUHdBWjYyYUNyS0JUejVLN2JZSjdBbGFBbDVJd0kxcTE5RnQ3dl9sZG1INWJNSlQ5V2tyeTdvZ2RkSXdxYXczU3NFMWxFdjkxS09UUXE0X2Via0U2RnZyVFk?oc=5",
           "pub": "Fri, 11 Dec 2026 14:59:06 GMT",
           "source": "The Globe and Mail"
-        },
-        {
-          "title": "AST SpaceMobile vs Rocket Lab: Which Space Stock Is Ready to Soar? - 24/7 Wall St.",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcE56OXRHOTNzcnJST1lqbGNjdDYxcUVuaC15bW1LVG5BLUw2QzdCUEF2cU16REFKdHBDRmpDaURhY2dBcG9kZDVaZUJSUDZRcksyWWdqZGpsTFc0TTJPZF92aEpOT1EtbjZCTGYtZzNjOUFkVWNySWNxMzRnUDk3RGl4UHNvUUI4R0pTaTloWVdCcmxBeWF4bGdMc0ZmNGpUY2xKWUJwSHRVVzJU?oc=5",
-          "pub": "Wed, 09 Dec 2026 15:48:00 GMT",
-          "source": "24/7 Wall St."
         }
       ]
     },
     {
       "symbol": "IREN",
-      "price": 12.525,
+      "price": 12.345,
       "prev_close": 13.739999771118164,
       "high_52w": 70.70700073242188,
       "currency": "USD",
       "yahoo_name": "IREN LIMITED",
       "exchange": "NasdaqGS",
-      "day_change_pct": -8.842793241322498,
-      "drawdown_pct": 82.28605389811591,
+      "day_change_pct": -10.152836931267561,
+      "drawdown_pct": 82.54062557862203,
       "name": "IREN",
       "news": [
         {
