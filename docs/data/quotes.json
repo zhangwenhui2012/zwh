@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-14T20:00:49.105360+00:00",
-  "updated_at_display": "2026-12-14 20:00 UTC",
+  "updated_at": "2026-12-14T20:30:37.200836+00:00",
+  "updated_at_display": "2026-12-14 20:30 UTC",
   "quotes": [
     {
       "symbol": "NVDA",
-      "price": 126.38,
+      "price": 125.36,
       "prev_close": 127.52999877929688,
       "high_52w": 243.37,
       "currency": "USD",
       "yahoo_name": "NVIDIA Corporation",
       "exchange": "NasdaqGS",
-      "day_change_pct": -0.9017476596130647,
-      "drawdown_pct": 48.07083864075277,
+      "day_change_pct": -1.7015594762548931,
+      "drawdown_pct": 48.489953568640345,
       "name": "NVIDIA",
       "news": [
         {
@@ -27,29 +27,29 @@
           "source": "Barron's"
         },
         {
-          "title": "Is Nvidia Stock a Buy After Hitting Its Lowest Price Since May 2025? - Nasdaq",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYWwwWFF6SVRUeWtZbDlmUm85SnJiRHJiREVhRTUtUmxLYzJxSUZIbzhFQUVFS2dDSFdNTzFsNTNhc3hEaHpFbFU0QVIxYVg0c0J0R2VWSGR3emxGcDZwTmtZS2dqS3BVN2oxQlAwd2Vma2U2cm9vN0tIdXpxTGpWNTJqamxkajVXcUtXc0ppUnhEdw?oc=5",
-          "pub": "Mon, 14 Dec 2026 17:43:00 GMT",
-          "source": "Nasdaq"
+          "title": "Harry Dent: 50% Stock Crash Coming; Nvidia Was 'Disaster Waiting to Happen' - ThinkAdvisor",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdzVGQS1MVGNzNmNOY0pKLVBJMW1ja2Nia1U0YWVES2xIc1RZWlFpVDEwMnE0cUJGckY4NnhmWmUydGc4ZXJENF9nUUU3OTVTSkVaNHBSYzE5eklXYlp4R193UTdfblZqakFldkE0VHJNeC0wT1pIeDc2MDdfbUlLek1OT0hNeXBFblpUanZKOXZxUFlMY0k1enBOSUx0Vzg5aUxKMXBQTl9ablU?oc=5",
+          "pub": "Mon, 14 Dec 2026 19:52:04 GMT",
+          "source": "ThinkAdvisor"
         },
         {
-          "title": "Bill Ackman is steering clear of Nvidia’s stock — and says these three tech giants are easier to bet on - MarketWatch",
-          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNaGlyN0lsNmZoS1djUTVvRFEwYnJlY21BQXl1MmFwNjV2ckRrS01WYkZEMFZHdnlPcHJuYlVNOE91X0tHbE5QcmN2dTZhbE41Y3ZhSnN1OUt1VjItdzhRLUVMMnpvM0tVVkxOWGNVcklxMkR5R2o5Skx4MERWOW1RalEyMnE3VWhwM1ZBdjdxR1dYc1JjSTFQU1N3b08wM1UyZEVQcDlmV19FTVZaZV94YzJfYjEzYk5DdEpHRGpnSGpKZ2szbTljR1RlemszdUFzMWozdVFPdFpselJWcFJ2cVJB?oc=5",
-          "pub": "Mon, 14 Dec 2026 11:15:00 GMT",
-          "source": "MarketWatch"
+          "title": "Nvidia Stock Just Took a 36% Price Target Cut, but Bank of America Still Sees 40% Upside. Is It a Buy? - The Motley Fool",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZnphVmVsSkhpMTZkWElGZUUwb2ZqYlRzZFpEUXNwUXZNSWhvSE1UaXRVeGlXQkxrX3plQ1hHcU5BSjlaYl9GRmNNbTlBc0FKM0RjQVdYR01nYWVIOGVGZTZOMWExVmd1LXF0eXRybzFZczdxaGpqWlFGZnFQLWJLWF9wUEpDaUNtel9aNzc5WUJhelNobndWNE0tWC1ZbXVxM1pGeEVZVllTMUdiU20tSVM5VGtGZGUxalJDMDZqbTQ3V2w4T3VjZUh6WTFGMkstYkQwTDFNSQ?oc=5",
+          "pub": "Mon, 14 Dec 2026 19:38:55 GMT",
+          "source": "The Motley Fool"
         }
       ]
     },
     {
       "symbol": "META",
-      "price": 661.605,
+      "price": 662.451,
       "prev_close": 687.3400268554688,
       "high_52w": 779.8200073242188,
       "currency": "USD",
       "yahoo_name": "Meta Platforms, Inc.",
       "exchange": "NasdaqGS",
-      "day_change_pct": -3.744147852585369,
-      "drawdown_pct": 15.159268320114997,
+      "day_change_pct": -3.621064667124689,
+      "drawdown_pct": 15.050781747309195,
       "name": "Meta Platforms",
       "news": [
         {
@@ -80,14 +80,14 @@
     },
     {
       "symbol": "AVGO",
-      "price": 353.766,
+      "price": 350.88,
       "prev_close": 350.79998779296875,
       "high_52w": 495.0,
       "currency": "USD",
       "yahoo_name": "Broadcom Inc.",
       "exchange": "NasdaqGS",
-      "day_change_pct": 0.8454995183129019,
-      "drawdown_pct": 28.532121212121208,
+      "day_change_pct": 0.0228084976669002,
+      "drawdown_pct": 29.115151515151517,
       "name": "Broadcom",
       "news": [
         {
@@ -97,9 +97,15 @@
           "source": "TipRanks"
         },
         {
-          "title": "Nvidia investors may be walking into a dangerous trap - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSm5BOGhJX3ltZ2ZwSW45NENzcjlYTTJnWFBpS3RlQndUV0tEWXNTM2g3cTBXOVVQVUNCMUJkZlJzcHRWMjA5Vm8yQl90TEYwZmVIWkxaNUI4REJfSURieXNpYnZ5aWI5bk13VkxiZm5YRTJyRFBTZFFKc19nMVN0ZFZFSzVUOWJ2Um5heTBIUktwRGg2Wm84N00zRm01LTdJMEstWW5zWEJXN19zdU5Oa2JyLUdxblB0?oc=5",
-          "pub": "Mon, 14 Dec 2026 13:16:00 GMT",
+          "title": "Broadcom Is Up 11% in a Week, and Nomura Sees Custom AI Chip Shipments Roughly Doubling. What Will It Take to Get AVGO Stock Back to $400? - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOaFlKMFlMdVh3bWRPdlN3bVdsYlM5LW5PejZVRFhteEVmb01SdGlhcF9TVkRJVFBDTVcxQlh5Qjk2SHZqc0RZbHpCLVlzaXZyVko2S0NJYm15X3Y5dlB1RXU0YU5yVVRIY0lVVDIzQ3U3dXdoOWlBV0hFSDNHVGk2LU9manBscWtKZkVXWXZpa0J6LUJmWnd3?oc=5",
+          "pub": "Mon, 14 Dec 2026 19:56:17 GMT",
+          "source": "Yahoo Finance"
+        },
+        {
+          "title": "Investors Are Gobbling Up Broadcom (AVGO) Shares Ahead of These Shareholder Initiatives - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMmVHcGFnTzJVOGZmVFdKNlctZzNzcTI0X0p3Wm9TM3ZjaWYxS1FRMmFjOUN5YnZHSkdYMWNmempfMmlFUm5RVjBOLTJfNHY4aHFtWC1RdThibnp1TEpoSFF5UE4xWW8tSl8zblFzMGh2eFBhQURBeEpCSnhERGJDcUEwblJTbURhTlUtLXl6SFhsUE5EVXhGcldWSGNMT2JCSEpBekJKWQ?oc=5",
+          "pub": "Mon, 14 Dec 2026 02:45:00 GMT",
           "source": "Yahoo Finance"
         },
         {
@@ -107,25 +113,19 @@
           "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPT09XZjZDTUZjU2hreGstWUI3bER6SG9hTnFRdUFOMmM1Qy1UWnYyQ0RiUl9FUHFiSUNtVldTWTZKNGo2VDFOWUlvM00waEtoSGMtT3dpOGFiaXRjWnlNVEFkUXRPMUtvdlFUM1RtTUVnWnFhRy1Jc3lrNjhwbHR2Y0pCMWdicE0wOHFsbWEzLV9NakJIUkxTbWJrY2FNT0Zhd25VSVhrSXFncnI5V1lSYkNmTEhjQlR2M1ZlQ0lqOWlGS05GUTlLcXM2RDY5U3M2ZUpfYThIdw?oc=5",
           "pub": "Sun, 13 Dec 2026 17:12:12 GMT",
           "source": "TIKR.com"
-        },
-        {
-          "title": "Investors Are Gobbling Up Broadcom (AVGO) Shares Ahead of These Shareholder Initiatives - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMmVHcGFnTzJVOGZmVFdKNlctZzNzcTI0X0p3Wm9TM3ZjaWYxS1FRMmFjOUN5YnZHSkdYMWNmempfMmlFUm5RVjBOLTJfNHY4aHFtWC1RdThibnp1TEpoSFF5UE4xWW8tSl8zblFzMGh2eFBhQURBeEpCSnhERGJDcUEwblJTbURhTlUtLXl6SFhsUE5EVXhGcldWSGNMT2JCSEpBekJKWQ?oc=5",
-          "pub": "Mon, 14 Dec 2026 02:45:00 GMT",
-          "source": "Yahoo Finance"
         }
       ]
     },
     {
       "symbol": "AMD",
-      "price": 415.97,
+      "price": 413.3,
       "prev_close": 420.2799987792969,
       "high_52w": 658.52001953125,
       "currency": "USD",
       "yahoo_name": "Advanced Micro Devices, Inc.",
       "exchange": "NasdaqGS",
-      "day_change_pct": -1.0255065175157605,
-      "drawdown_pct": 36.832596175876745,
+      "day_change_pct": -1.6607972779028906,
+      "drawdown_pct": 37.23805081974628,
       "name": "AMD",
       "news": [
         {
@@ -135,16 +135,16 @@
           "source": "Yahoo Finance"
         },
         {
-          "title": "No Nvidia Chip Renter Should “Trade at Valuations Higher Than Nvidia,” Says Jim Chanos. A Warning for AMD and Broadcom - TIKR.com",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPT09XZjZDTUZjU2hreGstWUI3bER6SG9hTnFRdUFOMmM1Qy1UWnYyQ0RiUl9FUHFiSUNtVldTWTZKNGo2VDFOWUlvM00waEtoSGMtT3dpOGFiaXRjWnlNVEFkUXRPMUtvdlFUM1RtTUVnWnFhRy1Jc3lrNjhwbHR2Y0pCMWdicE0wOHFsbWEzLV9NakJIUkxTbWJrY2FNT0Zhd25VSVhrSXFncnI5V1lSYkNmTEhjQlR2M1ZlQ0lqOWlGS05GUTlLcXM2RDY5U3M2ZUpfYThIdw?oc=5",
-          "pub": "Sun, 13 Dec 2026 17:12:12 GMT",
-          "source": "TIKR.com"
-        },
-        {
           "title": "Nvidia vs. AMD: Which Is the Better AI Chip Stock to Own for 2027? - The Motley Fool",
           "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRkZnZjN3SVFNMlY1ZlRxSF90MWtYY0dlVTRNR05jblhmaVE1UzZZR1p0Uk9oWW9tOWlTSzhlV0dsNWEwT18wYnhDMWhCQ2djcUZJLXNLdjZidGtlYTdHTEpWX05ldUdEclVPeHBNZTh6YUIteUZGZkFVdzQ4ZF9RV1B0OGt5ektBNThpRGEtZE5FY1lZVTJsUzdKaHJRWXNBN25uRHoyQklWdw?oc=5",
           "pub": "Mon, 14 Dec 2026 12:45:02 GMT",
           "source": "The Motley Fool"
+        },
+        {
+          "title": "No Nvidia Chip Renter Should “Trade at Valuations Higher Than Nvidia,” Says Jim Chanos. A Warning for AMD and Broadcom - TIKR.com",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPT09XZjZDTUZjU2hreGstWUI3bER6SG9hTnFRdUFOMmM1Qy1UWnYyQ0RiUl9FUHFiSUNtVldTWTZKNGo2VDFOWUlvM00waEtoSGMtT3dpOGFiaXRjWnlNVEFkUXRPMUtvdlFUM1RtTUVnWnFhRy1Jc3lrNjhwbHR2Y0pCMWdicE0wOHFsbWEzLV9NakJIUkxTbWJrY2FNT0Zhd25VSVhrSXFncnI5V1lSYkNmTEhjQlR2M1ZlQ0lqOWlGS05GUTlLcXM2RDY5U3M2ZUpfYThIdw?oc=5",
+          "pub": "Sun, 13 Dec 2026 17:12:12 GMT",
+          "source": "TIKR.com"
         },
         {
           "title": "AMD Stock Nearly Doubled in 2026. Its New Leadership Move Could Give Nvidia a Bigger Fight. - Barchart.com",
@@ -156,14 +156,14 @@
     },
     {
       "symbol": "RKLB",
-      "price": 57.81,
+      "price": 57.35,
       "prev_close": 55.84000015258789,
       "high_52w": 151.0,
       "currency": "USD",
       "yahoo_name": "Rocket Lab Corporation",
       "exchange": "NasdaqGS",
-      "day_change_pct": 3.527936679851195,
-      "drawdown_pct": 61.71523178807947,
+      "day_change_pct": 2.704154447145234,
+      "drawdown_pct": 62.01986754966888,
       "name": "Rocket Lab",
       "news": [
         {
@@ -194,14 +194,14 @@
     },
     {
       "symbol": "IREN",
-      "price": 11.65,
+      "price": 11.575,
       "prev_close": 12.0600004196167,
       "high_52w": 70.70700073242188,
       "currency": "USD",
       "yahoo_name": "IREN LIMITED",
       "exchange": "NasdaqGS",
-      "day_change_pct": -3.399671686161764,
-      "drawdown_pct": 83.52355512279843,
+      "day_change_pct": -4.021562211787341,
+      "drawdown_pct": 83.62962665634265,
       "name": "IREN",
       "news": [
         {
@@ -211,22 +211,22 @@
           "source": "Yahoo Finance"
         },
         {
+          "title": "CoreWeave, IREN and Nebius Slump After Nvidia Flags Neocloud Funding Delays. Time to Buy? - TIKR.com",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbHlYMlZyclByOTF4TGdKX0d4QzEzamFiSVI4V1VkOWFsVE9FdGpXMWN6a3Utc2VfdlN3cDM2OGtQcThFb3RVS1o3Q2QxNmVPdEhIRG40X2VNbDk4Ni1pdU5PM2xSdTlpZ1BxbGdrOGpFS3NSMHVVRUNpTWhzeVI3SGtaS0RGTGRYcThCSkFJX1lJODV6MTRNeDRneFFLUE43TERiQXhCVFJJY2RZQVcxN3FVcDlMY1JObi1vbXFDdFd0QWc?oc=5",
+          "pub": "Mon, 14 Dec 2026 08:26:15 GMT",
+          "source": "TIKR.com"
+        },
+        {
           "title": "Why IREN Stock Is Falling Again - The Motley Fool",
           "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE95Tk9wSWVOZnAyNVVZWHhpSWFXR0RZOGRlUlhQd0l3LTFINnBBSm1adkk2M2hPdGpmaDYydWNMOExiWDlsM1QwLU9OWGt3dTlTR3ZrUlB2ZFk2bGN3TWVBSjNHa1p5SEt6UFFtZ05WR3hPVzg3aUlrQ19rcDNmMlk?oc=5",
           "pub": "Fri, 11 Dec 2026 19:30:01 GMT",
           "source": "The Motley Fool"
         },
         {
-          "title": "IREN Stock Sinks to 52-Week Low: What's Driving the Weakness? - Benzinga",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNV3BxV1JDUE96bUhYT1FLOVl6Tmh4VGdQNFJuUHQxODI5YlBlX1RZaHRNYkhWaUtOSDh1QkNLYVNwckUzNkRTT3FKWE5iVlBkeDFpT3I3azRTSnhNa3RVajAzd0Y1OHFvMnJoa0JuTXQtOEoxTE5PZWVHNVdCbHZfT1hTTkJHZWI5d3dZS2R0M0ZDd2xGU25haVVlYXU3WGpkYnp4VXE1T3ViQU1hZm9vN2dUX1lMOE1GMU9v?oc=5",
-          "pub": "Mon, 14 Dec 2026 19:00:02 GMT",
+          "title": "IREN Stock Extends Downtrend as AI Data Center Financing Concerns Mount: What’s Happening? - Benzinga",
+          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxObnpvVkJvdE83MzJNSERDUk42TGpZOUh5XzNpWWRZNlJSamRFS284c2dyZzJ0LVB6azJPWkFzRFlHYUkzM1JJeURmdDA2VUhScnRka0tKWEZMNlFicUtaTV9fTkhHcWJ0RUFFV1VNRU05Wk5TV1N4OVpVMktldU55WnZPUHJzNmFseFJTY2hqQUZwdUdVSzMyQXhHZjBUTktra195VHluekVoMi10U0d1YjJ0MzFIMkJORjFfNUs5bVZfME00OWp1NlhVTGJQejZPYzk5N2dRNnFGWEk4b19oNXR3?oc=5",
+          "pub": "Fri, 11 Dec 2026 18:16:44 GMT",
           "source": "Benzinga"
-        },
-        {
-          "title": "Iren stock hits 52-week low at 11.33 USD - Investing.com",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZDBWWlNGalRvMXJIN2U4WUR4RlJPdldCYjlOZWRJa2o5R2lXMFpmN05qbFRnVU5BUXlOd3l0bHJILXNxM1RhdFk2TFk1bWJqX1lpcGhVLUNPTnM3Y3QyZkFUaUM0WHNTUTNMOTB4Zng5MFJHem9xbW9GdXVzeEVSTnA4QXV1b21PUU13REZMRzBKbDU5VWY3UFVUaw?oc=5",
-          "pub": "Mon, 14 Dec 2026 17:26:00 GMT",
-          "source": "Investing.com"
         }
       ]
     },
