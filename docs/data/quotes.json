@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-15T02:30:38.282239+00:00",
-  "updated_at_display": "2026-12-15 02:30 UTC",
+  "updated_at": "2026-12-15T02:59:20.091617+00:00",
+  "updated_at_display": "2026-12-15 02:59 UTC",
   "quotes": [
     {
       "symbol": "NVDA",
       "price": 123.62,
-      "prev_close": 125.56999969482422,
+      "prev_close": 127.52999877929688,
       "high_52w": 243.37,
       "currency": "USD",
       "yahoo_name": "NVIDIA Corporation",
       "exchange": "NasdaqGS",
-      "day_change_pct": -1.5529184515117824,
+      "day_change_pct": -3.0659443399380137,
       "drawdown_pct": 49.204914327977974,
       "name": "NVIDIA",
       "news": [
@@ -43,12 +43,12 @@
     {
       "symbol": "META",
       "price": 659.14,
-      "prev_close": 649.3400268554688,
+      "prev_close": 687.3400268554688,
       "high_52w": 779.8200073242188,
       "currency": "USD",
       "yahoo_name": "Meta Platforms, Inc.",
       "exchange": "NasdaqGS",
-      "day_change_pct": 1.5092205530574094,
+      "day_change_pct": -4.102776755848464,
       "drawdown_pct": 15.475366903999518,
       "name": "Meta Platforms",
       "news": [
@@ -81,12 +81,12 @@
     {
       "symbol": "AVGO",
       "price": 348.12,
-      "prev_close": 322.6600036621094,
+      "prev_close": 350.79998779296875,
       "high_52w": 495.0,
       "currency": "USD",
       "yahoo_name": "Broadcom Inc.",
       "exchange": "NasdaqGS",
-      "day_change_pct": 7.890657673379445,
+      "day_change_pct": -0.7639646197908053,
       "drawdown_pct": 29.672727272727272,
       "name": "Broadcom",
       "news": [
@@ -119,12 +119,12 @@
     {
       "symbol": "AMD",
       "price": 408.5,
-      "prev_close": 407.45001220703125,
+      "prev_close": 420.2799987792969,
       "high_52w": 658.52001953125,
       "currency": "USD",
       "yahoo_name": "Advanced Micro Devices, Inc.",
       "exchange": "NasdaqGS",
-      "day_change_pct": 0.2576973276504005,
+      "day_change_pct": -2.8028930269134573,
       "drawdown_pct": 37.96695804468027,
       "name": "AMD",
       "news": [
@@ -135,34 +135,34 @@
           "source": "Yahoo Finance"
         },
         {
+          "title": "Why AMD Could Be a Top AI Stock for 2027 - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQkJnQmo2MHB0QzZSLVdHOEwxT2hMa3VsQUpKQmFINHE5U1pLNWtTZDZZRTJVdzVOR1BNR1pNMVFtNG5tQmZFWjlHYjRQTFVKdmpZTFE4M2dsQXNMZlBfcmpUZ0g5ZHliZ3ZCN3NKV3hadDhpNWZnVlZiN3Brek9XU0t5T1luQlJCcmZUUg?oc=5",
+          "pub": "Sat, 12 Dec 2026 12:52:02 GMT",
+          "source": "Yahoo Finance"
+        },
+        {
+          "title": "AMD vs. Broadcom: Which Artificial Intelligence (AI) Chip Stock Is the Better Buy for 2027? - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZWxVa3U2TUt4S2dqRW9VV2ZRSU53RFhHWGtDTjhXZkxUV3JpbVRKZk1aVGN3QmJrWXl1QnYyZ1hrQ1lsaUNsTEdFaEFXUnQwSlA5V2JYdGRqbEhSMHhzdmJfd3RUQXg5TXltdmdCN0pvWkRNWmUxaWVqSURpWVdLTEQyRXdzWVREQ2FkTTZQek5OcHNCRy1oMTJlUTZlSlJyQVNPeHN3?oc=5",
+          "pub": "Tue, 15 Dec 2026 01:01:00 GMT",
+          "source": "Yahoo Finance"
+        },
+        {
           "title": "Nvidia vs. AMD: Which Is the Better AI Chip Stock to Own for 2027? - The Motley Fool",
           "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRkZnZjN3SVFNMlY1ZlRxSF90MWtYY0dlVTRNR05jblhmaVE1UzZZR1p0Uk9oWW9tOWlTSzhlV0dsNWEwT18wYnhDMWhCQ2djcUZJLXNLdjZidGtlYTdHTEpWX05ldUdEclVPeHBNZTh6YUIteUZGZkFVdzQ4ZF9RV1B0OGt5ektBNThpRGEtZE5FY1lZVTJsUzdKaHJRWXNBN25uRHoyQklWdw?oc=5",
           "pub": "Mon, 14 Dec 2026 12:45:02 GMT",
           "source": "The Motley Fool"
-        },
-        {
-          "title": "No Nvidia Chip Renter Should “Trade at Valuations Higher Than Nvidia,” Says Jim Chanos. A Warning for AMD and Broadcom - TIKR.com",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPT09XZjZDTUZjU2hreGstWUI3bER6SG9hTnFRdUFOMmM1Qy1UWnYyQ0RiUl9FUHFiSUNtVldTWTZKNGo2VDFOWUlvM00waEtoSGMtT3dpOGFiaXRjWnlNVEFkUXRPMUtvdlFUM1RtTUVnWnFhRy1Jc3lrNjhwbHR2Y0pCMWdicE0wOHFsbWEzLV9NakJIUkxTbWJrY2FNT0Zhd25VSVhrSXFncnI5V1lSYkNmTEhjQlR2M1ZlQ0lqOWlGS05GUTlLcXM2RDY5U3M2ZUpfYThIdw?oc=5",
-          "pub": "Sun, 13 Dec 2026 17:12:12 GMT",
-          "source": "TIKR.com"
-        },
-        {
-          "title": "AMD Stock Nearly Doubled in 2026. Its New Leadership Move Could Give Nvidia a Bigger Fight. - Barchart.com",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOd2ZaQVBGMkMtOUc4V0Z3b2x4R1cwQ3g5VWtoMXVYa0NTWUZYdUE2YUl4b05iM1FSM2cxNWx4VnhteXJkb2psR2Z2UDE2Tl9yc2lJek5PQzZFaENRcFM2WjhCM2M4UTAxZkJFVzg1Yl9RVlJQdHc3T1o2MGkyY0xlcmpTNVlEWmF4VFlTc3pVazhBSzI0WmhhcGxKNEI5bnpocm81b3l6dHozVDBvZDhXRk9tdEl0TkV4ODAzWlJFTF9Gc3VMYmtvSjRSZUliQQ?oc=5",
-          "pub": "Mon, 14 Dec 2026 11:21:31 GMT",
-          "source": "Barchart.com"
         }
       ]
     },
     {
       "symbol": "RKLB",
       "price": 56.92,
-      "prev_close": 56.66999816894531,
+      "prev_close": 55.84000015258789,
       "high_52w": 151.0,
       "currency": "USD",
       "yahoo_name": "Rocket Lab Corporation",
       "exchange": "NasdaqGS",
-      "day_change_pct": 0.4411537658945755,
+      "day_change_pct": 1.9340971426592282,
       "drawdown_pct": 62.3046357615894,
       "name": "Rocket Lab",
       "news": [
@@ -195,12 +195,12 @@
     {
       "symbol": "IREN",
       "price": 11.54,
-      "prev_close": 13.739999771118164,
+      "prev_close": 12.0600004196167,
       "high_52w": 70.70700073242188,
       "currency": "USD",
       "yahoo_name": "IREN LIMITED",
       "exchange": "NasdaqGS",
-      "day_change_pct": -16.011643433521893,
+      "day_change_pct": -4.311777790412607,
       "drawdown_pct": 83.67912670532995,
       "name": "IREN",
       "news": [
@@ -223,10 +223,10 @@
           "source": "Seeking Alpha"
         },
         {
-          "title": "Why IREN Stock Is Falling Again - The Motley Fool",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE95Tk9wSWVOZnAyNVVZWHhpSWFXR0RZOGRlUlhQd0l3LTFINnBBSm1adkk2M2hPdGpmaDYydWNMOExiWDlsM1QwLU9OWGt3dTlTR3ZrUlB2ZFk2bGN3TWVBSjNHa1p5SEt6UFFtZ05WR3hPVzg3aUlrQ19rcDNmMlk?oc=5",
-          "pub": "Fri, 11 Dec 2026 19:30:01 GMT",
-          "source": "The Motley Fool"
+          "title": "The 1 Simple Reason to Buy IREN Stock - Nasdaq",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8tR2EtUWM2SWNnSmdVNGNPdnRrRlF5bzY3MndTTk02TVptd0wyLWNoRzVtbEZ1em90MVVtSVdxUGhyODhCVW9MWVg5T1VPTm5kYzhVOEotNmt4ODJHZjhXZjNNR0tGWnI0M0Q1SEoyNA?oc=5",
+          "pub": "Tue, 01 Dec 2026 08:00:00 GMT",
+          "source": "Nasdaq"
         }
       ]
     },
