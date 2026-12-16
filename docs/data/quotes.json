@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-16T21:00:45.040759+00:00",
-  "updated_at_display": "2026-12-16 21:00 UTC",
+  "updated_at": "2026-12-16T21:30:39.013582+00:00",
+  "updated_at_display": "2026-12-16 21:30 UTC",
   "quotes": [
     {
       "symbol": "NVDA",
@@ -21,12 +21,6 @@
           "source": "Yahoo Finance"
         },
         {
-          "title": "Billionaire Mark Walter's Guggenheim: The Top Stock Is Down 37%, the No. 3 Stock Is Up 159% - 24/7 Wall St.",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNU3NsZ2stN2hLZFhrR2g0NE9fTm1fdnpmaFZpMVQyenVLSlVuY0ktTkp6UklHNzlac3Z3QUZacENFNHdZc2N6N0VCSmotTC1LM19lWkhrbU9zVjZSMDZpZUc3c2diLUg3alVlbXhIcU8ySGFXYk1Pc0tNMGlBUDc5NkJlNHU1TlJLNUd6RVhBOGNqWWNGYk80QTlXZi1OVHlkZ3J6NTI1RERnYThCNWpQNFR2QXdQUUlZVHBJU050T1lLeFRUeFFpYg?oc=5",
-          "pub": "Wed, 16 Dec 2026 20:26:00 GMT",
-          "source": "24/7 Wall St."
-        },
-        {
           "title": "$200 million worth of Nvidia chips found in stolen tractor-trailers in California - CNBC",
           "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBPUDZDa3BuMmIyQ2Z3UkpTZTVJZGZHenZVNHhaalhTWjh0V0dpam9oMEtWRHZYY2F6XzRlUEJfTE1aTWQzMGZGaVVlNWRIUGo0dVYyQW9ITW5fZFJ4d2dpeWNsOFh4aUZ0UVU3b2tmVnlsOWJRS1otTzhVd0kzZ9IBgwFBVV95cUxObklBV1VRZVhvdEhGc2NFeEYxWnpiODVSUHJjcmVWeXNTRkJIamlqX25hVkhxT3dRYXdrVmVrQjRIQ0Mxb0wzelRtN3E2TzZHWVpUS21Sdkw1RDhnbWVweTRjZjJNUFNRVW02clFQWmNiYTcxck5XaWRsaU13MlhSQ1l2OA?oc=5",
           "pub": "Wed, 16 Dec 2026 16:55:36 GMT",
@@ -37,19 +31,25 @@
           "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTFFDSmk3Sm4yOHBBeEM2MzltbHhmLVFCR2x5TnU0eU9tSkNTV1VYZml5Ni15WUhwS3lnZXh2ck9tRm1DOTBvLXZnakhOLU9fa19TeEJ4MDVJUHIyUHFRWFJ0eW10VjRUamZ1QTZGX1pQZ2FPcE5aa29teU9QVkV6NjhyMG9KUlpfQXEzb1o3TXd5Zw?oc=5",
           "pub": "Wed, 16 Dec 2026 16:55:00 GMT",
           "source": "Barron's"
+        },
+        {
+          "title": "Jensen Huang Admits to More Affairs With Foreign Nationals - TODAY.com",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNR3RyUGFiWlRxdjB0ZlJGUzdpZWRPTk9tdlZmNWpXSDU3cVNuOGJGdWt6LXVTcjJYb2REa2R1YzBodXpqS0RJMEdmQmhmNWw3ck9oMk1NVFVic0F0REVLVDdSVzV5M1dQOWE3T2ktZHZRNi1xRnQ1QzhPZEwtRE55a0o1RFF4ZFA1Uk0zdk1mRjIzcTJtSWhZ?oc=5",
+          "pub": "Wed, 16 Dec 2026 12:27:17 GMT",
+          "source": "TODAY.com"
         }
       ]
     },
     {
       "symbol": "META",
-      "price": 678.3,
+      "price": 677.91,
       "prev_close": 657.719970703125,
       "high_52w": 779.8200073242188,
       "currency": "USD",
       "yahoo_name": "Meta Platforms, Inc.",
       "exchange": "NasdaqGS",
-      "day_change_pct": 3.1289956537087056,
-      "drawdown_pct": 13.018389675915397,
+      "day_change_pct": 3.069699902116571,
+      "drawdown_pct": 13.068401216570551,
       "name": "Meta Platforms",
       "news": [
         {
@@ -80,14 +80,14 @@
     },
     {
       "symbol": "AVGO",
-      "price": 359.67,
+      "price": 360.68,
       "prev_close": 349.95001220703125,
       "high_52w": 495.0,
       "currency": "USD",
       "yahoo_name": "Broadcom Inc.",
       "exchange": "NasdaqGS",
-      "day_change_pct": 2.7775360634130792,
-      "drawdown_pct": 27.339393939393936,
+      "day_change_pct": 3.066148712296907,
+      "drawdown_pct": 27.135353535353534,
       "name": "Broadcom",
       "news": [
         {
@@ -97,9 +97,9 @@
           "source": "TipRanks"
         },
         {
-          "title": "Semiconductor stocks rise after China says Trump vowed to 'cooperate' in chip sector - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNGVScm9UUmp0RV8xd2N0eV9ieGJvc0NLQU9fdXVqZmlQMnpvbS1Hbnp0R2VURFVqa3gzTm1KNlVXRk5zNG01SnFzTHBobnZ5U3NMdXhLRmc4ZG1qbHRmOTNiUm5JTzhOTElqZWhwNGh3c3lhSkNKXzRwZTFFbzBsS3BFd2d3VXcwNkcwSkJDdG1JX3pDMklpYUZ3T2FDNUYtMURjbk5KTXM2bTFsN0Z3cnVjYTJ4WlRjTmxVVlVQSG0teHlvWTBvMzcwYzJISEt2STZybQ?oc=5",
-          "pub": "Wed, 16 Dec 2026 14:36:54 GMT",
+          "title": "‘The Robust Growth Continues in Q1 2027,’ Says Broadcom CEO Hock Tan. The Stock Just Rose 4%, Extending a 17% One-Week Rally - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORFV1NmRocDhxU010bmg1SnU5S1p2dC1laUduNzQ4Y0tjN241bDFCSVFsVEF1b2dwRVkyckJSWnloRXJFZ1FDYTh5VVIxM1dnU1ViNmhHQWRaTkRfT21ySGFrbTdlRkhaYlVKcFQ4ZlY5bjFWUHE1RjIzUkktbU5RUTZxZVZjbGVoUW8yNENoUWwxRDljZTdYbUlXcFM?oc=5",
+          "pub": "Wed, 16 Dec 2026 20:57:31 GMT",
           "source": "Yahoo Finance"
         },
         {
@@ -129,9 +129,9 @@
       "name": "AMD",
       "news": [
         {
-          "title": "Semiconductor stocks rise after China says Trump vowed to 'cooperate' in chip sector - Yahoo Finance",
+          "title": "Nvidia leads semiconductor stocks higher after China says Trump vowed to 'cooperate' in chip sector - Yahoo Finance",
           "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNGVScm9UUmp0RV8xd2N0eV9ieGJvc0NLQU9fdXVqZmlQMnpvbS1Hbnp0R2VURFVqa3gzTm1KNlVXRk5zNG01SnFzTHBobnZ5U3NMdXhLRmc4ZG1qbHRmOTNiUm5JTzhOTElqZWhwNGh3c3lhSkNKXzRwZTFFbzBsS3BFd2d3VXcwNkcwSkJDdG1JX3pDMklpYUZ3T2FDNUYtMURjbk5KTXM2bTFsN0Z3cnVjYTJ4WlRjTmxVVlVQSG0teHlvWTBvMzcwYzJISEt2STZybQ?oc=5",
-          "pub": "Wed, 16 Dec 2026 14:36:54 GMT",
+          "pub": "Wed, 16 Dec 2026 21:05:16 GMT",
           "source": "Yahoo Finance"
         },
         {
@@ -141,9 +141,9 @@
           "source": "The Motley Fool"
         },
         {
-          "title": "Price Prediction: AMD Stock Will Hit $500 on This Date - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPc2tOb2p2UW5McGVfUWFCOV9rblF2RGVqOHV0QmlwZ21UMk5jcHJoQUpZMFZPemdrWXNVNUgySVdxN2hYaUQtN1p6WlVIdWRDX1NnSDVjcUl5Y0t0TTBkQ0tNSDVCOW96MVlIaS1fWS0wTGUzSDI2ZE5YbmZxRXo2eDA1NWFCVzljTWgzcWVuZlpyc1pGSDJFeUFzdw?oc=5",
-          "pub": "Tue, 15 Dec 2026 13:17:55 GMT",
+          "title": "Why Advanced Micro Devices Stock Is Up Today - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQS3Y1b2FuYThDenRPUnlBSU52RWNNRktOdTJHWi1GMktWcjhZaUtKNDA4WkhzR0pGYWthZC1vSnlocHJ5OEJNcjVUc1dzZVpVaXZYQ2FJbVk1Q25XaXg3MHllcXlMT2ZkNEMtQ3R5aG45NEdMQnNwcFR3TTZ4bVhseXI5dWZNUk1oYVRmSE9rTUN4cTlUQjhTYzV3d0wyZw?oc=5",
+          "pub": "Wed, 16 Dec 2026 18:55:01 GMT",
           "source": "Yahoo Finance"
         },
         {
@@ -185,23 +185,23 @@
           "source": "CNBC"
         },
         {
-          "title": "3 Dates in 2027 That Will Decide Where Rocket Lab Stock Goes Next - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPLVZBZk5zYTRpUnpRdHNtY3dLQmNmMWtrMS04TlQzZzcxNnJDOFhpYUlLTFdQWWgwTHRvd1g3VTZQX29xbV9ER0pjbV90UzRjcTdQb3J1S21IOFJXOXlsekdjUG9BOEJaRWEzTm11eUtBUU55eVNiTjZKREF1YmVSM2g2LS1ubXJXbDFZVTB6RndyRWpK?oc=5",
-          "pub": "Tue, 15 Dec 2026 21:52:01 GMT",
-          "source": "Yahoo Finance"
+          "title": "A 65-Year-Old Who Bought 1,000 Rocket Lab Shares at $12 Just Watched It Fall 4% a Day After FCC Approval of Its $8 Billion Iridium Deal. Here’s What’s Left of His $45,000 Gain - The Globe and Mail",
+          "link": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxPVTZVYUl4b2ZXeGVfV0IzdXZ4UDFwXzdaTnh6enVOTlA0YUZjQ05UTG1QdDVON0lGMEhaeUp4MHRSVDZSTWdZYW1ZcWdLeVA4WWVvdHlCQ056T1BYNkxyM2RweWRVNFpxZkhQVHBuN0Nqd1J3T3gxdVo5UHZvdWRod1hLSEFNY1dqNm9CV1FSV3hiellQYW95TDIxX2JBaVF3djNYSTlqM2hGck9RZ1NESlpWeWxZa1M2M2xhZl85NUpVZThSejMzanpibjhhOHFIa0I3VFRYdHpQX2h3ZFJERUtIeEhNQXhndFBFTG1EZnhpa25fRFpQRGVBcE56NmZXZUdGWHJZN19iM294TVU5XzR6c2tPSnhrdGFiWXdGaHRXRi02VDVkaFFmYVdCa0cxU0JSdmJlOEpfOXVnRWVRbF9nVzZiYXhtT3FZT2dSUHVBRjhoR0Q0MktOWU1vZlBUclN6TFpndTl1Tms?oc=5",
+          "pub": "Wed, 16 Dec 2026 20:58:56 GMT",
+          "source": "The Globe and Mail"
         }
       ]
     },
     {
       "symbol": "IREN",
-      "price": 12.255,
+      "price": 12.29,
       "prev_close": 11.84000015258789,
       "high_52w": 70.70700073242188,
       "currency": "USD",
       "yahoo_name": "IREN LIMITED",
       "exchange": "NasdaqGS",
-      "day_change_pct": 3.505066233646989,
-      "drawdown_pct": 82.66791141887508,
+      "day_change_pct": 3.800674337945437,
+      "drawdown_pct": 82.6184113698878,
       "name": "IREN",
       "news": [
         {
@@ -251,7 +251,7 @@
         {
           "title": "MilDef Group (OM:MILDEF) Stock May Look Fully Valued On Current Earnings - Yahoo Finance",
           "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNejBRekhYeXhZSFQwNkdoSm5nV2dFdHNjcjExdTVhSkJtMUNJaXJnOWxwcndiTUxNOEU3cXVJMTBoeTN4cm50TDViUk9HUGZLcXhtaW5FbXRUOG5oVkFrN09naEZwYV90T0pKbHpxX3RjbkN3OGNsRnJOR1NqeDFrS29kYTlXLUdLdlFiUmE5Y3VqMGVNbWxocA?oc=5",
-          "pub": "Tue, 08 Dec 2026 08:00:00 GMT",
+          "pub": "Tue, 08 Dec 2026 12:15:01 GMT",
           "source": "Yahoo Finance"
         },
         {
@@ -325,12 +325,6 @@
           "source": "Yahoo Finance UK"
         },
         {
-          "title": "Norbit ASA (4NK.HA) valuation measures and financial statistics - Yahoo Finance UK",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1hUC1IQnVMSlk0WkFWVkZJMmozcUdOUlRQUmEwRml4TWZ6S0NMc082Z1pqbkZwdXB0azNlZnRsWE9PVW83M2JoeHlzWXlyYUh0d3U0ZFJTTk4xdHg3VzhHQ05TU0VTeGxU?oc=5",
-          "pub": "Wed, 16 Dec 2026 17:24:17 GMT",
-          "source": "Yahoo Finance UK"
-        },
-        {
           "title": "Norbit ASA Stock Price Today | NORBT/NOK Live Chart & News - Traders Union",
           "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1yTmlvS2ZERHg4dXFLeEZBOUJOd2Z3V2J1MGkwUHdNdFVNYjZGTHNLSVJEOUVNS1N0VWdXOXpLcEZybV9YSmlzMlVnOWdpUVRjZnhzYVFDS3NPVDEwNnVXdi13?oc=5",
           "pub": "Mon, 14 Dec 2026 22:18:15 GMT",
@@ -341,6 +335,12 @@
           "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1GWDVHdEMzX0ZmeXk5cEpuZ3F4WFNMZm5jMzhFOEsxc0Q5TnV5YUdWcWh0VXd1c29jdGl5R0hneDJTaXBwclB1V2E4Q2ZzWWpEYkZ5UDFPRTZGZjVxOXlNcUhJQ2V1ZTliemxPRnJZYzVsR3hKV3Rr?oc=5",
           "pub": "Fri, 26 Jun 2026 13:15:32 GMT",
           "source": "TradingView"
+        },
+        {
+          "title": "Norbit ASA Reports Earnings Results for the Second Quarter and Six Months Ended June 30, 2026 - marketscreener.com",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQTjFEdlN3SE5HT2ZMbE5OWi1FRzFmX1NpR2xEeGlVQmZ0Z2k4OUpJUExhTy1xNmxNS2FxOG1adzh4cnNjaUdUV19sdWdWUHc1a3lPaDR0RGc1SWVJQVNkWFFaa0htVU4tMFdCeVlzd3JSdXBSVDNQaVJiOU16R2xGMnljRzJrRHFTSzI4ZDNSWFpjb0Vfd09fZ3hjMnYtSThrbzBmc0IwcVVUT280X21pQWxieWpPLVdzQ1kyTWhiQXp2ZHZwV1QzUVJNbWZTZlhzblV5SVZQYXdKbFpZcnc?oc=5",
+          "pub": "Thu, 13 Aug 2026 07:00:00 GMT",
+          "source": "marketscreener.com"
         }
       ]
     }
