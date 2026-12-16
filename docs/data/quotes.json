@@ -1,55 +1,55 @@
 {
-  "updated_at": "2026-12-16T14:30:42.004556+00:00",
-  "updated_at_display": "2026-12-16 14:30 UTC",
+  "updated_at": "2026-12-16T15:00:52.737649+00:00",
+  "updated_at_display": "2026-12-16 15:00 UTC",
   "quotes": [
     {
       "symbol": "NVDA",
-      "price": 122.2,
+      "price": 121.34,
       "prev_close": 119.22000122070312,
       "high_52w": 243.37,
       "currency": "USD",
       "yahoo_name": "NVIDIA Corporation",
       "exchange": "NasdaqGS",
-      "day_change_pct": 2.4995795577792586,
-      "drawdown_pct": 49.78838805111558,
+      "day_change_pct": 1.7782240878963609,
+      "drawdown_pct": 50.141759460903145,
       "name": "NVIDIA",
       "news": [
         {
-          "title": "If Wall Street Is Right, Nvidia Stock Will Be Worth This Much in 2027 - The Motley Fool",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNYUY2LVFqb0dhcF9reDM1WTk1TFlma1FkU2tuWHhKb25BS3BYZEpxSmdyTzI4TmlCeHltZFhDRUhXS0RCQTJZMkVBcVplOHk0NzllSGpJalFBUUlRb3pxVTc4X1doOXFTYmtfUVRuY2FySVhzcXpsc3ZOcklsTzYtSzFUb1BvajRERkh5SlZKZlRKLXhHTWpsMzIxNGFodnZKaWFTX1RZWTVoUXJDQ1N4dA?oc=5",
-          "pub": "Wed, 16 Dec 2026 12:52:02 GMT",
-          "source": "The Motley Fool"
+          "title": "Trump on Nvidia and Jensen Huang: 'I don't want to preside over a depression' - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdkgzMDYwMTRQOHIwS2hMdzRkeVFSRVhpeGZJMVN6dWFTakZNU0RLckc0dlRHV05kMF9YVXB3eFJ4dmpqVVlqNF95Y3QyUE45S3lLOWw4TnNjOFRTd1JXajgwbTJETnNYU05FNzZtTzlkOEJfQVRYRXBndDNJV21QRmpfM2VuMDJSR0pvaWxXa3J3ZzVpaEROYTA4anFTNzBOZWFyeTgxbXpyTnFpN2JPbUJWOWU0ZC16eThzcEhGNTNYNERqVDg4NUtn?oc=5",
+          "pub": "Wed, 16 Dec 2026 11:50:24 GMT",
+          "source": "Yahoo Finance"
+        },
+        {
+          "title": "Why Jensen Huang’s Battle for Survival Is Hurting Nvidia Stock - Barron's",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTFFDSmk3Sm4yOHBBeEM2MzltbHhmLVFCR2x5TnU0eU9tSkNTV1VYZml5Ni15WUhwS3lnZXh2ck9tRm1DOTBvLXZnakhOLU9fa19TeEJ4MDVJUHIyUHFRWFJ0eW10VjRUamZ1QTZGX1pQZ2FPcE5aa29teU9QVkV6NjhyMG9KUlpfQXEzb1o3TXd5Zw?oc=5",
+          "pub": "Wed, 16 Dec 2026 09:38:00 GMT",
+          "source": "Barron's"
+        },
+        {
+          "title": "Nvidia Plunges 50% From High as Huang Scrutiny Lingers Over Firm - Bloomberg.com",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZWk1LTRMYUEwWUJLNWRIR1IzTEQwSTE4OUgxTEgwLUpGSkt3MmJOelVpdlRlSU40THRJcXJsQkI0QVk5YTM0a1pRcEI5SkJ0TW1Yb0E5NjR5RWNpblRFNDNjS3RmOVVyRVptcUZvaHdKcnItclhBR1BDS2lBcTZ5b1lvR0xKcE5EQVpSM045Wkdtd2ZPTXlBVGVMUGI4bGRvd1dIUlNnYUIyeVpqWFFER1dwdEd5UQ?oc=5",
+          "pub": "Wed, 16 Dec 2026 00:49:00 GMT",
+          "source": "Bloomberg.com"
         },
         {
           "title": "Nvidia Stock: Hold Your Breath and Sell. The Stock Could Drop to $100. - Barron's",
           "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMy1oaUFfZUxRYVN5VWxSNWtwY3l4bnltc2RsRWY4MWRZV1NRX016eEZ5V0NCWFVpdlAwVkpMcm54S21zbHM0YUdkUHJEdzVlaVBCdDYybDNrSklBc3pmMU4tb29IU2xqWUt3T2ZsRC1Fb1JRYTZIZzNmZDhHc2o1am00eHBEYVJtc3ZYSg?oc=5",
           "pub": "Wed, 16 Dec 2026 04:30:00 GMT",
           "source": "Barron's"
-        },
-        {
-          "title": "Nvidia Stock Is Down 33% in 2026. Is It a Buy Before the New Year? - Nasdaq",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA0MnJmOUx5SC1EenZhcDVLTVFpNTJEclJFUGxlZkhnS2xZNFRZT3lQS2JnOU1NRlRHbE5WR2VRcUVSQkdnNmxfMkdGVFZyRERWZk14OHV3aGJ3VVNySmdxcm5YbTllSklXYVAyOF92alpwRnhCd210VDVMN2NBQQ?oc=5",
-          "pub": "Wed, 16 Dec 2026 14:05:00 GMT",
-          "source": "Nasdaq"
-        },
-        {
-          "title": "Here are Wednesday's biggest analyst calls: Nvidia, Apple, Anthropic, SpaceX, GM, Caterpillar, P&G & more - CNBC",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbkg4bXlWUGpUZGhpR1hTeUNfb19hdkxTeWVRaWQxTy01RG9jTXhBSFFoX25UREJ3eFBneGFhRWRNX2lOV1lENFNUT25kQkp2Smx2ZExfTi10ZzdkVlRJZU5HdFV6RjF3c0FIOVp5WnJjOGRYRm9BM3RIR2o2UndBNDJIeUFhMURHTTZFSw?oc=5",
-          "pub": "Wed, 16 Dec 2026 13:45:03 GMT",
-          "source": "CNBC"
         }
       ]
     },
     {
       "symbol": "META",
-      "price": 662.27,
+      "price": 663.75,
       "prev_close": 657.719970703125,
       "high_52w": 779.8200073242188,
       "currency": "USD",
       "yahoo_name": "Meta Platforms, Inc.",
       "exchange": "NasdaqGS",
-      "day_change_pct": 0.6917882228831893,
-      "drawdown_pct": 15.073992231561975,
+      "day_change_pct": 0.9168079981559163,
+      "drawdown_pct": 14.884204846511635,
       "name": "Meta Platforms",
       "news": [
         {
@@ -80,27 +80,52 @@
     },
     {
       "symbol": "AVGO",
-      "price": 362.04,
+      "price": 359.87,
       "prev_close": 349.95001220703125,
       "high_52w": 495.0,
       "currency": "USD",
       "yahoo_name": "Broadcom Inc.",
       "exchange": "NasdaqGS",
-      "day_change_pct": 3.4547756454474143,
-      "drawdown_pct": 26.860606060606056,
+      "day_change_pct": 2.8346870829940323,
+      "drawdown_pct": 27.298989898989902,
       "name": "Broadcom",
-      "news": []
+      "news": [
+        {
+          "title": "Oracle vs. Broadcom: One AI Stock Is Cheap for a Reason, the Other Is Just Cheap, Says Top Investor - TipRanks",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPcU5LS05WU3NsQmoycTg1SmIybHFHSEtrcG53STJQaHg1QlJBZjhYUHllcE9uLV95T3BZN0pocG9yRmtCekk3QmI4Wm9QaTFvZ1R4dUlMY19YUl9LNS14cENiUWh5dFlMeXp3cmJDMnJfZ3dUNWVYUFNyZ0dmSmZId2FSOC05Y1NYSnFfSTJ0NEM5cGw5YU0xN0Y1V3lNT1QyVzZaeHkxMVdVSDEwaGVLZEZKUGRYWWdwakZvbE5uZmZMREU1dnVaZFZzMjlZUQ?oc=5",
+          "pub": "Tue, 15 Dec 2026 15:53:56 GMT",
+          "source": "TipRanks"
+        },
+        {
+          "title": "Broadcom Has Just Piled More Misery on Nvidia Stock Investors - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZXdQWGFBZnYyN0dqWTBreVVscWp5T2M5S0FQNndSdncyUkZvb0tGWk1GZ2xuQ25xeDlyakl0T2drVDY4RkFvZjh1RW9lY2YyYzdfNi1CTzNtUldnMWc4VWozdEJaMVZvRGdiV0tNanNoMGFtN2s2NUFPNlA0d1dmYlVZMUZHSjgxb043bU53SVBlOXN4RzlDMXFlaFE?oc=5",
+          "pub": "Tue, 15 Dec 2026 09:22:02 GMT",
+          "source": "Yahoo Finance"
+        },
+        {
+          "title": "Not Nvidia. Not Broadcom. If I Could Buy and Hold Only 1 Artificial Intelligence (AI) Chip Stock Through 2030, It Would Be This One. - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMDRkVk1PWlR0Znp0LTJWcmY2Q1BhSUFHUF9GZHlCdDNjM2U2aklhaE5RWW5IbWFnbnhjSzNYV09pcW1TcjBNS2ZNNjFNSmpRQUxwTmhPZ2dVcFlfWFl1bWdlSFpMaHNIM2xxaG93cHpWeUNPa0FGUU00NzR4blpCa0JXUEpYc0ViTUdIb2JpSDlRT3F3c0dRYw?oc=5",
+          "pub": "Tue, 15 Dec 2026 18:35:01 GMT",
+          "source": "Yahoo Finance"
+        },
+        {
+          "title": "Stock Market Today, Dec. 15: Why Nvidia Stock Plunged Today as AMD and Broadcom Bucked the Semiconductor Sell-Off - The Motley Fool",
+          "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNdHZRTVhzU2Y0QUtrZ2VHU21ZYnNLQ1R2MUVIc283QmVFeUgzbDFjczRFSFhBVnNibTlDZWU3cTl3SnlIRnVGRW5LSmVRMkRfcElMeXlqWWhQUkdQMG5zckFsSUQtVXJpNVRYa3ZfX2xSVzhwOVQ4YWxYSEtYQ0Z5UXBCdWlXQlF6bUdPX3RWRWRfN1NRUnpYOGcwVTFYY0QwYnhZOW9WQWJUd3MtRWFqTTk2YzlvTWREOXhKcW9hWUY2ekZPQV9EY0lMZ3c4RU5GNEM5RFZGVElNd00wZzdPcjllYVZ6SjQ4aXlSNUNablB6bFpmXzBHZFdEa0JDRmdM?oc=5",
+          "pub": "Tue, 15 Dec 2026 21:51:35 GMT",
+          "source": "The Motley Fool"
+        }
+      ]
     },
     {
       "symbol": "AMD",
-      "price": 441.69,
+      "price": 432.8,
       "prev_close": 415.7900085449219,
       "high_52w": 658.52001953125,
       "currency": "USD",
       "yahoo_name": "Advanced Micro Devices, Inc.",
       "exchange": "NasdaqGS",
-      "day_change_pct": 6.229103855986451,
-      "drawdown_pct": 32.92686829560545,
+      "day_change_pct": 4.091005340557715,
+      "drawdown_pct": 34.276865218451945,
       "name": "AMD",
       "news": [
         {
@@ -116,29 +141,29 @@
           "source": "Seeking Alpha"
         },
         {
+          "title": "What Is Going on With AMD Stock on Tuesday? - TradingView",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZWRmREJjX3J2SjFOdjJYZmdMaHBvZWZGakV4LVRacGt5Y3NCM3hrdEtPRGIzTlJlZnNxcjVLaU5GcmJVQmVJQU81QU1Lc0l6X1BGQklGV09jcWFmdWlwZldLN2pJcjVMLXZzQWltRjJzYXlpTkZxWU1jZmZVVlByWHhkemY3bWJzbThDeXJrSXhHSVdEU2loa2tXNnlIS1E5Y2lj?oc=5",
+          "pub": "Tue, 15 Dec 2026 14:34:45 GMT",
+          "source": "TradingView"
+        },
+        {
           "title": "Nvidia vs. AMD: Which Is the Better AI Chip Stock to Own for 2027? - The Motley Fool",
           "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRkZnZjN3SVFNMlY1ZlRxSF90MWtYY0dlVTRNR05jblhmaVE1UzZZR1p0Uk9oWW9tOWlTSzhlV0dsNWEwT18wYnhDMWhCQ2djcUZJLXNLdjZidGtlYTdHTEpWX05ldUdEclVPeHBNZTh6YUIteUZGZkFVdzQ4ZF9RV1B0OGt5ektBNThpRGEtZE5FY1lZVTJsUzdKaHJRWXNBN25uRHoyQklWdw?oc=5",
           "pub": "Mon, 14 Dec 2026 12:45:02 GMT",
           "source": "The Motley Fool"
-        },
-        {
-          "title": "Price Prediction: AMD Stock Will Hit $500 on This Date - 24/7 Wall St.",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVnoxTFpQT1ZNb2dXZkRiLUtLNE1nVzZma3l6Y3hQZnBDSnYzWjBab3ZmVFdqYktWQ09memY3NVNiWHJaR3NoSlI1cXc0NlBIUU9WaEJnZXlaTkMtMUtYT2lOX0pIRGJ0R2MxclpWaUs1Z0hDQWV1T3hEaUw1LWZBaUpNdG9PRUdCMTNWLUwxRTAzUUNyZm9UU2RrMjI?oc=5",
-          "pub": "Tue, 15 Dec 2026 13:17:00 GMT",
-          "source": "24/7 Wall St."
         }
       ]
     },
     {
       "symbol": "RKLB",
-      "price": 53.2,
+      "price": 52.56,
       "prev_close": 57.02000045776367,
       "high_52w": 151.0,
       "currency": "USD",
       "yahoo_name": "Rocket Lab Corporation",
       "exchange": "NasdaqGS",
-      "day_change_pct": -6.699404467022499,
-      "drawdown_pct": 64.7682119205298,
+      "day_change_pct": -7.821817646366592,
+      "drawdown_pct": 65.19205298013246,
       "name": "Rocket Lab",
       "news": [
         {
@@ -154,29 +179,29 @@
           "source": "Yahoo Finance"
         },
         {
-          "title": "Iridium Stock Jumps After FCC Approves Rocket Lab's Planned Acquisition - Benzinga",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVmZmS2FQM0puZVFjSmFEQzFodVdKWVZOUDFMX3p1RThPNENIVGZ6b01lOFNPQUowQlBXVlVsX0lZdkpkZ3J0YVZ0TVVIUjhHWDJ1UDJ5eEZTT1h2ZXdud1ZfSGVBaUh5REw2RGFDYTdCeHYzemE0cnhUUmtUNDRQUjdET3V1OFI5MFpSMkxZVkJmSkJrVU9lRmMzR3lTSUNyamdieW93bUM5bEJJbGtRWV9IYlpOU1NpS0RXQ2U5VjU1bi1CNWdvY0JDSQ?oc=5",
-          "pub": "Tue, 15 Dec 2026 21:57:10 GMT",
-          "source": "Benzinga"
+          "title": "Rocket Lab’s $8 Billion Iridium Deal Clears Its Final Regulatory Hurdle - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPaVB2MU0yVGRMd0hieVBGZjZPMGxaZ1hjdWZhaHhfT1kyZWtnaHRtNEdDVjJXc25iaGN0ME1KdG1ZM013X0twdkFqZ0YweWlWNGsydkNzaENwcGk4ZHptTWVnVnF6RTJrWkpPZ2tBcV8zd1dJX254cEV3TzNCSUVqOTJYVktDSlEza1UwdFF4V0MtR1hZNk9vSg?oc=5",
+          "pub": "Wed, 16 Dec 2026 14:37:18 GMT",
+          "source": "Yahoo Finance"
         },
         {
-          "title": "AST SpaceMobile vs. Rocket Lab: Which Space Stock Is a Better Buy for 2027? - The Motley Fool",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUnFmSVZULXBIUWVZQTd1dGNSMjZ4VGE2bmozMnd0R3NCbWJhc3g2WDN1dXE0RTE3Qndqa3ROd1lQODA3czUtZ1dsN0dwdS1NaVdrSnhEbTJyY1hLM05OdEV3QzB4NEM0VFdXcUxESzVOdVpRRG5wVkpfUlpLVHd4R2R0d0l1Y3hjeWYweDU1NDBSZUx0clNrNkVtMU83azA3ZmhUZFRnR0tPM2EzdGs1cDNMRXZ3blR5cEYyb3pTLUtSMzA?oc=5",
-          "pub": "Mon, 14 Dec 2026 20:45:01 GMT",
+          "title": "A Rocket Maker, a Conglomerate, and a Snack Giant: The Best 3 Stocks to Buy for 2027 Outside of Tech - The Motley Fool",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOS3ZuamVnTXQ0MUJ6X0NFWE1YNS1pcFMyMGxsTjR1ZHdzUUpGd3E1a2Z6cmVXa1JwSXAtYUlzX01BTWhPNXhFd2xXQXBaV1ZJa2Z6OWUtYnU4UHQ0MEFlMnI2RkpTa1JnMXMyM21CSnhNTDJzamZXUGpfRjFLQVdGNnFXNmhXczgydE5hRW84OFVEZzRoMl9YNk9IcThiYkp0OEZ0aThhekNTN1RxTUVIckhGeHFrekVrNmE1T2hQaHVuSzc3MzhvV1RHMUlyc0pUcXhLSGZQQQ?oc=5",
+          "pub": "Wed, 16 Dec 2026 00:51:00 GMT",
           "source": "The Motley Fool"
         }
       ]
     },
     {
       "symbol": "IREN",
-      "price": 12.556,
+      "price": 11.815,
       "prev_close": 11.84000015258789,
       "high_52w": 70.70700073242188,
       "currency": "USD",
       "yahoo_name": "IREN LIMITED",
       "exchange": "NasdaqGS",
-      "day_change_pct": 6.0472959306137435,
-      "drawdown_pct": 82.24221099758431,
+      "day_change_pct": -0.21114993467653623,
+      "drawdown_pct": 83.29019774900117,
       "name": "IREN",
       "news": [
         {
@@ -207,14 +232,14 @@
     },
     {
       "symbol": "MILDEF.ST",
-      "price": 284.0,
+      "price": 283.4,
       "prev_close": 290.5,
       "high_52w": 291.0,
       "currency": "SEK",
       "yahoo_name": "Mildef Group AB",
       "exchange": "Stockholm",
-      "day_change_pct": -2.2375215146299485,
-      "drawdown_pct": 2.405498281786942,
+      "day_change_pct": -2.4440619621342594,
+      "drawdown_pct": 2.6116838487972585,
       "name": "MilDef Group",
       "news": [
         {
@@ -245,14 +270,14 @@
     },
     {
       "symbol": "IVSO.ST",
-      "price": 207.6,
+      "price": 206.2,
       "prev_close": 211.1999969482422,
       "high_52w": 332.0,
       "currency": "SEK",
       "yahoo_name": "INVISIO AB",
       "exchange": "Stockholm",
-      "day_change_pct": -1.7045440342143698,
-      "drawdown_pct": 37.46987951807229,
+      "day_change_pct": -2.367422831671501,
+      "drawdown_pct": 37.89156626506024,
       "name": "Invisio",
       "news": [
         {
@@ -283,14 +308,14 @@
     },
     {
       "symbol": "NORBT.OL",
-      "price": 186.0,
+      "price": 185.2,
       "prev_close": 186.0,
       "high_52w": 244.8000030517578,
       "currency": "NOK",
       "yahoo_name": "NORBIT",
       "exchange": "Oslo",
-      "day_change_pct": 0.0,
-      "drawdown_pct": 24.019608790333958,
+      "day_change_pct": -0.4301075268817265,
+      "drawdown_pct": 24.34640617188091,
       "name": "Norbit ASA",
       "news": [
         {
