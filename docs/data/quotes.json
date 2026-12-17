@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-17T18:30:40.796335+00:00",
-  "updated_at_display": "2026-12-17 18:30 UTC",
+  "updated_at": "2026-12-17T18:45:04.555417+00:00",
+  "updated_at_display": "2026-12-17 18:45 UTC",
   "quotes": [
     {
       "symbol": "NVDA",
-      "price": 137.945,
+      "price": 137.26,
       "prev_close": 123.27999877929688,
       "high_52w": 243.37,
       "currency": "USD",
       "yahoo_name": "NVIDIA Corporation",
       "exchange": "NasdaqGS",
-      "day_change_pct": 11.895685728353445,
-      "drawdown_pct": 43.31881497308625,
+      "day_change_pct": 11.340040038231132,
+      "drawdown_pct": 43.60027940995193,
       "name": "NVIDIA",
       "news": [
         {
@@ -21,35 +21,35 @@
           "source": "Yahoo Finance"
         },
         {
+          "title": "Stocks making the biggest moves Thursday: Wolfspeed, Nvidia, Moderna, Micron, Bloom Energy & more - CNBC",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWmNlSU9adFNwcUJmOHhINkp3Vlo3YVJsdG8xUmJlODhuNkxrYktibjNVQlhlbi12MVpmeVUwMUY2cGpqZTIzekNjbnRUXzFpc1ktdmliN1NIQkR1MVFsRURFNHFSaGNMWFJQdTZRZU9RRjZSZ0laTHpNTFdrWHluUTRIcFLSAYoBQVVfeXFMT1lYalRZWk8xUkVzZ2RlOGpnWEdEcnd5a1EwNnJIcnVFWDhvbjFZcUNYZ1hsVEVHdWxNOTY1VFJ2NVlZbFdDeTNHV19wZWlqN2M5WjNhZ05Fc2JMbTZZeUdDM1d1dm9IWDJfQV8zWEFFQjlPNnFrbGtmMmc4UE12N3Z0Z2RQZE14ZkFB?oc=5",
+          "pub": "Thu, 17 Dec 2026 18:21:00 GMT",
+          "source": "CNBC"
+        },
+        {
+          "title": "Stocks to Watch on Thursday: Moderna, Nvidia, Micron - WSJ",
+          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNMHo3TUxmRWJfanZpc0lxNi1rMG1hNVlFSnpJVnBiSkVEckVzeU5oM1RXNlRlTUFQMWxxdTZBbGUwWUVYN3MwbXA1VGU2THJpNkstaTdBUHF4XzgxVXZpbGNNd1A5bWFUbFY3WDEzZkFvdW9HZWxabHZ5OGRZVDJHbWo3ZzhySlktQnVQcDdSRDNVZW5UYy1xd0VyS3ZxRGl2VlFYY0dlUzV6YXo5RmhMVlNjVEFBNTZ2UktfZTU5VG5XVkx2R3Q5cHZKQnhrUjI1RkRWTVFKbUNlMGFkUUdSbVNuSXJTZW8yMU0xSA?oc=5",
+          "pub": "Thu, 17 Dec 2026 11:30:43 GMT",
+          "source": "WSJ"
+        },
+        {
           "title": "Nvidia Stock Gets a Boost From Lutnick’s Senate Grilling - Barron's",
           "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOR001S2pGdGdaNHR4UzhKc1NEY0U1eHkyQVp3RGlyc2xDc1B4QkpoYUU5bHljNE9lbW5mdWZzZUVsdUozeXd5UVJmV2pfUjJKX0hrTF9GM0RxdXNRN0xsc2NrVmlZZ1ZQcmExaXlHOFg3bDZZLWZJQlZQQlVuQW5TM013?oc=5",
           "pub": "Thu, 17 Dec 2026 17:04:00 GMT",
           "source": "Barron's"
-        },
-        {
-          "title": "Nvidia catapults US stocks after Lutnick hearing provides ‘no smoking gun’ - CNN",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8xT0psVjV0ZjZsc04wR3k3LUlQOXl4UkZEWEZnWVdpYU1UTzJISE0tcVhMU05xMFBDNFRJVHlMQlBQQ2g4T1N0cTlsRWt1TS1nVmp3ZV9UVlFvUDhBVFBZRmV2S0JVV1ZPeFBNd1BmRzkzOThE?oc=5",
-          "pub": "Thu, 17 Dec 2026 18:25:25 GMT",
-          "source": "CNN"
-        },
-        {
-          "title": "Only two Mag-7 stocks made JPMorgan’s top picks list. Nvidia wasn't one of them - CNBC",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPUmhXbE9EN293ZGdCb01QMTB4ZUR0ak1nNjltZjVDc19PQkxOWDJrZnByaFpiQmxJQl9HOUxlQXhaWTdhZ3JsLTROQ1FNUm5fOUt1UmRSelNhN2VseTkzUGI0bEZ3YmxXUDRwSDdUcFBFZFliTHhRZUZPU1g3N2NBMXExbnA?oc=5",
-          "pub": "Thu, 17 Dec 2026 17:07:17 GMT",
-          "source": "CNBC"
         }
       ]
     },
     {
       "symbol": "META",
-      "price": 708.7,
+      "price": 708.89,
       "prev_close": 677.9099731445312,
       "high_52w": 779.8200073242188,
       "currency": "USD",
       "yahoo_name": "Meta Platforms, Inc.",
       "exchange": "NasdaqGS",
-      "day_change_pct": 4.541904983732158,
-      "drawdown_pct": 9.120054199205713,
+      "day_change_pct": 4.569932304103123,
+      "drawdown_pct": 9.095689602476284,
       "name": "Meta Platforms",
       "news": [
         {
@@ -59,16 +59,16 @@
           "source": "Yahoo Finance"
         },
         {
-          "title": "Stocks to Watch Recap: AstraZeneca, Anthropic, Meta Platforms - WSJ",
-          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPRXoyWE45MDJWcDAtelN5SXhiRnBhQWxxcGQ3VGtKeTVRMjh1WWNuZTBMSl9Ydm5zdThWdk5jeEV1elUzNW9QaHg0YWNUaDZaUlNTSGpPVXRMcFV6RC04M3JGeEFhY3QwRjU0aVRteFVhZE1qSVBvTFo5ZTBGQUIzelV5ZlI4TzBYbkJDeS1ZQ2Q0bFl4SUFncV92RmdyMGFvdVRzZWVRNG5OQ1NYc25fZU9LUmdxeVd1SlIzMEg2aFVGazYyb1FPa2Jxb2dGUXIyWlZuTk1pc0NBVjl4SEJ0R0tuTDZEV2RZTkFpNA?oc=5",
-          "pub": "Mon, 14 Dec 2026 22:13:00 GMT",
-          "source": "WSJ"
-        },
-        {
           "title": "Meta Platforms Stock (META) Climbs Amid New Teen Safety Rules Rollout - TipRanks",
           "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQ2lXbVlsU3ZfTlBjeFhEOE92QXJGZFc1WTNTVlZrRW45RTFsY2VZUm5oNVQ3akdrbDlLZjN4LUxMT0dOWlBJTUdGZGYzUmZyZUJ3SGRXZm81bnlYcGFVQks1MkVVMjFIQlhvR2d4NzA3cnJuQmdUanN6eGs1ZjVUYzZvVEpKOGJjNnJxb0NZeDEwNFNzaUl3R2I5RF9ydw?oc=5",
           "pub": "Wed, 16 Dec 2026 15:38:54 GMT",
           "source": "TipRanks"
+        },
+        {
+          "title": "Stocks to Watch Recap: AstraZeneca, Anthropic, Meta Platforms - WSJ",
+          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPRXoyWE45MDJWcDAtelN5SXhiRnBhQWxxcGQ3VGtKeTVRMjh1WWNuZTBMSl9Ydm5zdThWdk5jeEV1elUzNW9QaHg0YWNUaDZaUlNTSGpPVXRMcFV6RC04M3JGeEFhY3QwRjU0aVRteFVhZE1qSVBvTFo5ZTBGQUIzelV5ZlI4TzBYbkJDeS1ZQ2Q0bFl4SUFncV92RmdyMGFvdVRzZWVRNG5OQ1NYc25fZU9LUmdxeVd1SlIzMEg2aFVGazYyb1FPa2Jxb2dGUXIyWlZuTk1pc0NBVjl4SEJ0R0tuTDZEV2RZTkFpNA?oc=5",
+          "pub": "Mon, 14 Dec 2026 22:13:00 GMT",
+          "source": "WSJ"
         },
         {
           "title": "What's Going On With Meta Platforms Stock Tuesday? - Benzinga",
@@ -80,14 +80,14 @@
     },
     {
       "symbol": "AVGO",
-      "price": 385.32,
+      "price": 384.355,
       "prev_close": 360.67999267578125,
       "high_52w": 495.0,
       "currency": "USD",
       "yahoo_name": "Broadcom Inc.",
       "exchange": "NasdaqGS",
-      "day_change_pct": 6.831542593039777,
-      "drawdown_pct": 22.15757575757576,
+      "day_change_pct": 6.563992404619033,
+      "drawdown_pct": 22.35252525252525,
       "name": "Broadcom",
       "news": [
         {
@@ -110,22 +110,22 @@
         },
         {
           "title": "A Surprise U.S.–China Chip Headline Just Lit a Fire Under Broadcom, Sending Me to The Buy Button Again - The Globe and Mail",
-          "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQdHhZckVYRFJoenRKV21PNWNuVlN6RlVBbG05cFJ0cU1YcVV5bFR2NFdpZ3BoanFZb1FVY01jZ29tTW9ncHFFSlFkVmlRcUpDSnBTMU9qcnNXSmtGNmVaVlVGeUwtUGpKVU83dE1tcDF5cW9kcEdub1otZDdiLXNpajNjLWg0R1JMTFA4RWNiMzZiM29sZU5WNUxUQ0NweGppd3ZWQmJ5UUx0d1F5b0xHWFFFQkVCeHZCM194NnZnd2ZkVUstYXNyd0Q2aDV4eXFMakd5dXNYNEt2WmF3MmxvTnZLbkpZblpJbmF6cG5tVVRveGdwMVpVUzI2Vm1RMGtrVWxvYWVXRTVFMl9SZ2o3RQ?oc=5",
-          "pub": "Thu, 17 Dec 2026 18:01:36 GMT",
+          "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNa3V4a1pUQ1MxQmZ5LTNvaW5DZlZZRnFKbGw5Q0tXclo1ZXJ0cDhwNEoxYTNaak9VRGhGMExyVU1PNkc3Ml9BdjY2UU5MOWtTQUdGR1BjQkVGZ1Nid2k3ZnBJZXRPOTdPOWxMVXYzR1drYzE3TUEzRmdnOE5YdTc0RGFqUjh1U0pBeUJoSHZUaHRlekYyb1ZYTUF6Y3lTcVJlUk9LUTB3QlV3enFJMnlGMEo1b1k5Ty1Gem1XY1ZYMEJhcndDV0JBTldFcTFXQXY1N2p3M0hhYmk3aUY3Qkc3RVVCZjYxOVZLYkJfTC0xUVRPOUVkWWgzVTdGNENoa1hXWHV3a2Y5Ym90LTRyRzdWYQ?oc=5",
+          "pub": "Thu, 17 Dec 2026 18:27:41 GMT",
           "source": "The Globe and Mail"
         }
       ]
     },
     {
       "symbol": "AMD",
-      "price": 500.99,
+      "price": 500.51,
       "prev_close": 454.45001220703125,
       "high_52w": 658.52001953125,
       "currency": "USD",
       "yahoo_name": "Advanced Micro Devices, Inc.",
       "exchange": "NasdaqGS",
-      "day_change_pct": 10.240947638431749,
-      "drawdown_pct": 23.921826954233456,
+      "day_change_pct": 10.135325460610934,
+      "drawdown_pct": 23.99471767672686,
       "name": "AMD",
       "news": [
         {
@@ -133,6 +133,12 @@
           "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTUJvc3R5YXB5dXRTTEczWnMzQ1F0eG1lVHJ0UV94TlczTGR3TzVLbG5nZHl5VU5NMmFGVkFDN3pEQWpSbWN5Tm84M0tvLW8zQ1dXNjBTMThGaHVhNEQ0MDU2ajFOTXpmNEV6RVpFVzF3T2xScFljRU93Ym9MTUJBS0NhZUlKSk4zYXpES3NPNGpVY3JFalZpRmozUEhmanBJS3lndUpSNjJVVXRtdTl2akJhakNRUQ?oc=5",
           "pub": "Thu, 17 Dec 2026 02:08:53 GMT",
           "source": "TipRanks"
+        },
+        {
+          "title": "Stifel reiterates AMD stock Buy rating after mid-quarter update call - Investing.com Canada",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNSlBBdWdqX2pIUzZFLVkxdjBZaHZfeU5fcUt1SzY0MFpaVXdEQzRxdDRQY25lMmQ5SFFHdTFWZ1FYdFJJWklHQjFUZDJtaGhlQjlGbDVmZGVEdkhwTHJ5TzdjZS1oNmY5TmJRbHFEVEQyUUhNRkRLb0NVY0xjbHBxaDFZSWlXRUs1bWlmNjAyMUhDYUhYOGZDenBOZDUyOFo4TVpjenNFU3RQVE4zYTJMUzlsNG11dHR6bEEzYjM3V1h2VXc5MXZF?oc=5",
+          "pub": "Mon, 14 Dec 2026 14:34:45 GMT",
+          "source": "Investing.com Canada"
         },
         {
           "title": "Why Did AMD Stock Jump? - Yahoo Finance",
@@ -145,25 +151,19 @@
           "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNQjFyRWl5OG5LOEt3RVBrM3JQOVc4eE5UeXRXVmp1LUV0NmVid0R5clZZT3pOaWlUZVBLNTVQRTNzYXF2RlQtTnBHSnhZRXFQUUVmMnkwcGZoTkJUbTNjM05JUEl6RDhJTHlvOGR3ZDJWcE8xLUhmRFZ0ZDVxWVBKUEc5S1dubnhoZjBmSXhKR081MXlHWU1pdkZENWowd1lQNVZMZ0tCUncwaFNSNVIxWFpnNmJBMWI1OHgza05Ob0lycUZUaG03MjdsRnA?oc=5",
           "pub": "Thu, 17 Dec 2026 16:28:00 GMT",
           "source": "MarketWatch"
-        },
-        {
-          "title": "AMD: Everything Wrong With Nvidia, But Worse (NASDAQ:AMD) - Seeking Alpha",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMUxLN01LUTJ2VTV1VVdmb0lfeXVTbmdYdjVGemxrVE1ZcUpIZHFqMVlIaUx1NG5sUlIxRWxqcGNhaExpMUZud2hOSnpnOTJmLWY5dTZfekFxRXZGc0pFMGdBSHFMWEJ4WGNvUkxhOWxTY1NJeURCNUotaVpob19yQ3hFUnBva0tUQmN3?oc=5",
-          "pub": "Tue, 15 Dec 2026 14:00:00 GMT",
-          "source": "Seeking Alpha"
         }
       ]
     },
     {
       "symbol": "RKLB",
-      "price": 55.51,
+      "price": 55.415,
       "prev_close": 53.790000915527344,
       "high_52w": 151.0,
       "currency": "USD",
       "yahoo_name": "Rocket Lab Corporation",
       "exchange": "NasdaqGS",
-      "day_change_pct": 3.197618619069681,
-      "drawdown_pct": 63.2384105960265,
+      "day_change_pct": 3.021005868775833,
+      "drawdown_pct": 63.301324503311264,
       "name": "Rocket Lab",
       "news": [
         {
@@ -194,14 +194,14 @@
     },
     {
       "symbol": "IREN",
-      "price": 13.495,
+      "price": 13.355,
       "prev_close": 12.289999961853027,
       "high_52w": 70.70700073242188,
       "currency": "USD",
       "yahoo_name": "IREN LIMITED",
       "exchange": "NasdaqGS",
-      "day_change_pct": 9.804719624793943,
-      "drawdown_pct": 80.91419539761073,
+      "day_change_pct": 8.665582111087309,
+      "drawdown_pct": 81.1121955935599,
       "name": "IREN",
       "news": [
         {
@@ -223,10 +223,10 @@
           "source": "Barchart.com"
         },
         {
-          "title": "IREN Surges 11% as Its First NVIDIA B300-Powered AI Cloud Goes Live for a Customer. The Stock Is Still Down 64% This Year - The Globe and Mail",
-          "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxNQzQtQk5WMVRpRzQ0TVhLLWd0RWo4MjZ2TEh1dGhYUG1OVGQxUDRuaDhwNll6S29YYmVzbm5GWUJfVnVMZkEtd0wwNk0wWXBFMDRTRGs2WFJNZjBhWHBIWGFqNGtPYnhfcmJlYm1ONjg5cDRZQmxnci1YMUtCVkpPMnlyX1FmUmpqZEtpTmVBR2QwUTJHaTUyYWNQTEgzc3haWDVsZ2ctQllSX0JhRXBuWFFkbFlpMjUwRWxQbUxicjVVdEhWQUVtRlotekNGcHQ2VlpLMElRM2FUXzdUNlNuQ082Rmw4MUJzUWVOb0hpdWVvcDNlVFVoaUdCT2liWlVpUjhGd3RNWGlWNnRMNXZjMG1pdjNJSEoyOUdnTUo2ZVFuMUZQdmZ3cmRTTQ?oc=5",
-          "pub": "Thu, 17 Dec 2026 16:08:44 GMT",
-          "source": "The Globe and Mail"
+          "title": "BTIG’s $65 Target Says IREN’s 83% Selloff Went Too Far - TIKR.com",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQejN4dzd1bmVXSmJ4dElGSW5hQW5hZEkyWFZFVGY0YmtVY1hESE45Rmt6d290TmNtYkYxY29pR25HZ2wwb3NiTlRLNjhvZXJtR0VXM1hxQkpOaFdYenloMG9YNGNDeURlTVVZZFN1WDlTcno4cV9CamllNXdRNTBTdkZn?oc=5",
+          "pub": "Wed, 16 Dec 2026 00:01:35 GMT",
+          "source": "TIKR.com"
         }
       ]
     },
