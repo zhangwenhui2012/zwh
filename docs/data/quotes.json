@@ -1,30 +1,30 @@
 {
-  "updated_at": "2026-12-17T15:00:56.007637+00:00",
-  "updated_at_display": "2026-12-17 15:00 UTC",
+  "updated_at": "2026-12-17T15:30:36.131962+00:00",
+  "updated_at_display": "2026-12-17 15:30 UTC",
   "quotes": [
     {
       "symbol": "NVDA",
-      "price": 133.22,
+      "price": 133.0,
       "prev_close": 123.27999877929688,
       "high_52w": 243.37,
       "currency": "USD",
       "yahoo_name": "NVIDIA Corporation",
       "exchange": "NasdaqGS",
-      "day_change_pct": 8.062947208896636,
-      "drawdown_pct": 45.26030324197724,
+      "day_change_pct": 7.884491658784362,
+      "drawdown_pct": 45.350700579364755,
       "name": "NVIDIA",
       "news": [
         {
-          "title": "Lutnick says he expects Alice Huang to be indicted ‘very soon’: Live updates - CNBC",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9pR0FmNjhhdE12UW9adFYxWWUxN2F6SEIwbG5Fcl92bVVWdkNuNVl5MTNLaktQaUhsUjRrVGdJRlJqOWRsSzM0LVd2ZDRscXlJV25rOG9mcHp4bWxqVDFGZE9SdEdYNWFoLVBiRlllT2dTUFZUN1lYczVsbVNtVGPSAYQBQVVfeXFMTjJMdm9jU3BWbzBwTklrekVacnU0RmFJSkhTeWFMUi14M3RPU3oxTnQ4Z1J2SXZacnd3UFQtMGlSOHRnak9DSm9jM2lvajZiYnA5bHp2NFBfTHVGeDZXcFZCbWVta1JsUEhXb1MtdFVRLVZKN3pfRWgtTk9UOGNBaVZ4MG9B?oc=5",
-          "pub": "Thu, 17 Dec 2026 14:51:00 GMT",
-          "source": "CNBC"
+          "title": "Nvidia stock jumps as investors eye Lutnick hearing, Micron earnings - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZkRwcE5LRWRpRkdPYm5WaTB1eFpzbm5VTWljV0x1N29heVVTcnBxdm5leXFqbDI0eThkSkVJWnpEdnVQb1hPOGhycEtFTV9hYU5EVUJOdWhQZnRFeUlPM3VJTmFzTkw3aDJRVF9ObFhEdlhpMXJ1MXlUbFhrSFNqZHNTSEZFVXNyMENmb0h2TUgyeFloMGF4VHB1M0ZWWmE3WFpOa1cycnZqaG9PWDRtdVN0NkNTdWJkZmxJZVBpb3hxZw?oc=5",
+          "pub": "Thu, 17 Dec 2026 14:52:40 GMT",
+          "source": "Yahoo Finance"
         },
         {
-          "title": "Nvidia and other chipmaker stocks gain as investors eye Lutnick hearing, Micron earnings - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOOVlpMVFHbno1eVZDRGRfU09PRmpwTjItOVlQQW8xSTdHU1hyYU5BMzJJd1F6d0g4bHFmdnBUSExHei0xTkFhclBtVTBTT0xnWjNVRml3VVRNUy02NnJhdEloLUFxUUlDQWdmb3MyOGZwQkQzLUQwMG1IbmVacUkzc25yTWEwdUdsSmdhSmhrWVBucTQxRXRfWnRtRExsNlRfOHJJZk03dHY5eHJZUU9jcjlXMVZUU0RyLXA1a2NQQXpkNFVSQVl6cEx3ZzRLZDZPWUgwTG5Md0JPTGVW?oc=5",
-          "pub": "Thu, 17 Dec 2026 13:36:46 GMT",
-          "source": "Yahoo Finance"
+          "title": "Lutnick says he expects Alice Huang to be indicted ‘very soon’: Live updates - CNBC",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9pR0FmNjhhdE12UW9adFYxWWUxN2F6SEIwbG5Fcl92bVVWdkNuNVl5MTNLaktQaUhsUjRrVGdJRlJqOWRsSzM0LVd2ZDRscXlJV25rOG9mcHp4bWxqVDFGZE9SdEdYNWFoLVBiRlllT2dTUFZUN1lYczVsbVNtVGPSAYQBQVVfeXFMTjJMdm9jU3BWbzBwTklrekVacnU0RmFJSkhTeWFMUi14M3RPU3oxTnQ4Z1J2SXZacnd3UFQtMGlSOHRnak9DSm9jM2lvajZiYnA5bHp2NFBfTHVGeDZXcFZCbWVta1JsUEhXb1MtdFVRLVZKN3pfRWgtTk9UOGNBaVZ4MG9B?oc=5",
+          "pub": "Thu, 17 Dec 2026 15:26:00 GMT",
+          "source": "CNBC"
         },
         {
           "title": "Nvidia Stock Gets a Well-Timed Boost Ahead of Lutnick’s Senate Grilling - Barron's",
@@ -42,14 +42,14 @@
     },
     {
       "symbol": "META",
-      "price": 708.12,
+      "price": 698.33,
       "prev_close": 677.9099731445312,
       "high_52w": 779.8200073242188,
       "currency": "USD",
       "yahoo_name": "Meta Platforms, Inc.",
       "exchange": "NasdaqGS",
-      "day_change_pct": 4.456347900494443,
-      "drawdown_pct": 9.19443033659031,
+      "day_change_pct": 3.0122033403269044,
+      "drawdown_pct": 10.449848241754376,
       "name": "Meta Platforms",
       "news": [
         {
@@ -80,21 +80,21 @@
     },
     {
       "symbol": "AVGO",
-      "price": 381.16,
+      "price": 381.21,
       "prev_close": 360.67999267578125,
       "high_52w": 495.0,
       "currency": "USD",
       "yahoo_name": "Broadcom Inc.",
       "exchange": "NasdaqGS",
-      "day_change_pct": 5.678165614977278,
-      "drawdown_pct": 22.99797979797979,
+      "day_change_pct": 5.692028319040516,
+      "drawdown_pct": 22.987878787878792,
       "name": "Broadcom",
       "news": [
         {
-          "title": "Broadcom partners with SpaceX as chipmaker reveals half its revenue comes from 5 customers - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNZUxIbEo3aVc1Q3lTazd6UWJmRWJxV1VFWmkxXzk4UXJ1WnRBRWVFQU1HX2JEMzlzN05FaFFjajY0S0s2b2R4eDFxV01pbngxVWhxQjdhWWlyLTBKVnNvX1VzRklNQVFaYWhURkJyQVZSa29RWnVjQjJJdy0zaG5JSmxCNGc4R2lEQkFyNkN3N0xWSE1ZcFdWeUtITkhreHd2VXVONGNuRXdSeFZmLUEySnFWa2R3OGtBWnZBdUVMemYxbmpXZndmRmNWM1ZIVDAzLWN1bnVJdENpLTZjV2pLMHZqZjFDTFAwRFE?oc=5",
-          "pub": "Thu, 17 Dec 2026 09:21:17 GMT",
-          "source": "Yahoo Finance"
+          "title": "Musk Denies SpaceX, Broadcom Chip News; Pledges Shares To Trump Accounts - Investor's Business Daily",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUE5wNW82MDI4bkpBSG9CT19Ed2thMm5iTlc0Sm1fcG1ueWdhVk9DbEFIMUZyTnZDN21Gb1lPeE9sX3dENENKUHFsdEY5akVrN1RUdWFjbUNpcVdpeXFMc25xQVM1d01ULU1PeG0tQVUzcl9MLU5oeHlFYk80UklRSGVzYU5FTXl6N2dLdk13UVhaVWdaaUhrTW1R?oc=5",
+          "pub": "Thu, 17 Dec 2026 14:24:00 GMT",
+          "source": "Investor's Business Daily"
         },
         {
           "title": "Great News for Broadcom Stock Investors - The Motley Fool",
@@ -109,25 +109,31 @@
           "source": "Barron's"
         },
         {
-          "title": "Musk Denies SpaceX, Broadcom Chip News; Pledges Shares To Trump Accounts - Investor's Business Daily",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUE5wNW82MDI4bkpBSG9CT19Ed2thMm5iTlc0Sm1fcG1ueWdhVk9DbEFIMUZyTnZDN21Gb1lPeE9sX3dENENKUHFsdEY5akVrN1RUdWFjbUNpcVdpeXFMc25xQVM1d01ULU1PeG0tQVUzcl9MLU5oeHlFYk80UklRSGVzYU5FTXl6N2dLdk13UVhaVWdaaUhrTW1R?oc=5",
-          "pub": "Thu, 17 Dec 2026 14:24:00 GMT",
-          "source": "Investor's Business Daily"
+          "title": "Nvidia leads semiconductor stocks higher after China says Trump vowed to 'cooperate' in chip sector - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNGVScm9UUmp0RV8xd2N0eV9ieGJvc0NLQU9fdXVqZmlQMnpvbS1Hbnp0R2VURFVqa3gzTm1KNlVXRk5zNG01SnFzTHBobnZ5U3NMdXhLRmc4ZG1qbHRmOTNiUm5JTzhOTElqZWhwNGh3c3lhSkNKXzRwZTFFbzBsS3BFd2d3VXcwNkcwSkJDdG1JX3pDMklpYUZ3T2FDNUYtMURjbk5KTXM2bTFsN0Z3cnVjYTJ4WlRjTmxVVlVQSG0teHlvWTBvMzcwYzJISEt2STZybQ?oc=5",
+          "pub": "Wed, 16 Dec 2026 21:05:16 GMT",
+          "source": "Yahoo Finance"
         }
       ]
     },
     {
       "symbol": "AMD",
-      "price": 482.555,
+      "price": 487.015,
       "prev_close": 454.45001220703125,
       "high_52w": 658.52001953125,
       "currency": "USD",
       "yahoo_name": "Advanced Micro Devices, Inc.",
       "exchange": "NasdaqGS",
-      "day_change_pct": 6.184395871501291,
-      "drawdown_pct": 26.72128626499556,
+      "day_change_pct": 7.16580194041964,
+      "drawdown_pct": 26.044009968494397,
       "name": "AMD",
       "news": [
+        {
+          "title": "Why Nvidia, AMD, and Micron Stocks Are Climbing Again Overnight — and What Wall Street Sees Next - TipRanks",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTUJvc3R5YXB5dXRTTEczWnMzQ1F0eG1lVHJ0UV94TlczTGR3TzVLbG5nZHl5VU5NMmFGVkFDN3pEQWpSbWN5Tm84M0tvLW8zQ1dXNjBTMThGaHVhNEQ0MDU2ajFOTXpmNEV6RVpFVzF3T2xScFljRU93Ym9MTUJBS0NhZUlKSk4zYXpES3NPNGpVY3JFalZpRmozUEhmanBJS3lndUpSNjJVVXRtdTl2akJhakNRUQ?oc=5",
+          "pub": "Thu, 17 Dec 2026 02:08:53 GMT",
+          "source": "TipRanks"
+        },
         {
           "title": "Why Did AMD Stock Jump? - Yahoo Finance",
           "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMFNmNU9VTndCSTZtMlRNNmZEODI3OWpTX3NUTUNzT0VubnV5MVFFX1JURDJJV2tublNoaElVVDlkczlteE5mYUdQMzc4ejZXZjhmSHFhQVRZZHBMaGgwQld2N0o5Ukk0cFlfRk9iallEbks5dmlZV1VaYTRZUXBJdnROV2Z6cjdILVZtdWp1YV8?oc=5",
@@ -145,25 +151,19 @@
           "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMUxLN01LUTJ2VTV1VVdmb0lfeXVTbmdYdjVGemxrVE1ZcUpIZHFqMVlIaUx1NG5sUlIxRWxqcGNhaExpMUZud2hOSnpnOTJmLWY5dTZfekFxRXZGc0pFMGdBSHFMWEJ4WGNvUkxhOWxTY1NJeURCNUotaVpob19yQ3hFUnBva0tUQmN3?oc=5",
           "pub": "Tue, 15 Dec 2026 14:00:00 GMT",
           "source": "Seeking Alpha"
-        },
-        {
-          "title": "Michael Burry Swapped His Last NVIDIA Puts for Long-Dated Calls. Today NVDA Stock Is Up 4%, Even as Burry Warns of an 'Extended Bear Market' - 24/7 Wall St.",
-          "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQbWZXeHlMYjdZMDYyS2c4cnV3NWFTcWp0cG83Z3VUSHdsbS1KRWItUkFGZl9EcFVIR21Yd1RweVpGRWNEUXdXQzRlQThuQVhKVEF4LTRodjZxbmdDRFcyclNleFo0cXBPck1vSkJzRkI0YTQwcTUzQ0JLWmtuUnZRb0R3MkIyZmZ5NnZ6dmR6NUJ5QkYtOHA3NUVEekM0SklLdGU5MGJvTjZJa2l3TVQ2ZWlscG0zSmN3NXdnSmZ5eE9qWGI1NXJ6TmFmQlkxd1dmUGtoSUt2RjJraXlURng5cEJTbzJyUFAwUVgwcnNfT0tnejNWbkhtdEhnOGlFUDB1S3E2cUhQa056OVE?oc=5",
-          "pub": "Wed, 16 Dec 2026 20:40:00 GMT",
-          "source": "24/7 Wall St."
         }
       ]
     },
     {
       "symbol": "RKLB",
-      "price": 56.94,
+      "price": 55.885,
       "prev_close": 53.790000915527344,
       "high_52w": 151.0,
       "currency": "USD",
       "yahoo_name": "Rocket Lab Corporation",
       "exchange": "NasdaqGS",
-      "day_change_pct": 5.856105281387635,
-      "drawdown_pct": 62.29139072847683,
+      "day_change_pct": 3.894774212334879,
+      "drawdown_pct": 62.99006622516556,
       "name": "Rocket Lab",
       "news": [
         {
@@ -194,14 +194,14 @@
     },
     {
       "symbol": "IREN",
-      "price": 13.65,
+      "price": 13.635,
       "prev_close": 12.289999961853027,
       "high_52w": 70.70700073242188,
       "currency": "USD",
       "yahoo_name": "IREN LIMITED",
       "exchange": "NasdaqGS",
-      "day_change_pct": 11.065907586397735,
-      "drawdown_pct": 80.69498089495268,
+      "day_change_pct": 10.943857138500592,
+      "drawdown_pct": 80.7161952016615,
       "name": "IREN",
       "news": [
         {
@@ -232,14 +232,14 @@
     },
     {
       "symbol": "MILDEF.ST",
-      "price": 280.8,
+      "price": 280.4,
       "prev_close": 281.20001220703125,
       "high_52w": 291.0,
       "currency": "SEK",
       "yahoo_name": "Mildef Group AB",
       "exchange": "Stockholm",
-      "day_change_pct": -0.1422518455428561,
-      "drawdown_pct": 3.5051546391752537,
+      "day_change_pct": -0.2844993500363969,
+      "drawdown_pct": 3.642611683848805,
       "name": "MilDef Group",
       "news": [
         {
@@ -270,14 +270,14 @@
     },
     {
       "symbol": "IVSO.ST",
-      "price": 205.6,
+      "price": 205.8,
       "prev_close": 204.1999969482422,
       "high_52w": 332.0,
       "currency": "SEK",
       "yahoo_name": "INVISIO AB",
       "exchange": "Stockholm",
-      "day_change_pct": 0.6856038553774613,
-      "drawdown_pct": 38.07228915662651,
+      "day_change_pct": 0.7835470497893154,
+      "drawdown_pct": 38.01204819277108,
       "name": "Invisio",
       "news": [
         {
@@ -308,14 +308,14 @@
     },
     {
       "symbol": "NORBT.OL",
-      "price": 185.3,
+      "price": 185.8,
       "prev_close": 185.1999969482422,
       "high_52w": 244.8000030517578,
       "currency": "NOK",
       "yahoo_name": "NORBIT",
       "exchange": "Oslo",
-      "day_change_pct": 0.053997329052749225,
-      "drawdown_pct": 24.305556499187535,
+      "day_change_pct": 0.3239757352293622,
+      "drawdown_pct": 24.10130813572069,
       "name": "Norbit ASA",
       "news": [
         {
