@@ -1,23 +1,23 @@
 {
-  "updated_at": "2026-12-18T17:30:39.621499+00:00",
-  "updated_at_display": "2026-12-18 17:30 UTC",
+  "updated_at": "2026-12-18T18:00:47.996536+00:00",
+  "updated_at_display": "2026-12-18 18:00 UTC",
   "quotes": [
     {
       "symbol": "NVDA",
-      "price": 139.406,
+      "price": 138.895,
       "prev_close": 137.77000427246094,
       "high_52w": 243.37,
       "currency": "USD",
       "yahoo_name": "NVIDIA Corporation",
       "exchange": "NasdaqGS",
-      "day_change_pct": 1.187483252380279,
-      "drawdown_pct": 42.718494473435506,
+      "day_change_pct": 0.8165752287516986,
+      "drawdown_pct": 42.92846283436742,
       "name": "NVIDIA",
       "news": [
         {
           "title": "See How Much Nvidia Stock Is Held by Members of Congress - WSJ",
           "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSEFtcDRjclVUY3g0SmowNTJVN2hfSzZzREVRdTBaVk5WU3ZaVE5idUhuMl9LeGN3QlJ4SVRkckpUb0FYTFdPZDB4UVdkeVZ1MzE3N0tKamIxRng2WDg5OXVvMFl6NFlLbHgyMFdnb0FyaXExLTZuTFdHYkJNSHNaR1pJR2V1b0Ezb3JYWWVscm9pcG5vMk5NUnM1dnBQQVltdHJZ?oc=5",
-          "pub": "Fri, 18 Dec 2026 05:43:32 GMT",
+          "pub": "Thu, 17 Dec 2026 23:21:00 GMT",
           "source": "WSJ"
         },
         {
@@ -27,29 +27,29 @@
           "source": "The Motley Fool"
         },
         {
-          "title": "Nvidia Taught Me to Love Selling - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZVVxM0Fmd0xDbUxLZ2hBVnhFRkxUbzdzV0hwMzFCbUJiS3FneWNxazhCV2dNaFk3Q01vZWl2YkVKZ2FPVnJwYnNlbmZQUmFBVzFzbEJoVHQxbFo4SEl6aDc0a3IyMzFWRUd2TUF4LTdxRDd2WFk0OElORWgtVzd5emt6ZFFZcFpqcGlvQ0dtQ1hCRUZNenc?oc=5",
-          "pub": "Fri, 18 Dec 2026 14:55:11 GMT",
+          "title": "Could These 4 Letters Destroy Nvidia? Hint: They're Not About Jensen Huang. - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdEdfc0stZFFGWUs2WVNVa2U5dUhjS3hhT01vdmliZUJiT2sxQVExVnNmd0xldEFyRmhkMFJMbFdLdlBfMkhfdTJvZDNaRnJwUHgxTmJFWFdyd3lweXFBNjF0TTZfa3VpLVJZSGNzNFRpRXp1U1Yxd2xxT3daZlFxSUltcEY3cmJTbHFidExpTzlGR2pveXMwTXlxcw?oc=5",
+          "pub": "Fri, 18 Dec 2026 17:04:02 GMT",
           "source": "Yahoo Finance"
         },
         {
-          "title": "TSMC’s November Revenue Surged Once Again. Is This a Signal to Buy Nvidia Stock? - Nasdaq",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcjN4NndLTl8wSllYRjJpMkJxd01oeHgxSDlEU180dG16eXlubVJ1eUY3TFF5b1dkb25xRU42RGl0dmVzSVN2WlF6UldVd19aY0R2b3VfYVoxX2Qyb3FjR2pGUWdPaVNfRzAxWTBsOGJBZHJSTjl0YU12NnNqRmRFbGZLcHRXMkpoUDYtLWxjNWpReXNnbmlybURNTUc?oc=5",
-          "pub": "Fri, 18 Dec 2026 15:20:00 GMT",
-          "source": "Nasdaq"
+          "title": "Could These 4 Letters Destroy Nvidia? Hint: They're Not About Jensen Huang. - The Motley Fool",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNelZrYVFMVFVOaXdrZEFDYnVDRHdiMWZtd3Z4X09vXzVJZzdhV3hPVXlEUDU4Q0RDQzhrSy1SZ3hFVWpLUW5SVkpDNUFBbkdGQ0RQREFTZHBEeWk3dlY3TUpFM01lUEwyMmtfVHY4UGNJd2wycFpEaXZ4TTg4UWZCekRfTmRuOVRfdkZ5NU9ZdXVKbUJQZlIxT1VES0hDWUg2VkE?oc=5",
+          "pub": "Fri, 18 Dec 2026 16:44:02 GMT",
+          "source": "The Motley Fool"
         }
       ]
     },
     {
       "symbol": "META",
-      "price": 714.75,
+      "price": 714.86,
       "prev_close": 703.7999877929688,
       "high_52w": 779.8200073242188,
       "currency": "USD",
       "yahoo_name": "Meta Platforms, Inc.",
       "exchange": "NasdaqGS",
-      "day_change_pct": 1.5558414886265,
-      "drawdown_pct": 8.344234145452642,
+      "day_change_pct": 1.571470929079456,
+      "drawdown_pct": 8.330128326293492,
       "name": "Meta Platforms",
       "news": [
         {
@@ -80,14 +80,14 @@
     },
     {
       "symbol": "AVGO",
-      "price": 392.745,
+      "price": 389.89,
       "prev_close": 389.04998779296875,
       "high_52w": 495.0,
       "currency": "USD",
       "yahoo_name": "Broadcom Inc.",
       "exchange": "NasdaqGS",
-      "day_change_pct": 0.9497525569895504,
-      "drawdown_pct": 20.657575757575756,
+      "day_change_pct": 0.21591369576863867,
+      "drawdown_pct": 21.234343434343437,
       "name": "Broadcom",
       "news": [
         {
@@ -103,9 +103,9 @@
           "source": "TipRanks"
         },
         {
-          "title": "Elon Musk Says “Not True” on SpaceX AI Chip Deal With Broadcom. Wall Street Has Good Reason to Think Otherwise. - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZlUtdF95SGhWY1prQ0ZrV1ZuTG5iUEhKRlZiZktOdGc4a3RUUVJmenZWSWh0U2d4alVUbGF2QWhVUDBXYVVuWFVuVW1MdG55amxIZklJLWJNeWFMbTFfRk1SRUFBTlhPLTFicllydWFiaEJwd2IyOXpfTnhGQnNEc1dJQkZSZGR5MDhrVkQ3YnE?oc=5",
-          "pub": "Fri, 18 Dec 2026 16:37:31 GMT",
+          "title": "These 3 Stocks Have Some of Wall Street’s Most Bullish Targets - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPLU5TendvWGFYWGp1SGpEa2RRV2dWT1Ezc2p0ZGVxcl9NVmFGZ0lQYWhkRGV4cEE0MWRKTGtOOHAtTjJyYVhjN1dvOXM0ekhURC1OVktEZGp1QVFSLTRNLXRfODlGbWpZT2l3aXpPU3ByME1fYXljeVpSOUE1YmxxdU5hSnlEX2l2cnJHcEhaRVdyTjRM?oc=5",
+          "pub": "Fri, 18 Dec 2026 15:47:40 GMT",
           "source": "Yahoo Finance"
         },
         {
@@ -118,14 +118,14 @@
     },
     {
       "symbol": "AMD",
-      "price": 513.76,
+      "price": 511.67,
       "prev_close": 507.17999267578125,
       "high_52w": 658.52001953125,
       "currency": "USD",
       "yahoo_name": "Advanced Micro Devices, Inc.",
       "exchange": "NasdaqGS",
-      "day_change_pct": 1.297371232943146,
-      "drawdown_pct": 21.982630024565324,
+      "day_change_pct": 0.8852887316257047,
+      "drawdown_pct": 22.30000837875533,
       "name": "AMD",
       "news": [
         {
@@ -156,14 +156,14 @@
     },
     {
       "symbol": "RKLB",
-      "price": 57.65,
+      "price": 58.4,
       "prev_close": 56.75,
       "high_52w": 151.0,
       "currency": "USD",
       "yahoo_name": "Rocket Lab Corporation",
       "exchange": "NasdaqGS",
-      "day_change_pct": 1.5859030837004378,
-      "drawdown_pct": 61.82119205298014,
+      "day_change_pct": 2.9074889867841387,
+      "drawdown_pct": 61.32450331125827,
       "name": "Rocket Lab",
       "news": [
         {
@@ -173,35 +173,35 @@
           "source": "Nasdaq"
         },
         {
-          "title": "Can Rocket Lab (RKLB) Justify Its Price On Future Cash Flow? - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMEUtMDNDZ1h2RTg3N2RqcHNnX1FGdU1ab2xFdzhqTkJvSEpsM3dndmNSVnhGZUoyYnhQODRIaTRqcFd5X1JOMktWdFRjUUJhY29Ua2VXR292anZhNHdOek9nZjgzRkNrVHgzOG9kWlp4aVd4ZnppSVphVGtZWEp5UzVRSG1IUkJldGU3TUpISHNBZ19vYlpJbk5n?oc=5",
-          "pub": "Fri, 18 Dec 2026 16:11:23 GMT",
+          "title": "Rocket Lab's Neutron Is Set to Fly in 2027. Here's What $5,000 Invested Before Launch Could Be Worth by 2030 - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNU2VEN29TMkpsdEx1UHhFMXp1TldSRUowYl9lNUJjUS1pYUl4d19YY2JnVmdBLUN6eVlLSzhvbm1Ya3hXVXlTMTVaYWNOQ244aVJPbU5HSmlJOURiQnptY2dnTjZLNnRHUmhtSkp5c2NSWFQyMjhQX1JkendvZXdtMl9mcnFOamVueUgzSXd3aGVZNkE1WnBV?oc=5",
+          "pub": "Thu, 17 Dec 2026 19:05:02 GMT",
           "source": "Yahoo Finance"
-        },
-        {
-          "title": "Rocket Lab's Neutron Is Set to Fly in 2027. Here's What $5,000 Invested Before Launch Could Be Worth by 2030 - The Motley Fool",
-          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQd1hmeGhzaWExZ2Fla3JGTG03cU1DZEZwUWRZOVMxMDRhU1EwMGs0OENGUUNnRHNiR3RnZWJ5ZzNObkpPeXBuWUVtZ1ZWRW8tTFNDWlVQV1FsajdxdENuVGhqdy1oT3FkeTNadE9neXZHWDR6a3JxLWFEM3Z6cWdZbmE4Tkkwcm56c2k3M0ppd3ZOYVpiZk5rcFB5MDAzZmRMYTRsU1VwLUw4R1dUZmk2S0xJUXMyd29va2JDdWFLWjVvbXk1UzVpcHJwTGFDRlA4anFjUU9JMjZVQm5RS2VKS25nMWJhY1E?oc=5",
-          "pub": "Thu, 17 Dec 2026 18:45:02 GMT",
-          "source": "The Motley Fool"
         },
         {
           "title": "Stocks making the biggest moves Wednesday: Fervo Energy, Rocket Lab, Jabil, Ciena & more - CNBC",
           "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRlZZS2VlVjlMT2ZMbmpGUzNVN3BVQ29qWlNvamx1UndJVnRLY0FkWkM5OUN4RGpsLWFsdmNYOHVHZ0wzSEtfX1FJX3hHclRaQm5rSzZPUzRTeUFQNUFpVGlrdjZpUTlCemtGWm96YkZpaGtDX3BpQ040MWFtWVBSMFZvUWnSAYoBQVVfeXFMTk53SHpUZEJIOVpQTjVTd0tGUS1JWmZhX3B2Ri1ibjRzS2s4MExMenZteG5ocFY1SzRBaFlJcGxTQVRmVG9aUVF4dVFNZEtXc2d6dTMwelRlZFdMYV9GekF0aDBsS1VSdnZxRGM3THhjOENHdGNKU3hKQndsZElMdVFELVBFUjVuNmt3?oc=5",
           "pub": "Wed, 16 Dec 2026 21:34:46 GMT",
           "source": "CNBC"
+        },
+        {
+          "title": "Own Rocket Lab Stock? Should You Be Worried? - Trefis",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPU3ROejk4anZyanBXcE1VRnR6eGtXcGp2SmtYYmRNbDB6Y0RGeXVVYi1xZTcweElid2VHamhLV2xvOS1vWFNWcmI2dmZ1M0V5NnZ6VUF2S21fZmtNSmlxMGp5S3pQZVBIOHdqOTFZM1hzbllGX1ZlYk9IbGhfOTJNeklzVkY3MktnTDlkY1hubTRLSUhyeWRIZGtRRHhueWoycHRoNE5n?oc=5",
+          "pub": "Wed, 16 Dec 2026 09:53:16 GMT",
+          "source": "Trefis"
         }
       ]
     },
     {
       "symbol": "IREN",
-      "price": 13.609,
+      "price": 13.67,
       "prev_close": 13.1899995803833,
       "high_52w": 70.70700073242188,
       "currency": "USD",
       "yahoo_name": "IREN LIMITED",
       "exchange": "NasdaqGS",
-      "day_change_pct": 3.1766522588814445,
-      "drawdown_pct": 80.75296666662351,
+      "day_change_pct": 3.6391238429649015,
+      "drawdown_pct": 80.66669515267421,
       "name": "IREN",
       "news": [
         {
@@ -211,22 +211,22 @@
           "source": "Yahoo Finance"
         },
         {
-          "title": "IREN Stock Jumps as Top Analysts Say to Buy — Here’s Why - TipRanks",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNekRlZlJjbElOOFAzUXRrcTQ5XzZWajRvN09XSmN2QkJDRTRpSTJjcTFjYVhpMkVNY0dZMzRrNUNvZmNpWTJNODFtbzY3OVRvdzF5TUVtN2VZMm1FYk9odi02Mm5mQnp3MnM1X2NHNDhDb3FueUI4VFRQVlIwbGJBcE9OQWY4ZE82UDdr?oc=5",
-          "pub": "Tue, 15 Dec 2026 16:59:58 GMT",
-          "source": "TipRanks"
-        },
-        {
-          "title": "IREN Is Targeting 1.2 GW of AI Data Center Capacity by 2027. Here’s the Bull Case - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPejBZcm4zZGtCT2QyMUdaTFp1YnA0TGNaLW9iS2RJNlRNWkpJNmg3VlJOeTZ6c0JwREQxTW5memV4V0MyVkZsVjlwN0VvZjVvRXhjQUt6MjRCbTFXTHZhTVN5UFBFSE9QYVZGdmh0MDNlcGxBSzJGbTUyQ0xSZjZfcGpSN2sxVGJMTlZEVUtWZw?oc=5",
-          "pub": "Fri, 18 Dec 2026 12:47:51 GMT",
-          "source": "Yahoo Finance"
-        },
-        {
           "title": "IREN Soars 10% as Neoclouds Rally and First Managed Cluster Goes Live: “A Substantial Proof Point” - TIKR.com",
           "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSXFISU1tblZVQ2d2bFd1cDNwSnZ0RGJFSm1FSEcwLXcwS0I2TmVtRWdYQ3M2aWNqMlZibmlMZ192Z05jUURpd1d5V0Z1U2lvY0lBbUhDdS1rVDRGaXQyRWlacE5iN29ZTGE1QXpINjF1RHptY0VrS1A5dzlUS2pUUmZMbEhEOEI1N1FSc3d3eEgtTGFCVUVjRzZVTUlKVk8tbzFFajhDQWFNdTdSYlpfY1ljdzQ1SkpJNGx5aA?oc=5",
           "pub": "Thu, 17 Dec 2026 15:52:27 GMT",
           "source": "TIKR.com"
+        },
+        {
+          "title": "IREN, Wolfspeed, Ondas And Other Big Stocks Moving Higher On Thursday - Benzinga",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQm03OGthZTUwVk5JZUczNjRnSTRZaDZpd293SExZRjJqcjJlWHNaeFo1VGJ5R1VEcEJQdEZ2NHFFX3BfdFFVamQ4V3hUeFVReHR6QktoSU5EVlN6NFBtdzJkR0laRTk5ZFcxNDBuc24tLVNybHdwV3liNHJWcmk4dUk4ZmhILXBGT1VZak5fdE5NdnJXbGZVb3N4T0lXSW91OVlFOGpRdlZjZHVIX09PT215SmpOSGRzczRSMUd5WEJ4Z3lwb2NV?oc=5",
+          "pub": "Thu, 17 Dec 2026 15:33:05 GMT",
+          "source": "Benzinga"
+        },
+        {
+          "title": "IREN Stock Jumps as Top Analysts Say to Buy — Here’s Why - TipRanks",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNekRlZlJjbElOOFAzUXRrcTQ5XzZWajRvN09XSmN2QkJDRTRpSTJjcTFjYVhpMkVNY0dZMzRrNUNvZmNpWTJNODFtbzY3OVRvdzF5TUVtN2VZMm1FYk9odi02Mm5mQnp3MnM1X2NHNDhDb3FueUI4VFRQVlIwbGJBcE9OQWY4ZE82UDdr?oc=5",
+          "pub": "Tue, 15 Dec 2026 16:59:58 GMT",
+          "source": "TipRanks"
         }
       ]
     },
@@ -331,16 +331,16 @@
           "source": "TradingView"
         },
         {
+          "title": "NORBIT – Results of the 2026 employee incentive program and mandatory trade notification - www.marketscreener.com",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNRnBobm5Mck9mR0R2eTVsU0k3ZHNfZXNNWTVaUkZjTVJDSUZMczdJb3A0STJJcW5XWkpQVXoyblVmMlBEMlhEMnMwT0RQS0RYdlpnUGZ4aFRSZHJCeVVBRHlxcFIxZVM0cVNicERZWGtTSzZObzFyYUREVUphbXZ4V0thTjVtTUpQSnhrbnFMbVRsclpyX2VMbHc5STQ5OHJGT1lOSWQxTHJRQ0NkelFCVFZLU04zTmtmQUFFN2o3Q1FjdzNOVFdXNm00M3Bfb0Y0SHhUSEZ4cFE?oc=5",
+          "pub": "Thu, 17 Dec 2026 20:38:04 GMT",
+          "source": "www.marketscreener.com"
+        },
+        {
           "title": "Norbit ASA (4NK.HA) stock price, news, quote and history - Yahoo Finance UK",
           "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBLdVdtYVhuUXNwc3Z5ZlBXcjBsWXR3ampQWVRLbkN4OU9JRkRCZDU0TlNsMTRmbHVkME9BNFd2cHNhTTZ2ZlMtelMwcEVkYjRQNzRvMw?oc=5",
           "pub": "Tue, 15 Dec 2026 22:54:51 GMT",
           "source": "Yahoo Finance UK"
-        },
-        {
-          "title": "Norbit ASA Stock Price Today | NORBT/NOK Live Chart & News - Traders Union",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1yTmlvS2ZERHg4dXFLeEZBOUJOd2Z3V2J1MGkwUHdNdFVNYjZGTHNLSVJEOUVNS1N0VWdXOXpLcEZybV9YSmlzMlVnOWdpUVRjZnhzYVFDS3NPVDEwNnVXdi13?oc=5",
-          "pub": "Sun, 13 Dec 2026 08:00:00 GMT",
-          "source": "Traders Union"
         }
       ]
     }
