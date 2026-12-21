@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-21T09:00:47.922231+00:00",
-  "updated_at_display": "2026-12-21 09:00 UTC",
+  "updated_at": "2026-12-21T09:30:52.500835+00:00",
+  "updated_at_display": "2026-12-21 09:30 UTC",
   "quotes": [
     {
       "symbol": "NVDA",
@@ -27,16 +27,16 @@
           "source": "TheStreet"
         },
         {
+          "title": "Could Nvidia Stock Double By the End of 2027? Here’s My Honest Take. - The Motley Fool",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQd0ZBaGdPbGRvTFMyZFpDeEhWSjNnOXh2TXdYLWlWRm5ieU9IY3hYeTBJRzNxV2t0V1dJU0w0YTkyaWY5VzNPUUFmNkctak1QS0MwOXNXU2pSOGthNHA5NUtzdG9hZXMyc0ZxYjJadUlrZzQwOWJZUm5sS3FjMU9OdzQ3bnUtdUJOZm4zWTR6MTIzQlN4ZTdEeTVPNjZVcWhMaTI3bjFVNGVOOUtGRmc?oc=5",
+          "pub": "Mon, 21 Dec 2026 09:02:01 GMT",
+          "source": "The Motley Fool"
+        },
+        {
           "title": "Shares climb in Asia, traders wary on Nvidia, inflation - Reuters",
           "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaEs4ajAyYThWM3d2VUlLWng0NlA2WGFYT1cwRzVGcUdhci1Xd2plbWNLYmE5X3NWRFdxTGE5aGw5Q1BudTFKLUY3UFZwaktuZkZCSU40cGwwSE5Rb3FBYzJMTF9KektwRTE2cFZ5NVNmMUl5ZTVwSmtFZUVTMzJVdTlwSQ?oc=5",
           "pub": "Mon, 21 Dec 2026 05:14:24 GMT",
           "source": "Reuters"
-        },
-        {
-          "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House - CNBC",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSlBMeVdRTERMd1AtVnJTMEFlSHJ3Z0JwOFo2bGhMby11V0xtUWtzSzZ3UGxiT0pBVVlfc045d19sakEtaVZXb2RKNDIwcmFIVVpZZE9XRjFuVXo0QzJzaDZPUzRnMzdQaThyeHAwUFRncUZNNWkycjJXT0x6dkxhQ21QYVU1ZFlPaTR5ckFvRWlWNkkydEt1a01HRmphZ9IBowFBVV95cUxORGNHUkhkZXl1aWZzYW9WNFlIdlF0bGwtMFQwT1Q2OUp5R3RLQjk1WUtxck9fcG85enA1UFpPRUJYM2pSOW9fSzdpbDhYWU5tQ0lQc08xVzEwOEF6eDZLTHQzekJoZXE4a0RhOFZSZWNHTEN1RGFQVXNYUXphQzJxRHFRbmx2eGZHTFhybE84YmhadHlPWGZkSEZJemVPUDFxRjVn?oc=5",
-          "pub": "Sun, 20 Dec 2026 17:39:54 GMT",
-          "source": "CNBC"
         }
       ]
     },
@@ -232,14 +232,14 @@
     },
     {
       "symbol": "MILDEF.ST",
-      "price": 288.1,
+      "price": 288.9,
       "prev_close": 288.29998779296875,
       "high_52w": 291.0,
       "currency": "SEK",
       "yahoo_name": "Mildef Group AB",
       "exchange": "Stockholm",
-      "day_change_pct": -0.06936795055029298,
-      "drawdown_pct": 0.9965635738831536,
+      "day_change_pct": 0.20812078821942315,
+      "drawdown_pct": 0.7216494845360903,
       "name": "MilDef Group",
       "news": [
         {
@@ -270,14 +270,14 @@
     },
     {
       "symbol": "IVSO.ST",
-      "price": 209.0,
+      "price": 208.6,
       "prev_close": 208.8000030517578,
       "high_52w": 332.0,
       "currency": "SEK",
       "yahoo_name": "INVISIO AB",
       "exchange": "Stockholm",
-      "day_change_pct": 0.09578397764324352,
-      "drawdown_pct": 37.04819277108434,
+      "day_change_pct": -0.09578690078287068,
+      "drawdown_pct": 37.168674698795186,
       "name": "Invisio",
       "news": [
         {
@@ -308,14 +308,14 @@
     },
     {
       "symbol": "NORBT.OL",
-      "price": 186.6,
+      "price": 187.0,
       "prev_close": 185.89999389648438,
       "high_52w": 244.8000030517578,
       "currency": "NOK",
       "yahoo_name": "NORBIT",
       "exchange": "Oslo",
-      "day_change_pct": 0.3765498259808482,
-      "drawdown_pct": 23.774510754173743,
+      "day_change_pct": 0.5917192789840257,
+      "drawdown_pct": 23.61111206340027,
       "name": "Norbit ASA",
       "news": [
         {
