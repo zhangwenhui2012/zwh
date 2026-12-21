@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-21T16:30:41.862390+00:00",
-  "updated_at_display": "2026-12-21 16:30 UTC",
+  "updated_at": "2026-12-21T17:00:52.555973+00:00",
+  "updated_at_display": "2026-12-21 17:00 UTC",
   "quotes": [
     {
       "symbol": "NVDA",
-      "price": 141.525,
+      "price": 141.5,
       "prev_close": 141.22000122070312,
       "high_52w": 243.37,
       "currency": "USD",
       "yahoo_name": "NVIDIA Corporation",
       "exchange": "NasdaqGS",
-      "day_change_pct": 0.2159742080870109,
-      "drawdown_pct": 41.84780375559847,
+      "day_change_pct": 0.19827133329313884,
+      "drawdown_pct": 41.8580761803016,
       "name": "NVIDIA",
       "news": [
         {
@@ -33,23 +33,23 @@
           "source": "The Motley Fool"
         },
         {
-          "title": "Should You Wait Until Nvidia Dips Below $120 Again or Buy Now? - The Motley Fool",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPaTFGQnFFQVBiYmdpX3A0aDFSTEtSLVI5WVc1X2ROa3BQeENjbC1aVDlGc1o5dVlqY0tpUmtkdERjVWJaNS1TZjk1eWxjYjdHTElxR2FFV1lONElNWjQ0Y0dsVm1Lc21NamdPYzRfMkJGUmFwV1JHUzZ6aXpxdnduS2FFbUQ5YzhxMjc2SFNlWWRSNTc3MlliWUtxQnFJSVJhQmlsOENn?oc=5",
-          "pub": "Mon, 21 Dec 2026 16:22:01 GMT",
+          "title": "Jensen Huang Thinks Robots Will Be Nvidia's Next Big Market. Here's What $10,000 Invested in the Chipmaker Today Could Become. - The Motley Fool",
+          "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNakh4RWFXd0tDLVNhMjRpSEpfSVRyRHJpR0hsdmFuUHZlemFITWNMREVrN0ZpdC0xQUtzSk14Um1FRnZxN1gyZHhEUVdITGpGYzhVZ1BkZkxDOTd3dTc4N0ZIU3czNVluSks1dVdURHhfMHIzVnNkOTdFTXRUZHpQcTM4RzZMNmZqdzdILXNRcUh0Y0ZEdGE1MldhVE9ZUmlYWXA2ZWV1UGVsRklZOHFFcU5XSmdKa281TkRMMEpTUWloU25NNHk0anBlNnF6ZzQwS2JRMnpNNl9vb2lrQUt1enltWlVQS25RX1piUzQxWUNnZDVycmluQUpKN0Fkdw?oc=5",
+          "pub": "Mon, 21 Dec 2026 16:40:01 GMT",
           "source": "The Motley Fool"
         }
       ]
     },
     {
       "symbol": "META",
-      "price": 731.135,
+      "price": 728.93,
       "prev_close": 712.4600219726562,
       "high_52w": 779.8200073242188,
       "currency": "USD",
       "yahoo_name": "Meta Platforms, Inc.",
       "exchange": "NasdaqGS",
-      "day_change_pct": 2.621196621760831,
-      "drawdown_pct": 6.243108264337905,
+      "day_change_pct": 2.3117055721585187,
+      "drawdown_pct": 6.525865821118991,
       "name": "Meta Platforms",
       "news": [
         {
@@ -80,22 +80,16 @@
     },
     {
       "symbol": "AVGO",
-      "price": 392.28,
+      "price": 392.26,
       "prev_close": 391.04998779296875,
       "high_52w": 495.0,
       "currency": "USD",
       "yahoo_name": "Broadcom Inc.",
       "exchange": "NasdaqGS",
-      "day_change_pct": 0.3145409143146223,
-      "drawdown_pct": 20.751515151515157,
+      "day_change_pct": 0.3094264786607922,
+      "drawdown_pct": 20.755555555555556,
       "name": "Broadcom",
       "news": [
-        {
-          "title": "Broadcom CEO sends a strong warning to Nvidia investors - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUV9SQUtGam5yMTZneUZ0dHNxcmtTMnhCSk5rVDhVdmF3ZDAwR1JpZ3BxbE1TbDFfdkZuak0teWZlUzA0NnJMbU5TTTZybmNOWlFEWExxMEp6NHhmblhYa3BiaHUzTmJodTVmcml0UDUwWGt4QXNxU1JjamFpN1hrUmJfTW1DQ1ljRlZKTjRKd1JQU2JZTkpreEJRYktKQQ?oc=5",
-          "pub": "Sun, 20 Dec 2026 02:03:00 GMT",
-          "source": "Yahoo Finance"
-        },
         {
           "title": "Broadcom stock wavers after report reveals deeper financial ties to OpenAI - Yahoo Finance",
           "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM0taMlpwZU9mU1A2YWlWLW5MaTNDbTNaUHFzdHVXNmFQUWk1QXFya0plZzdncEM3LTlWVm5wX1QyRzNic1RWeHFTMEJ6a0N3NGlGTE1UYkxUN3FpdGwwODhVdGRwR0hnVUNfNTB5VGgxcTEtUWNGUy1ROHNYcXRvc1BydjNjQU5ELXo5TTU0TU5wS2FBejRLbnEyVldzUTZlVDVlRkEyOGJCalBkekRBdURCRmhwWS14MEF0ZW9fRTA1aHZIU0d2VTI4UHg5U05RZTdnNw?oc=5",
@@ -103,36 +97,42 @@
           "source": "Yahoo Finance"
         },
         {
+          "title": "Broadcom CEO sends a strong warning to Nvidia investors - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUV9SQUtGam5yMTZneUZ0dHNxcmtTMnhCSk5rVDhVdmF3ZDAwR1JpZ3BxbE1TbDFfdkZuak0teWZlUzA0NnJMbU5TTTZybmNOWlFEWExxMEp6NHhmblhYa3BiaHUzTmJodTVmcml0UDUwWGt4QXNxU1JjamFpN1hrUmJfTW1DQ1ljRlZKTjRKd1JQU2JZTkpreEJRYktKQQ?oc=5",
+          "pub": "Sun, 20 Dec 2026 02:03:00 GMT",
+          "source": "Yahoo Finance"
+        },
+        {
+          "title": "Broadcom Is Reportedly Co-Signing OpenAI’s Chip Bill - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdUFXSHpUWXl6eUpNUDFiZkRFc0lkdzktNzFsU0NmT0NlRzA0WWEtQjBWMHVVMFV3RWhoaGRSNFg5T0h5cko2eGtvZUw0YzRGSmk2NjE2eEhhbGtGU2IxektNS0c4T2I2eDB5N1FuMmhNODh4T3l5dWJvTDQ0TTJ1dm9KcjVJbTVMbklDUEdPZVpaSnR2eFd5YzJBMTRhcXdvVDlR?oc=5",
+          "pub": "Mon, 21 Dec 2026 14:22:04 GMT",
+          "source": "Yahoo Finance"
+        },
+        {
           "title": "Broadcom, Texas Instruments stand out as top semiconductor stocks for 2027: JPM - Seeking Alpha",
           "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQ0NPRE5rQzcwTW1lV3UzdUN1SENVdHYyMDFDc05Edzd6eXBkNlhiajVvS3VJU0E0YWZQRTNFdlhVaGNJNHU5V3lTRXNyQzZsR1Y5VENOZzFFbDQ0S0R4VXlsSjVBaF9QMEhZUEJ6RmsxTmJBVnVRRnd4OUJ2aUwzRDZaZDNBOVhOQU44bDdQQjlpUDd5S2FsSHpvQUphaHhXS2p0LUlrLXlBMVZDVWVQSm5FakYtUQ?oc=5",
           "pub": "Sat, 19 Dec 2026 13:00:29 GMT",
           "source": "Seeking Alpha"
-        },
-        {
-          "title": "What Could Send Broadcom Stock Higher? - Trefis",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYnM4ZVdVYXoyNm94aUQwSFlUcjdQT0VrQjF5QzJxTHAxVjVhQ1dFQVF6UmphMnFIMkpkaktld0QxS09nQUl6U05CZ1NyU053cXIwWV8xOUF6cWlLQW5JcEVBeEMyVHUxcVppUmxzYlJMTDVDdnBodVlHbmJZcDB4WUY0R0IyQjBqWHhidHlqa1MtX3JQOC1LLVJiRWdoak0?oc=5",
-          "pub": "Fri, 18 Dec 2026 10:03:24 GMT",
-          "source": "Trefis"
         }
       ]
     },
     {
       "symbol": "AMD",
-      "price": 494.67,
+      "price": 498.83,
       "prev_close": 512.8400268554688,
       "high_52w": 658.52001953125,
       "currency": "USD",
       "yahoo_name": "Advanced Micro Devices, Inc.",
       "exchange": "NasdaqGS",
-      "day_change_pct": -3.543020416499102,
-      "drawdown_pct": 24.881554800396543,
+      "day_change_pct": -2.7318512834056037,
+      "drawdown_pct": 24.249835205453756,
       "name": "AMD",
       "news": [
         {
-          "title": "Micron, Sandisk, AMD, and Broadcom: Only 2 AI Stocks Are Worth Buying Right Now, Says Top Analyst - TipRanks",
-          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOczNXanpsSmJXd19QZ0gwdDRrbXRPR2NQLTdhR2UyNFJkdUU2TEF6TTk2Ry13aUZtN1ctMno0d1F5ZlY1b0xvRW1zbW9yUG5yMXM1ZGZITFNQOEhhS2NjNm1BOXdSVkJnUDdlemNuTnJ4bnJISkIzcUZCaU1TWFRQYmE4Q092RVp0NzVNbE9YODlzbWRELVJtbjNjWms4NTVrb05wdmR1YTd3RHV3bHpnLW14eTNhTWxRc2M2ODNOWXpfTk9oWWkxNGN3?oc=5",
-          "pub": "Fri, 18 Dec 2026 19:25:50 GMT",
-          "source": "TipRanks"
+          "title": "Cantor Fitzgerald’s Top 3 Chip Stocks for 2027 -- and the 1 Stock on the List I’d Dump - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQjJ2S28wTmdlQWdsa1JXZF9ZTzdGd05aa2tVT2VXQnJaVlQ0d3J2eHpsM19jS1Y0VFZQbzhFRC1yRnFsLXdGWjB2a1YzR1BPZmp1a0ZtNFFuR3ROczV2allYNktpZkZMcVI1cGZFQmpwRmk0RnlTbm05N0RQSjRfUFR5T1d3RjdnVkxjN2I5S3FfZGc?oc=5",
+          "pub": "Mon, 21 Dec 2026 11:01:02 GMT",
+          "source": "Yahoo Finance"
         },
         {
           "title": "Prediction: A $10,000 Investment in AMD Made Now Will Be Worth This Much by the End of 2027 - The Motley Fool",
@@ -147,23 +147,23 @@
           "source": "Benzinga"
         },
         {
-          "title": "Cantor Fitzgerald’s Top 3 Chip Stocks for 2027 -- and the 1 Stock on the List I’d Dump - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQjJ2S28wTmdlQWdsa1JXZF9ZTzdGd05aa2tVT2VXQnJaVlQ0d3J2eHpsM19jS1Y0VFZQbzhFRC1yRnFsLXdGWjB2a1YzR1BPZmp1a0ZtNFFuR3ROczV2allYNktpZkZMcVI1cGZFQmpwRmk0RnlTbm05N0RQSjRfUFR5T1d3RjdnVkxjN2I5S3FfZGc?oc=5",
-          "pub": "Mon, 21 Dec 2026 11:01:02 GMT",
-          "source": "Yahoo Finance"
+          "title": "Wells Fargo rethinks AMD, Micron stocks ahead of 2027 - TheStreet",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSnFhM3g0WTlnYXVFY0RNcXFKeV9EaXZCRTd1amlPLW00X3gyQU9SaWJraHRva1BISlpET2ZrYnVHb2c4NHV1dFp4U3lUaTIyaERNOGtkRWt6WVNONEpiQ01icnlBREgxWmdWZllaajNfQ2RYczA5V3lOMjZyLU9yLVk3d0NPTy1DeWIzeHlaZw?oc=5",
+          "pub": "Sat, 19 Dec 2026 01:33:00 GMT",
+          "source": "TheStreet"
         }
       ]
     },
     {
       "symbol": "RKLB",
-      "price": 61.149,
+      "price": 60.89,
       "prev_close": 59.93000030517578,
       "high_52w": 151.0,
       "currency": "USD",
       "yahoo_name": "Rocket Lab Corporation",
       "exchange": "NasdaqGS",
-      "day_change_pct": 2.034039193420365,
-      "drawdown_pct": 59.50397350993377,
+      "day_change_pct": 1.601868329610721,
+      "drawdown_pct": 59.675496688741724,
       "name": "Rocket Lab",
       "news": [
         {
@@ -194,14 +194,14 @@
     },
     {
       "symbol": "IREN",
-      "price": 13.775,
+      "price": 13.85,
       "prev_close": 14.180000305175781,
       "high_52w": 70.70700073242188,
       "currency": "USD",
       "yahoo_name": "IREN LIMITED",
       "exchange": "NasdaqGS",
-      "day_change_pct": -2.8561374926624894,
-      "drawdown_pct": 80.51819500571231,
+      "day_change_pct": -2.327223540716918,
+      "drawdown_pct": 80.41212347216809,
       "name": "IREN",
       "news": [
         {
