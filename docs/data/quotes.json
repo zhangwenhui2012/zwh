@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-21T16:27:29.606817+00:00",
-  "updated_at_display": "2026-12-21 16:27 UTC",
+  "updated_at": "2026-12-21T16:30:41.862390+00:00",
+  "updated_at_display": "2026-12-21 16:30 UTC",
   "quotes": [
     {
       "symbol": "NVDA",
-      "price": 141.52,
+      "price": 141.525,
       "prev_close": 141.22000122070312,
       "high_52w": 243.37,
       "currency": "USD",
       "yahoo_name": "NVIDIA Corporation",
       "exchange": "NasdaqGS",
-      "day_change_pct": 0.21243363312824048,
-      "drawdown_pct": 41.84985824053909,
+      "day_change_pct": 0.2159742080870109,
+      "drawdown_pct": 41.84780375559847,
       "name": "NVIDIA",
       "news": [
         {
@@ -27,10 +27,10 @@
           "source": "The Motley Fool"
         },
         {
-          "title": "Nvidia Stock Fell 50% in 10 Weeks. Here’s How Long It Could Take to Recover, According to History. - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQaU5IRDhHLVloVVEwSGhrUWF5QUJzUkltRWZvNVVHQUhwc21XdXJqQ2xlTm9rTE5rVzJDeHhWNHhwUjBoaXJuZUI4WnRHSGlsdGZrQzFlTDRRLTNSMUZkV1dDdUdOZVNfbGhCUjBGUi1rSy1ielllb3ZudW81cDA2QUlPS09lZHlVOGRQaXAxWFJIZw?oc=5",
-          "pub": "Mon, 21 Dec 2026 15:35:01 GMT",
-          "source": "Yahoo Finance"
+          "title": "Tom Gardner Says Nvidia Needs a Reset in the Boardroom - The Motley Fool",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdnk1Q0wzS054eV9ZQUp1WkV0WWRTX3FsYVJoMDZ5Y0xSYjUwcHJXR04yRWpaSWJsb2s2NjZ2S1J4ak1TQ2hYNkdfc1N0YlViaHJza0otTzQwaFowTTJ2bmlfWFBDYk5aemdUcmFHLVBJTWZReWZ6eG1INHRfOXNTajh6OVJGYjlYNHota3gwbjV5bmxoam1tcHV6N21Ydw?oc=5",
+          "pub": "Mon, 21 Dec 2026 16:25:27 GMT",
+          "source": "The Motley Fool"
         },
         {
           "title": "Should You Wait Until Nvidia Dips Below $120 Again or Buy Now? - The Motley Fool",
@@ -42,14 +42,14 @@
     },
     {
       "symbol": "META",
-      "price": 731.365,
+      "price": 731.135,
       "prev_close": 712.4600219726562,
       "high_52w": 779.8200073242188,
       "currency": "USD",
       "yahoo_name": "Meta Platforms, Inc.",
       "exchange": "NasdaqGS",
-      "day_change_pct": 2.6534791348712785,
-      "drawdown_pct": 6.213614278823323,
+      "day_change_pct": 2.621196621760831,
+      "drawdown_pct": 6.243108264337905,
       "name": "Meta Platforms",
       "news": [
         {
@@ -80,14 +80,14 @@
     },
     {
       "symbol": "AVGO",
-      "price": 392.125,
+      "price": 392.28,
       "prev_close": 391.04998779296875,
       "high_52w": 495.0,
       "currency": "USD",
       "yahoo_name": "Broadcom Inc.",
       "exchange": "NasdaqGS",
-      "day_change_pct": 0.27490403799741003,
-      "drawdown_pct": 20.782828282828284,
+      "day_change_pct": 0.3145409143146223,
+      "drawdown_pct": 20.751515151515157,
       "name": "Broadcom",
       "news": [
         {
@@ -109,23 +109,23 @@
           "source": "Seeking Alpha"
         },
         {
-          "title": "Broadcom Is Reportedly Co-Signing OpenAI’s Chip Bill - 24/7 Wall St.",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZ3JVeWVxNUtTTk1VUG4tYVExZHk3NlVFdE9KRE00OGNmWUtCdWFscFVXR19YNnRuZXRiRkpIVlJGMW9IOWg1RVk1SlRnZlhBbnpvRmhzWEk1TmgwNlZXNHhfSk5qOENqQ1dBQTFCZXJNMjJhZEEwTTMtaFliM0ZHLTZtNi1QYU00dzVGa1NfbWZCVXdaR1FESjdIRQ?oc=5",
-          "pub": "Mon, 21 Dec 2026 14:22:00 GMT",
-          "source": "24/7 Wall St."
+          "title": "What Could Send Broadcom Stock Higher? - Trefis",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYnM4ZVdVYXoyNm94aUQwSFlUcjdQT0VrQjF5QzJxTHAxVjVhQ1dFQVF6UmphMnFIMkpkaktld0QxS09nQUl6U05CZ1NyU053cXIwWV8xOUF6cWlLQW5JcEVBeEMyVHUxcVppUmxzYlJMTDVDdnBodVlHbmJZcDB4WUY0R0IyQjBqWHhidHlqa1MtX3JQOC1LLVJiRWdoak0?oc=5",
+          "pub": "Fri, 18 Dec 2026 10:03:24 GMT",
+          "source": "Trefis"
         }
       ]
     },
     {
       "symbol": "AMD",
-      "price": 495.14,
+      "price": 494.67,
       "prev_close": 512.8400268554688,
       "high_52w": 658.52001953125,
       "currency": "USD",
       "yahoo_name": "Advanced Micro Devices, Inc.",
       "exchange": "NasdaqGS",
-      "day_change_pct": -3.4513739038659472,
-      "drawdown_pct": 24.81018263462176,
+      "day_change_pct": -3.543020416499102,
+      "drawdown_pct": 24.881554800396543,
       "name": "AMD",
       "news": [
         {
@@ -147,23 +147,23 @@
           "source": "Benzinga"
         },
         {
-          "title": "Advanced Micro Devices (AMD) Forms Enterprise AI And Hybrid Cloud Alliance - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUjVnZnBYYnFCR0t2Z2ZDcHFXNmtJREJpdEp0Y3JDZ2k1anA1YkU5R19FOGtoMzNaaUhnMWhKTFQxZnM3TzhrY1R0d3VlZFkyeEQ2dU9mWUlPMnBxUmZBY3NHdFFDWlc4WFdnUWZCYXhHTVVsN2VIenhCbFN4ekpyMW5FZ295M2Fral9oRXUxTTRWYm9xYl96bHgxdzQ?oc=5",
-          "pub": "Mon, 21 Dec 2026 04:21:00 GMT",
+          "title": "Cantor Fitzgerald’s Top 3 Chip Stocks for 2027 -- and the 1 Stock on the List I’d Dump - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQjJ2S28wTmdlQWdsa1JXZF9ZTzdGd05aa2tVT2VXQnJaVlQ0d3J2eHpsM19jS1Y0VFZQbzhFRC1yRnFsLXdGWjB2a1YzR1BPZmp1a0ZtNFFuR3ROczV2allYNktpZkZMcVI1cGZFQmpwRmk0RnlTbm05N0RQSjRfUFR5T1d3RjdnVkxjN2I5S3FfZGc?oc=5",
+          "pub": "Mon, 21 Dec 2026 11:01:02 GMT",
           "source": "Yahoo Finance"
         }
       ]
     },
     {
       "symbol": "RKLB",
-      "price": 61.67,
+      "price": 61.149,
       "prev_close": 59.93000030517578,
       "high_52w": 151.0,
       "currency": "USD",
       "yahoo_name": "Rocket Lab Corporation",
       "exchange": "NasdaqGS",
-      "day_change_pct": 2.903386761161,
-      "drawdown_pct": 59.15894039735099,
+      "day_change_pct": 2.034039193420365,
+      "drawdown_pct": 59.50397350993377,
       "name": "Rocket Lab",
       "news": [
         {
@@ -194,14 +194,14 @@
     },
     {
       "symbol": "IREN",
-      "price": 13.779,
+      "price": 13.775,
       "prev_close": 14.180000305175781,
       "high_52w": 70.70700073242188,
       "currency": "USD",
       "yahoo_name": "IREN LIMITED",
       "exchange": "NasdaqGS",
-      "day_change_pct": -2.8279287485587283,
-      "drawdown_pct": 80.51253785725662,
+      "day_change_pct": -2.8561374926624894,
+      "drawdown_pct": 80.51819500571231,
       "name": "IREN",
       "news": [
         {
@@ -232,14 +232,14 @@
     },
     {
       "symbol": "MILDEF.ST",
-      "price": 295.9,
+      "price": 294.2,
       "prev_close": 288.29998779296875,
       "high_52w": 296.20001220703125,
       "currency": "SEK",
       "yahoo_name": "Mildef Group AB",
       "exchange": "Stockholm",
-      "day_change_pct": 2.636147252454577,
-      "drawdown_pct": 0.10128703398620284,
+      "day_change_pct": 2.0464836825689012,
+      "drawdown_pct": 0.6752235397051023,
       "name": "MilDef Group",
       "news": [
         {
@@ -270,14 +270,14 @@
     },
     {
       "symbol": "IVSO.ST",
-      "price": 210.6,
+      "price": 210.4,
       "prev_close": 208.8000030517578,
       "high_52w": 332.0,
       "currency": "SEK",
       "yahoo_name": "INVISIO AB",
       "exchange": "Stockholm",
-      "day_change_pct": 0.8620674913476867,
-      "drawdown_pct": 36.566265060240966,
+      "day_change_pct": 0.7662820521346364,
+      "drawdown_pct": 36.626506024096386,
       "name": "Invisio",
       "news": [
         {
@@ -293,16 +293,16 @@
           "source": "Traders Union"
         },
         {
+          "title": "DNB Carnegie internally brokers approximately 0.6% of the capital in Invisio - marketscreener.com",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPLUcyR0FVdHBFMl9lZWI1MXc2dDllSFpNeUxIVzZVRmhtWnZGeVlSeE5mLU93UVd2X29UWk1HcEx1V1ozbnl5bFh6NWEzX21WcmFZRzB0VTdSM1l3dmhTVTkzUEVhQTdlVlZMWUJxbjVwang1SlpINmJzS3lvUlItdUxLN1dwdlJKWERPRml6QnNXWVVhUDNxLTdLeWtZYm55SDI5bUV3WWdfTURPWUpZTEhFNGZpbm1KbFdmdFpOWm1rOHpFNmxV?oc=5",
+          "pub": "Mon, 14 Dec 2026 13:21:23 GMT",
+          "source": "marketscreener.com"
+        },
+        {
           "title": "Invisio AB (publ) Just Missed EPS By 22%: Here's What Analysts Think Will Happen Next - Webull",
           "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8zbGtoSEQxSHQyNEdPc09XNUhXcUVOY2tHYnBlWTBJVzM2YW1UdHozWVNxdHBDdkdsdVV4Z1A0RFZiX1gwUGN0X1NnZ0Ixc3VSRXAtR2dQLWE?oc=5",
           "pub": "Tue, 03 Nov 2026 08:00:00 GMT",
           "source": "Webull"
-        },
-        {
-          "title": "INVISIO AB (publ) (IVSO) Appoints Alan Hunter as CIO, Joining Group Management - TradingView",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQamhSUUkxOTA1ZXR3TUVPOFpxS0hIM1A2S2dyWDdPSGswdmNmcnltc1J6a09RTURqVktiVm9sSXAzc2sxU3lWU1pPeHZHV0FXX0RQbF9aUV9BaTVrdWlpNWpDQVgxWG9uUm84alJQUGxnb1hRQ2JXQm9pWk1POXlqakdOUmdta2h0UzkwTzJIMGp3dUxkMTlsVlc2R0d1am5fWE1qSG94TzRpZHpVN3JjdTN1ZXEwLUF0UUJMdjVNR0R2aFlrRGJsY1hnV2wtVE1i?oc=5",
-          "pub": "Wed, 28 Oct 2026 07:00:00 GMT",
-          "source": "TradingView"
         }
       ]
     },
