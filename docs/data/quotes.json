@@ -1,55 +1,30 @@
 {
-  "updated_at": "2026-12-21T19:00:49.236941+00:00",
-  "updated_at_display": "2026-12-21 19:00 UTC",
+  "updated_at": "2026-12-21T19:31:02.440153+00:00",
+  "updated_at_display": "2026-12-21 19:31 UTC",
   "quotes": [
     {
       "symbol": "NVDA",
-      "price": 141.405,
+      "price": 140.765,
       "prev_close": 141.22000122070312,
       "high_52w": 243.37,
       "currency": "USD",
       "yahoo_name": "NVIDIA Corporation",
       "exchange": "NasdaqGS",
-      "day_change_pct": 0.13100040907644106,
-      "drawdown_pct": 41.89711139417348,
+      "day_change_pct": -0.3221931856465914,
+      "drawdown_pct": 42.16008546657354,
       "name": "NVIDIA",
-      "news": [
-        {
-          "title": "Prediction: A $20,000 Investment in Nvidia Made Now Will Be Worth This Much by the End of 2028 - The Motley Fool",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOcGJHbGRQYTRDNUVVZjFUSGZXUTRRU0RjcFpRSVlyd0o1NW8tZzZLWmRlc2VzMzlWa0YxTnMwYnBtUEZqMWJEcmJ2VnFVdjNwdHJncjh1eWZyWXhDeEdqRnBPempZTTVmUTVhdmwzZG5fZlNJblNicTBldkZfTC1wQndmOG4yQUN6REQzTnV2NjZnVUhPYXdWZ2RjSHRGMEJxckJEVjVNVUdSdVJOZi15Vmx1a2ZKYkhBWElVYllJbjNFWVZDT2cwRE9YYkVOOExlelRJVg?oc=5",
-          "pub": "Mon, 21 Dec 2026 11:06:01 GMT",
-          "source": "The Motley Fool"
-        },
-        {
-          "title": "Nvidia vs. Broadcom: Which Is the Better AI Chip Stock for 2027? - Nasdaq",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPMWYwMlhxVmtIRU9QUTlPSDg3TDVFZnh0MHRBMTFOdFN2T1FqUVVsRnJDT0N4YjY5QUNOMWQwTE1aR0NCOFg0clBQUVQ2SXZ1Y3Z6d2xBdUNpX0xFTFpGakN0R1VGX1BLVzE3WC1tSUZyZzhhU210TGF0WmJVSzByT0dzQW1nenRxR0E?oc=5",
-          "pub": "Mon, 21 Dec 2026 18:12:00 GMT",
-          "source": "Nasdaq"
-        },
-        {
-          "title": "Prediction: This Artificial Intelligence (AI) Chipmaker Will Be the Top-Performing Semiconductor Stock in 2027 (Hint: It's Not Nvidia) - The Motley Fool",
-          "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPZ0lmeTdFTGVhVS1VZG5ZXzBxRHluMTFCbVZxcjZ5ajJtNVJ3cmloZnV0cGVhR21DYV9BU2xacTNrZ29BZFBRbXZrbEg5cHJWeEpiNUdOdVA1QlRpWmxiU2RMLTBDcE9nZmR6M3U0elQ0RHhMN0VJbDh0cGpENURITHhPamRJcktqQzI5NlNEMEFUdGw4MHRDUUdERV9iRzREVnktbDJPelJHZlJvUk5DYmFZZjlCOWl2aE9RekdqTkNBVkRHeDFyOEVuZzRVdU9FSXpaWjJwbEY0RDlrbXprM005eWx1S21Tc2UxTktCZVo4NkNqZGtvM1lwLS1WSnJW?oc=5",
-          "pub": "Mon, 21 Dec 2026 18:00:02 GMT",
-          "source": "The Motley Fool"
-        },
-        {
-          "title": "Nvidia Stock Faces Another Test as Senate Passes Chip Export Curbs - Barron's",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNE1oNnhDdTdNSHltcVZJTzVZNFYyNkhwc2t4NkNWRUxkeTFvVk0ycW5HR0Q4QUVkdFpic2pKTnUxWUpfTWJrbF9Rb2FjS2s2TERKbk9DX29WLXh5MWRuMFZFaDdMS3BuQk5iRmhoemppM1VWeEhNOS1VOGJoekhUYzBzSFYwZ0sycEE?oc=5",
-          "pub": "Mon, 21 Dec 2026 18:19:00 GMT",
-          "source": "Barron's"
-        }
-      ]
+      "news": []
     },
     {
       "symbol": "META",
-      "price": 723.65,
+      "price": 722.5,
       "prev_close": 712.4600219726562,
       "high_52w": 779.8200073242188,
       "currency": "USD",
       "yahoo_name": "Meta Platforms, Inc.",
       "exchange": "NasdaqGS",
-      "day_change_pct": 1.570611358144835,
-      "drawdown_pct": 7.202945140758035,
+      "day_change_pct": 1.4091987925926148,
+      "drawdown_pct": 7.350415068330932,
       "name": "Meta Platforms",
       "news": [
         {
@@ -80,14 +55,14 @@
     },
     {
       "symbol": "AVGO",
-      "price": 395.49,
+      "price": 395.61,
       "prev_close": 391.04998779296875,
       "high_52w": 495.0,
       "currency": "USD",
       "yahoo_name": "Broadcom Inc.",
       "exchange": "NasdaqGS",
-      "day_change_pct": 1.1354078367551077,
-      "drawdown_pct": 20.1030303030303,
+      "day_change_pct": 1.1660944506781172,
+      "drawdown_pct": 20.078787878787878,
       "name": "Broadcom",
       "news": [
         {
@@ -103,29 +78,29 @@
           "source": "The Motley Fool"
         },
         {
-          "title": "Nvidia vs. Broadcom: Which Is the Better AI Chip Stock for 2027? - Nasdaq",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPMWYwMlhxVmtIRU9QUTlPSDg3TDVFZnh0MHRBMTFOdFN2T1FqUVVsRnJDT0N4YjY5QUNOMWQwTE1aR0NCOFg0clBQUVQ2SXZ1Y3Z6d2xBdUNpX0xFTFpGakN0R1VGX1BLVzE3WC1tSUZyZzhhU210TGF0WmJVSzByT0dzQW1nenRxR0E?oc=5",
-          "pub": "Mon, 21 Dec 2026 18:12:00 GMT",
-          "source": "Nasdaq"
-        },
-        {
           "title": "Broadcom Is Down 28% From Its High. Is It a Buy for 2027? - The Motley Fool",
           "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUDY2QjB1R283X0xHdC1mWjRuekpiZWJuRWdrZGVDMEhvSHAySXhrWERrUG5pdF9LbFdPMFYtN0Q5WlJ1WDh3bm9TdndkNGY1QkxQRkhnQ29kNEc2emdPSHNXaUdhRFBzWUVfeGFERVRad1lWbGhRbjlpaWVSU3FZMlJxNDlFT0tDbG0xd3pjbmJyTk5qMW5HU1dfblVUdw?oc=5",
           "pub": "Sat, 19 Dec 2026 11:15:02 GMT",
           "source": "The Motley Fool"
+        },
+        {
+          "title": "Broadcom: A Wonderful Company At A Fair Price (NASDAQ:AVGO) - Seeking Alpha",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPU1VUY3NLTHJ2V3pzcXhrRWFkQjhPeTluQ1hjR0NuSnR4dUZYV2NITEZjOE5oUzJsdkV5Z095d2p2VXlYZElWZUN1dFdrMFRvYzVzWFlRZ19JX2hYbDhEMEVvSzZ0UFlvYXoyNEhlVzNEenoyTUVDVFdVdUxnVm84Y255WTAzdnM1VGJuanVB?oc=5",
+          "pub": "Mon, 21 Dec 2026 19:18:56 GMT",
+          "source": "Seeking Alpha"
         }
       ]
     },
     {
       "symbol": "AMD",
-      "price": 498.538,
+      "price": 500.24,
       "prev_close": 512.8400268554688,
       "high_52w": 658.52001953125,
       "currency": "USD",
       "yahoo_name": "Advanced Micro Devices, Inc.",
       "exchange": "NasdaqGS",
-      "day_change_pct": -2.7887891167862002,
-      "drawdown_pct": 24.29417706163724,
+      "day_change_pct": -2.4569117455061176,
+      "drawdown_pct": 24.035718708129394,
       "name": "AMD",
       "news": [
         {
@@ -135,16 +110,16 @@
           "source": "TipRanks"
         },
         {
+          "title": "AMD's Rising Embedded Sales: Can Strong Design Wins Fuel Growth? - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQVR1M0NFQ1p1RXB5c2lIM2FNQ3VYbjdUYzFWQnpra3Vfd2JmRXlEWXFCT1I3Z1ZuMTBqRFYtVDdKNXhnUFg1VWs4LUVaZFotMjIxYXNLTWRWRW92VmtsaU41ZW5DM1RPbUJzaUc4cjVYZzZLa2ZvNFVwekM5cmk4SU5fME0wTXdFMkNVZ2ZXd2tZMUR2S3R2M2w2OURtbUk?oc=5",
+          "pub": "Mon, 21 Dec 2026 13:13:00 GMT",
+          "source": "Yahoo Finance"
+        },
+        {
           "title": "Prediction: A $10,000 Investment in AMD Made Now Will Be Worth This Much by the End of 2027 - The Motley Fool",
           "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbV9pVzhQRklia2hZMHdpaUxRSzd1bC1JTUF5WVdSalhSRmdOa0J2d045X3NzbEZMTzI4Sk9KVllGSUV2M1VzX2RqRjI1NGlQb1lCWUtwLVhPMHVPLWYzd0R1VHV4MTNJZ0RKS29WSHBjMnVIR3JzQldraDB2UU4wU3Q1S2VDeko3OEY2WHdBcE5hck9XX1hqZHFlWUdVOTF1QTRkT3Ffb3ZjMlo0VTRmWWh6WDItb1Y2X2pabWxLZDJlQ3dRQzh6dWw5XzZhbm9F?oc=5",
           "pub": "Sun, 20 Dec 2026 11:21:01 GMT",
           "source": "The Motley Fool"
-        },
-        {
-          "title": "Cantor Fitzgerald’s Top 3 Chip Stocks for 2027 -- and the 1 Stock on the List I’d Dump - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQjJ2S28wTmdlQWdsa1JXZF9ZTzdGd05aa2tVT2VXQnJaVlQ0d3J2eHpsM19jS1Y0VFZQbzhFRC1yRnFsLXdGWjB2a1YzR1BPZmp1a0ZtNFFuR3ROczV2allYNktpZkZMcVI1cGZFQmpwRmk0RnlTbm05N0RQSjRfUFR5T1d3RjdnVkxjN2I5S3FfZGc?oc=5",
-          "pub": "Mon, 21 Dec 2026 11:01:02 GMT",
-          "source": "Yahoo Finance"
         },
         {
           "title": "What Is Going on With AMD Stock on Monday? - Benzinga",
@@ -156,14 +131,14 @@
     },
     {
       "symbol": "RKLB",
-      "price": 61.085,
+      "price": 61.155,
       "prev_close": 59.93000030517578,
       "high_52w": 151.0,
       "currency": "USD",
       "yahoo_name": "Rocket Lab Corporation",
       "exchange": "NasdaqGS",
-      "day_change_pct": 1.9272479374982907,
-      "drawdown_pct": 59.54635761589403,
+      "day_change_pct": 2.0440508736630596,
+      "drawdown_pct": 59.5,
       "name": "Rocket Lab",
       "news": [
         {
@@ -194,14 +169,14 @@
     },
     {
       "symbol": "IREN",
-      "price": 13.911,
+      "price": 13.825,
       "prev_close": 14.180000305175781,
       "high_52w": 70.70700073242188,
       "currency": "USD",
       "yahoo_name": "IREN LIMITED",
       "exchange": "NasdaqGS",
-      "day_change_pct": -1.8970401931345164,
-      "drawdown_pct": 80.32585195821879,
+      "day_change_pct": -2.503528191365446,
+      "drawdown_pct": 80.44748065001616,
       "name": "IREN",
       "news": [
         {
