@@ -1,30 +1,55 @@
 {
-  "updated_at": "2026-12-21T19:31:02.440153+00:00",
-  "updated_at_display": "2026-12-21 19:31 UTC",
+  "updated_at": "2026-12-21T20:00:55.767321+00:00",
+  "updated_at_display": "2026-12-21 20:00 UTC",
   "quotes": [
     {
       "symbol": "NVDA",
-      "price": 140.765,
+      "price": 140.59,
       "prev_close": 141.22000122070312,
       "high_52w": 243.37,
       "currency": "USD",
       "yahoo_name": "NVIDIA Corporation",
       "exchange": "NasdaqGS",
-      "day_change_pct": -0.3221931856465914,
-      "drawdown_pct": 42.16008546657354,
+      "day_change_pct": -0.4461133092036556,
+      "drawdown_pct": 42.23199243949542,
       "name": "NVIDIA",
-      "news": []
+      "news": [
+        {
+          "title": "Nvidia's $952 billion day leads the year that rewrote the record book for one-day stock swings: Chart of the Day - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQQ0JWdDhPN0ZzZi03bFRzcE1GdmZrMGNNakJYN0lGWFh5V2dBOGtNUzREVGJnOXpfVVFzeE02QnAxdEZxV2o4aml6a2xrRVN4bTJGakFCdllVUXNMdEZUSDBERFhKWWQ4Z2pKeEkxWGJKLXlaN1NOdDAzajlVTTRQVi13RGhZbVNCVF9VaDQzbF9aY0VEbEU2dHpraU9ZUXZOR2o4am13VzQwNXplYmpBVGU1YV83ck5NdkFvX1F6ckUzWlU2d2pwMno3VEYwTFh1R2xHcTlfendHODFrQzJUS1NKeHhpZ2NCTzVZVC1saXE2VEhZTk1ONTl3?oc=5",
+          "pub": "Mon, 21 Dec 2026 13:30:11 GMT",
+          "source": "Yahoo Finance"
+        },
+        {
+          "title": "Is Nvidia Stock Heading Below $100? Here's My Honest Answer. - The Motley Fool",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVmJWRVBxSEZvMC12LXJHUkhjVmk4VTVQWEkxVnFELWRSN1ltNV9xS3ZBWTMyRjN4Vm1ickdJU2p4SGxzRGJabTVlSWdIRHQ1dzlGMFJGci10ekl1aDRtLW5TM2JObVYzdEwtTFNBQ3JuRHhEZWFGblVDTkRhY1VRSjFkakgzbDlad3lHWjdJR1R0UzFheHkyT0VkRHlpNUJUbDJCYnh3?oc=5",
+          "pub": "Mon, 21 Dec 2026 15:00:03 GMT",
+          "source": "The Motley Fool"
+        },
+        {
+          "title": "28 of 30 Chip Stocks Are Now Beating Nvidia - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOckozZWdzMDFqUVlhS1hQU0YxV2tmY1dkWnRORGRwcWNoU2pBd2VjZnhrMVp2d3BZdDdGVDVILU56cWRfZGdjT01KbUxNZ01iSTAxdjJ4N1RZZkVfRlY1ZmlQdHM3ZXlTTkFBaDhOTmhZbWZ5U0xxYjh3Q1pFVE15RF9KZEVldDM0UHlnUzhZMA?oc=5",
+          "pub": "Mon, 21 Dec 2026 19:32:01 GMT",
+          "source": "Yahoo Finance"
+        },
+        {
+          "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House - CNBC",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSlBMeVdRTERMd1AtVnJTMEFlSHJ3Z0JwOFo2bGhMby11V0xtUWtzSzZ3UGxiT0pBVVlfc045d19sakEtaVZXb2RKNDIwcmFIVVpZZE9XRjFuVXo0QzJzaDZPUzRnMzdQaThyeHAwUFRncUZNNWkycjJXT0x6dkxhQ21QYVU1ZFlPaTR5ckFvRWlWNkkydEt1a01HRmphZ9IBowFBVV95cUxORGNHUkhkZXl1aWZzYW9WNFlIdlF0bGwtMFQwT1Q2OUp5R3RLQjk1WUtxck9fcG85enA1UFpPRUJYM2pSOW9fSzdpbDhYWU5tQ0lQc08xVzEwOEF6eDZLTHQzekJoZXE4a0RhOFZSZWNHTEN1RGFQVXNYUXphQzJxRHFRbmx2eGZHTFhybE84YmhadHlPWGZkSEZJemVPUDFxRjVn?oc=5",
+          "pub": "Sun, 20 Dec 2026 17:39:54 GMT",
+          "source": "CNBC"
+        }
+      ]
     },
     {
       "symbol": "META",
-      "price": 722.5,
+      "price": 721.8,
       "prev_close": 712.4600219726562,
       "high_52w": 779.8200073242188,
       "currency": "USD",
       "yahoo_name": "Meta Platforms, Inc.",
       "exchange": "NasdaqGS",
-      "day_change_pct": 1.4091987925926148,
-      "drawdown_pct": 7.350415068330932,
+      "day_change_pct": 1.3109476657347332,
+      "drawdown_pct": 7.440179372070962,
       "name": "Meta Platforms",
       "news": [
         {
@@ -55,14 +80,14 @@
     },
     {
       "symbol": "AVGO",
-      "price": 395.61,
+      "price": 393.51,
       "prev_close": 391.04998779296875,
       "high_52w": 495.0,
       "currency": "USD",
       "yahoo_name": "Broadcom Inc.",
       "exchange": "NasdaqGS",
-      "day_change_pct": 1.1660944506781172,
-      "drawdown_pct": 20.078787878787878,
+      "day_change_pct": 0.6290787070254635,
+      "drawdown_pct": 20.503030303030304,
       "name": "Broadcom",
       "news": [
         {
@@ -84,23 +109,23 @@
           "source": "The Motley Fool"
         },
         {
-          "title": "Broadcom: A Wonderful Company At A Fair Price (NASDAQ:AVGO) - Seeking Alpha",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPU1VUY3NLTHJ2V3pzcXhrRWFkQjhPeTluQ1hjR0NuSnR4dUZYV2NITEZjOE5oUzJsdkV5Z095d2p2VXlYZElWZUN1dFdrMFRvYzVzWFlRZ19JX2hYbDhEMEVvSzZ0UFlvYXoyNEhlVzNEenoyTUVDVFdVdUxnVm84Y255WTAzdnM1VGJuanVB?oc=5",
-          "pub": "Mon, 21 Dec 2026 19:18:56 GMT",
-          "source": "Seeking Alpha"
+          "title": "Broadcom Is Reportedly Co-Signing OpenAI’s Chip Bill - 24/7 Wall St.",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZ3JVeWVxNUtTTk1VUG4tYVExZHk3NlVFdE9KRE00OGNmWUtCdWFscFVXR19YNnRuZXRiRkpIVlJGMW9IOWg1RVk1SlRnZlhBbnpvRmhzWEk1TmgwNlZXNHhfSk5qOENqQ1dBQTFCZXJNMjJhZEEwTTMtaFliM0ZHLTZtNi1QYU00dzVGa1NfbWZCVXdaR1FESjdIRQ?oc=5",
+          "pub": "Mon, 21 Dec 2026 14:22:00 GMT",
+          "source": "24/7 Wall St."
         }
       ]
     },
     {
       "symbol": "AMD",
-      "price": 500.24,
+      "price": 498.15,
       "prev_close": 512.8400268554688,
       "high_52w": 658.52001953125,
       "currency": "USD",
       "yahoo_name": "Advanced Micro Devices, Inc.",
       "exchange": "NasdaqGS",
-      "day_change_pct": -2.4569117455061176,
-      "drawdown_pct": 24.035718708129394,
+      "day_change_pct": -2.8644462378535818,
+      "drawdown_pct": 24.353097062319407,
       "name": "AMD",
       "news": [
         {
@@ -110,10 +135,10 @@
           "source": "TipRanks"
         },
         {
-          "title": "AMD's Rising Embedded Sales: Can Strong Design Wins Fuel Growth? - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQVR1M0NFQ1p1RXB5c2lIM2FNQ3VYbjdUYzFWQnpra3Vfd2JmRXlEWXFCT1I3Z1ZuMTBqRFYtVDdKNXhnUFg1VWs4LUVaZFotMjIxYXNLTWRWRW92VmtsaU41ZW5DM1RPbUJzaUc4cjVYZzZLa2ZvNFVwekM5cmk4SU5fME0wTXdFMkNVZ2ZXd2tZMUR2S3R2M2w2OURtbUk?oc=5",
-          "pub": "Mon, 21 Dec 2026 13:13:00 GMT",
-          "source": "Yahoo Finance"
+          "title": "What Is Going on With AMD Stock on Monday? - Benzinga",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPd0JRSGNFanJCcDhjSVpTM1piYzBxdC1OWFZKc1oxeU9vbGFLbWVNNVJnZF9qVWcwSmt2VUlDMkhrU3VRaDI5TUhkVVV1VnhyR3BpLWIyV2ZFcmRXcy1uWXZLVEc5ay1tVTRob0Itc29wQzRKQVpNUVJBQ3p1aGVRMUctZVlVNUpJV3hqREFTYW53VXRibzVGTkk4bmg?oc=5",
+          "pub": "Mon, 21 Dec 2026 13:27:29 GMT",
+          "source": "Benzinga"
         },
         {
           "title": "Prediction: A $10,000 Investment in AMD Made Now Will Be Worth This Much by the End of 2027 - The Motley Fool",
@@ -122,23 +147,23 @@
           "source": "The Motley Fool"
         },
         {
-          "title": "What Is Going on With AMD Stock on Monday? - Benzinga",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPd0JRSGNFanJCcDhjSVpTM1piYzBxdC1OWFZKc1oxeU9vbGFLbWVNNVJnZF9qVWcwSmt2VUlDMkhrU3VRaDI5TUhkVVV1VnhyR3BpLWIyV2ZFcmRXcy1uWXZLVEc5ay1tVTRob0Itc29wQzRKQVpNUVJBQ3p1aGVRMUctZVlVNUpJV3hqREFTYW53VXRibzVGTkk4bmg?oc=5",
-          "pub": "Mon, 21 Dec 2026 13:27:29 GMT",
-          "source": "Benzinga"
+          "title": "AMD's Rising Embedded Sales: Can Strong Design Wins Fuel Growth? - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQVR1M0NFQ1p1RXB5c2lIM2FNQ3VYbjdUYzFWQnpra3Vfd2JmRXlEWXFCT1I3Z1ZuMTBqRFYtVDdKNXhnUFg1VWs4LUVaZFotMjIxYXNLTWRWRW92VmtsaU41ZW5DM1RPbUJzaUc4cjVYZzZLa2ZvNFVwekM5cmk4SU5fME0wTXdFMkNVZ2ZXd2tZMUR2S3R2M2w2OURtbUk?oc=5",
+          "pub": "Mon, 21 Dec 2026 13:13:00 GMT",
+          "source": "Yahoo Finance"
         }
       ]
     },
     {
       "symbol": "RKLB",
-      "price": 61.155,
+      "price": 61.525,
       "prev_close": 59.93000030517578,
       "high_52w": 151.0,
       "currency": "USD",
       "yahoo_name": "Rocket Lab Corporation",
       "exchange": "NasdaqGS",
-      "day_change_pct": 2.0440508736630596,
-      "drawdown_pct": 59.5,
+      "day_change_pct": 2.661437821962546,
+      "drawdown_pct": 59.25496688741722,
       "name": "Rocket Lab",
       "news": [
         {
@@ -169,20 +194,26 @@
     },
     {
       "symbol": "IREN",
-      "price": 13.825,
+      "price": 13.85,
       "prev_close": 14.180000305175781,
       "high_52w": 70.70700073242188,
       "currency": "USD",
       "yahoo_name": "IREN LIMITED",
       "exchange": "NasdaqGS",
-      "day_change_pct": -2.503528191365446,
-      "drawdown_pct": 80.44748065001616,
+      "day_change_pct": -2.327223540716918,
+      "drawdown_pct": 80.41212347216809,
       "name": "IREN",
       "news": [
         {
+          "title": "What's Going On With IREN Stock? - Benzinga",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQOFJkeHBpZVpfUmd3R1FIdWt1RUhCYkNlMmZuSHROLWlKX2psZHJpQXdxVDFTNEp5VUU3RXFTdGp2SV81bUprZXhIbURHUFNlRmpQWUZNUnRLNUNkaDA3NTU1blFRckZEc3pSS1diQVJvR29hNFpkdlIzRDBIRktOdVlkTlUxLUVaSnhGZHRLR2h3dXVXY1E?oc=5",
+          "pub": "Mon, 21 Dec 2026 15:12:36 GMT",
+          "source": "Benzinga"
+        },
+        {
           "title": "Stocks to Watch: Anthropic, IREN, Anglo American - WSJ",
           "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNVUozMkRLZk5FZVBYLXZUV3ZVVXJibHBwcFItclRJTzV5RlpycTEtNUNfNm5rMUpCX055N19LUDVjWUtubFVXWFdibGJyRWhDZVB4V3h4NmlialEwLUhUcTJ5SDBscmN2Y2t3eURxd01GRFdJODhMdUNQUHNEVFB6OFVYUndtQ0JOc2R1aVBla29keGEtUlJyNjJ0cUF4VG00NjB5TUdsd1gyQ1VnNm1FSjVwelYyTnAwMGowT0hlZS1OWjNiSVBCcUJWQTI5a2VzNzdkR0xWZE80NHNyU2ktM1lwN0xUTlk?oc=5",
-          "pub": "Mon, 21 Dec 2026 16:39:12 GMT",
+          "pub": "Mon, 21 Dec 2026 10:22:00 GMT",
           "source": "WSJ"
         },
         {
@@ -190,12 +221,6 @@
           "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdlVMbjlxU29venZJdTh0bkVZZWNXQ053bTkxRW5EcURYV3I3ckh5VnNxczZJamFPQWw3bkVqYmIxNkVwZFk0MldZS3ZzamhHNDJHT0p5X3gwdFB0dGNtTGRVWmNiSnppTEhNOGxrZkI1amZIYkpVZG1VTnh1UDFIQktlaXQxMEtBVk5MNlJGdFprV2t3c2xMeElDSVNrY0E?oc=5",
           "pub": "Sun, 20 Dec 2026 21:07:20 GMT",
           "source": "Yahoo Finance"
-        },
-        {
-          "title": "What's Going On With IREN Stock? - Benzinga",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQOFJkeHBpZVpfUmd3R1FIdWt1RUhCYkNlMmZuSHROLWlKX2psZHJpQXdxVDFTNEp5VUU3RXFTdGp2SV81bUprZXhIbURHUFNlRmpQWUZNUnRLNUNkaDA3NTU1blFRckZEc3pSS1diQVJvR29hNFpkdlIzRDBIRktOdVlkTlUxLUVaSnhGZHRLR2h3dXVXY1E?oc=5",
-          "pub": "Mon, 21 Dec 2026 15:12:36 GMT",
-          "source": "Benzinga"
         },
         {
           "title": "CRWV vs. IREN: Which Neocloud Stock Has Greater Upside Potential? - Zacks Investment Research",
