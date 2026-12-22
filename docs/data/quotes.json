@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-22T20:30:44.399265+00:00",
-  "updated_at_display": "2026-12-22 20:30 UTC",
+  "updated_at": "2026-12-22T20:33:22.620600+00:00",
+  "updated_at_display": "2026-12-22 20:33 UTC",
   "quotes": [
     {
       "symbol": "NVDA",
-      "price": 135.069,
+      "price": 135.165,
       "prev_close": 141.44000244140625,
       "high_52w": 243.37,
       "currency": "USD",
       "yahoo_name": "NVIDIA Corporation",
       "exchange": "NasdaqGS",
-      "day_change_pct": -4.504385132519741,
-      "drawdown_pct": 44.500554710933976,
+      "day_change_pct": -4.436511830523884,
+      "drawdown_pct": 44.46110860007397,
       "name": "NVIDIA",
       "news": [
         {
@@ -42,14 +42,14 @@
     },
     {
       "symbol": "META",
-      "price": 731.96,
+      "price": 731.879,
       "prev_close": 722.489990234375,
       "high_52w": 779.8200073242188,
       "currency": "USD",
       "yahoo_name": "Meta Platforms, Inc.",
       "exchange": "NasdaqGS",
-      "day_change_pct": 1.310746154774127,
-      "drawdown_pct": 6.137314620644299,
+      "day_change_pct": 1.2995349267855232,
+      "drawdown_pct": 6.147701632934218,
       "name": "Meta Platforms",
       "news": [
         {
@@ -80,14 +80,14 @@
     },
     {
       "symbol": "AVGO",
-      "price": 388.47,
+      "price": 388.685,
       "prev_close": 399.7900085449219,
       "high_52w": 495.0,
       "currency": "USD",
       "yahoo_name": "Broadcom Inc.",
       "exchange": "NasdaqGS",
-      "day_change_pct": -2.831488607262152,
-      "drawdown_pct": 21.521212121212116,
+      "day_change_pct": -2.7777103748389633,
+      "drawdown_pct": 21.477777777777778,
       "name": "Broadcom",
       "news": [
         {
@@ -118,14 +118,14 @@
     },
     {
       "symbol": "AMD",
-      "price": 470.4,
+      "price": 471.066,
       "prev_close": 504.94000244140625,
       "high_52w": 658.52001953125,
       "currency": "USD",
       "yahoo_name": "Advanced Micro Devices, Inc.",
       "exchange": "NasdaqGS",
-      "day_change_pct": -6.840417133600804,
-      "drawdown_pct": 28.56709195646903,
+      "day_change_pct": -6.708520275205776,
+      "drawdown_pct": 28.46595607900944,
       "name": "AMD",
       "news": [
         {
@@ -156,14 +156,14 @@
     },
     {
       "symbol": "RKLB",
-      "price": 56.54,
+      "price": 56.605,
       "prev_close": 61.119998931884766,
       "high_52w": 151.0,
       "currency": "USD",
       "yahoo_name": "Rocket Lab Corporation",
       "exchange": "NasdaqGS",
-      "day_change_pct": -7.4934538807648705,
-      "drawdown_pct": 62.55629139072848,
+      "day_change_pct": -7.387105711367098,
+      "drawdown_pct": 62.51324503311258,
       "name": "Rocket Lab",
       "news": [
         {
@@ -173,35 +173,35 @@
           "source": "Yahoo Finance"
         },
         {
+          "title": "Rocket Lab: The Other Space Company That Is Quietly Assembling An Empire (Upgrade) (RKLB) - Seeking Alpha",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQb3VyMk1mWmZ4UmxxVXJIWUFMclFYM1dMSl9Gdy1JUjhxQVk4M0VUSGR4UllTY2FYQ1hzWjhHTE9penhkZDZ6QWd1ejA2Z05hbzZYbW53SXdQeEx6LURBZ1lLUXJaSHlYbm5yaDloZEFDUm9Id1c4WmZkZjNFQW56YnJJQVVCYXJBUFNkUmxEMmJvdTNOeGVLX1FXRzNWOU5xTHIyY0U1dnViUzlmNVRRQUFQMmpFcV90TlhQMw?oc=5",
+          "pub": "Tue, 22 Dec 2026 16:06:56 GMT",
+          "source": "Seeking Alpha"
+        },
+        {
+          "title": "Rocket Lab Shed More Than 45% of Its Value Over 6 Months: Here's Why One Respected Wall Street Pro Predicts 80% Gains From Here - 24/7 Wall St.",
+          "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPNVR0dlk3aS1scU9BVjBfbVdDaWNkNmdVSzZvOTNlZkNvRk84VmRfeUZCT2x3Y1ZoY2dET3JHaW5LOGtYUVRodDlxY1otWWJsTjlsX2FDNHNIVHJMV19KMmhrbmpKYTY1NDktT0FKZnJVbW5QM3E1T0hCZUMxc280OUs1MmdGdlFOSE0ycnpHV2E4MTZ6S2o5RkI1M1hHb0l6RG9NRUdDenpxakpVSFFBV0kxM3k4bXNzOTY0d3kxQ3BtY09kUzg2SEpGM3VDXzRfNUNKTENoVG5PNmNNT0Y4NFVFdHB5OXZVOTBMS2dEalpHdnl3OGc2RXRNQQ?oc=5",
+          "pub": "Mon, 21 Dec 2026 12:25:00 GMT",
+          "source": "24/7 Wall St."
+        },
+        {
           "title": "Rocket Lab slides 7% amid weakness in space stocks (RKLB) - Seeking Alpha",
           "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNb0NRMklidEQxRDlfOXowczRFOUVwSWMtcXN5TXc3b3p3SVdpQmdrcXRqZVh6RnJ3TTFfclAxSUpRTGtnQXJXb3NlMGF6WVlmQXEyVEZ6RGd6dU40S2JLUWFXTzFzMHNoT3Q4dGtZM0M5TzhyUEpwYy03TVp1QVFSeHM1eUlCT1VHT1VTem9EcFo?oc=5",
           "pub": "Tue, 22 Dec 2026 16:14:59 GMT",
           "source": "Seeking Alpha"
-        },
-        {
-          "title": "Rocket Lab Just Closed a Transformative Deal 6 Months Early—Why I Can't Stop Buying at $57 - 24/7 Wall St.",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNVXFMNGc1Ul9NQW5aeHZITk9MY2lUQVg3Q3B0QjFGSlFvRWp4amJwelZfWDduQTliRGNUTjF4T0tMUnRCdlZCYkpXdno4czRmZlk4STVTd3phSnJzQnp4SzhBWXBjVHFaQnpZbjl0aUpfWTZZZG5TbkVHQVNTYWJUbXh0X1FGV0pBcHdSd0lyTFBzSXlaWkNtdm1fWVd2bjFGTE5jOXhnX1Q1QUdvZl9Kd1VwT001ZldzZ1V0QmJrZXl5aUJKMEdKbHMxd24?oc=5",
-          "pub": "Mon, 21 Dec 2026 15:35:00 GMT",
-          "source": "24/7 Wall St."
-        },
-        {
-          "title": "Rocket Lab Just Closed a Transformative Deal 6 Months Early—Why I Can’t Stop Buying at $57 - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVEhseVVjbU84Z3U4clJwcWk1VlVmUnFZVGswRmo2aUxyU1Y0SGZnSUtKalA0WDl0UWtSUzZrWl9kdFFyU19MMWJhNG1ZcDRmd0g1b2FCOXpTZHVaQUhwMUpaRU5pY21VcFU3VGl5NVZSVVA0REZ1Mzg4YVo2NFNpX1ZQWjQ1OGZaVUJ2MFVlY0lHYlJ4VXpvQktTWENVYUtmcUxSRQ?oc=5",
-          "pub": "Mon, 21 Dec 2026 15:35:25 GMT",
-          "source": "Yahoo Finance"
         }
       ]
     },
     {
       "symbol": "IREN",
-      "price": 12.24,
+      "price": 12.255,
       "prev_close": 13.5,
       "high_52w": 70.70700073242188,
       "currency": "USD",
       "yahoo_name": "IREN LIMITED",
       "exchange": "NasdaqGS",
-      "day_change_pct": -9.333333333333332,
-      "drawdown_pct": 82.68912572558392,
+      "day_change_pct": -9.222222222222216,
+      "drawdown_pct": 82.66791141887508,
       "name": "IREN",
       "news": [
         {
@@ -211,22 +211,22 @@
           "source": "Benzinga"
         },
         {
-          "title": "‘Big Short’ Investor Steve Eisman Warns CoreWeave May Go Bankrupt. Is IREN the Safer AI Cloud Stock? - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOX1Ixak1ZLUg2RktCejlXOG5WNS0wcGpYcmdyOThFbXdtVWRkWXd0bXF1VEctNzFkSVNPdkw5N3p6UW16MnZTdkZFQUpiNHZuakhBUlZOUVhyazlTU2l1TFNLVWhBcGVLRVMzWjBoNTRrNGhvYzR6S1VaWWpfcUtkaENvZVRueDdqVUlTNTBzTm5mNXd1eUZRMldPNWk?oc=5",
-          "pub": "Tue, 22 Dec 2026 13:40:23 GMT",
-          "source": "Yahoo Finance"
-        },
-        {
           "title": "Stocks to Watch Recap: Anthropic, IREN, Vistra - WSJ",
           "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNVUozMkRLZk5FZVBYLXZUV3ZVVXJibHBwcFItclRJTzV5RlpycTEtNUNfNm5rMUpCX055N19LUDVjWUtubFVXWFdibGJyRWhDZVB4V3h4NmlialEwLUhUcTJ5SDBscmN2Y2t3eURxd01GRFdJODhMdUNQUHNEVFB6OFVYUndtQ0JOc2R1aVBla29keGEtUlJyNjJ0cUF4VG00NjB5TUdsd1gyQ1VnNm1FSjVwelYyTnAwMGowT0hlZS1OWjNiSVBCcUJWQTI5a2VzNzdkR0xWZE80NHNyU2ktM1lwN0xUTlk?oc=5",
           "pub": "Tue, 22 Dec 2026 00:18:04 GMT",
           "source": "WSJ"
         },
         {
-          "title": "IREN Stock Jumps 7.5% as 3.2 GW of Texas Projects Get Base Load Status - 24/7 Wall St.",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcU9DWkMtT3RHbU1mbXN0UVJSZmFjUm1TZWFLaFdyNFBneHBFeUtZT3FPR3VwbXg1OGR0MWU3UTB6akljVVZlUUtxWERZZVdJZ1Rfc1hLNHNnbzU2Y1Z3ZmpYV0xGOVZneU5MTTdSdFBKM0k3ejNacmU4WDN1Um5Fd3ZxSGdZVzVEOEF0Vkg2WkMzUEg4clBDWkxvRWNRdzNSZXBiNVYzVmdxNW1vUlBzQUJRdw?oc=5",
-          "pub": "Sun, 20 Dec 2026 16:42:00 GMT",
+          "title": "'Big Short' Investor Steve Eisman Warns CoreWeave May Go Bankrupt. Is IREN the Safer AI Cloud Stock? - 24/7 Wall St.",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQcWZuMWZnOW5pMXFWWVhuTzgxckFGSXNWWUhHVXpuZ0Mxd0xCNHV5bUw4aEpFZ2VJaTlRa1ktOTdTeUMtY3BGMWlYVTJJS055M1gxX1NuVXZLSjRPZmVqdTFsRVMwSTNpNmRJel9xV1J3YkZsd0kydWVzenV3NERCSzhOTTBtV1ViOHVrRks2UHJodzNoU2RQZ2xCVlVXQ2wyRXNKZjUwSDdTak1QQ21FZkZRY3ZBNmQteDZDR3NWRkdyUF9RbGF6b1lfNWptMl9DZjgzUkpRbw?oc=5",
+          "pub": "Tue, 22 Dec 2026 13:40:00 GMT",
           "source": "24/7 Wall St."
+        },
+        {
+          "title": "What's Going On With IREN Stock? - TradingView",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMkFhQXhUTHhmY1NaOGFLUWRwU2JocDU4bnBLank1WGpZSFFRUnJHSnNXem40blZ6TU1kQm9QNUIwTzU3aUtyZ3A0bE5nTUdEVERsNnhIVTNZemdlb1JpbUhiam9TdkVYMWFsT0t6andEbkIyZW1mOXRyLUFlcHRrYTJZWFRHM0JrQS1OdS1UWGVjZEFm?oc=5",
+          "pub": "Mon, 21 Dec 2026 15:12:36 GMT",
+          "source": "TradingView"
         }
       ]
     },
