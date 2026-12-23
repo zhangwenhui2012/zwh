@@ -1,25 +1,19 @@
 {
-  "updated_at": "2026-12-23T20:30:41.892998+00:00",
-  "updated_at_display": "2026-12-23 20:30 UTC",
+  "updated_at": "2026-12-23T21:01:06.379776+00:00",
+  "updated_at_display": "2026-12-23 21:01 UTC",
   "quotes": [
     {
       "symbol": "NVDA",
-      "price": 139.65,
+      "price": 140.81,
       "prev_close": 141.44000244140625,
       "high_52w": 243.37,
       "currency": "USD",
       "yahoo_name": "NVIDIA Corporation",
       "exchange": "NasdaqGS",
-      "day_change_pct": -1.2655560029050348,
-      "drawdown_pct": 42.61823560833299,
+      "day_change_pct": -0.4454202704551254,
+      "drawdown_pct": 42.14159510210791,
       "name": "NVIDIA",
       "news": [
-        {
-          "title": "Prediction: A $10,000 Investment in Nvidia Made Now Will Be Worth This Much by the End of 2027 in a Worst-Case Scenario - The Motley Fool",
-          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQVVRvWXpnWGd4cURvSzZfYW5YT09ibkMyVG9rakpSM0psRFJoZlBRaGUxRFVfRWgtYUtMUlhTZkFoOHlNXzNPN000cHVqOUdhVTJiQ2tfR2d0c1A5MTFLRXZDaS1mS2RJVlRYQzZ5cXphTjZmZWNGWE5RQkpLbnEtel9qRmoweUFPdk1OUS1GcThZUXlDcTZoVHo5YUZVQlh4WmctN3ZRblFuRHd4U3NycW5LVnlsX25xYzBoZ0k4X0xXR2h3WjNyd1lwU3F0Z3ZrMXA3eFd4RE5vcm1hUEE?oc=5",
-          "pub": "Wed, 23 Dec 2026 11:30:02 GMT",
-          "source": "The Motley Fool"
-        },
         {
           "title": "These Are The Top Dow Jones Stocks For 2027, Analysts Say. Here's What They Share. - Investor's Business Daily",
           "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPWkxROWZ2Mmw1TGlaOXptZEN1X243VDNsQjhFQlNTZmNubEUxeHVjaDRhUzJubjVHNTE2MzNiVHZzek9EUXlRdk1PaFdqWXJ3Y1hJVnQwdFhnaDZBaWlYc3RZdVRibEx0Y1pyZnpmOVNyZzRUWFdzX245R1lRRERLNTc1bG9pSnlpcUE?oc=5",
@@ -27,35 +21,47 @@
           "source": "Investor's Business Daily"
         },
         {
-          "title": "‘I Remain Long-Term Bearish on the Company’s Earnings,’ Says Michael Burry. NVIDIA Just Rose 3% as Tigress Still Sees 160% Upside - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNYjJhWTFkYUE1dFJjTzlQb2tIc0xFNFFZN29nc09XZWkxcUQzTEhJb3FodVRPWXBndXEwQUVUR21uZDhiLW9CVU9jZDVhU2ZHREs0M0VzUm5jaUtGZ3liSFV2TWFXV0hwWFlHck9uMEwwMUw4eDd1Zms2NjRIYTFQUGhadUFBU2d1eTBoaEtqYUlQSUlTYmFsTGk2LVdyZw?oc=5",
-          "pub": "Wed, 23 Dec 2026 18:54:47 GMT",
-          "source": "Yahoo Finance"
+          "title": "Nvidia CEO sends clear message to stock investors on comeback - TheStreet",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWVExaDNPc0JwbXlWSFliUVJ4RTVSSXNjQ0dXOU9UWWF6MTZvRWtXcGdDR19PVHBUU3NoVE1DNVlzQ0JMeTI4LVp1TTJBU0xXVUtPRjNJb3JJaTRfbkMyZFVpT1c5SnNvZ3loUEg5UHNiNG5RYnIwclBmaTFwWkJ0X3hQLWJYVm82OGJHU0trOERWQm5IV0hz?oc=5",
+          "pub": "Wed, 23 Dec 2026 16:17:00 GMT",
+          "source": "TheStreet"
         },
         {
           "title": "Are Nvidia and CoreWeave Too Cheap to Ignore? Wall Street Is Divided. - Barron's",
           "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPazZKLWgyelNEQ284OWF1WTNCcWtLc1pGbnU3WXFSVVF0QnJueGlnMm1TVl8wMm5BZ2p3dEtkb3lFaUNZMkliMHBlSE9ZaWlyc0Q5ZkFhdFBJdlU2aVVEUXY4SGhYNmdNUUNDYzVXbF9pYTFZMHp5Mnlfa1UzQmRWcUVwLTY?oc=5",
           "pub": "Wed, 23 Dec 2026 20:14:00 GMT",
           "source": "Barron's"
+        },
+        {
+          "title": "Nvidia stock extends losses as S&P cuts chip giant's credit rating - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTXVidVdkY1ZVVE9GWFhOVjRJSEhuSVg5WkdNTG80bnZlX2k5ekdNWmpOanhOQUh0WXo5dFdvcUg0SEt0UzNUMzM3ZHJmR3RDdXNqcTdEeWtZczRxQ3hQNjZPR0drTWxMbXlfcUtibWF6MHh1V2c5WXhTT1Q3RzgwN2t1c3Jla2syRkREdlh5WEpTUTE0NnRyLVp6WkJNdkw5a00zUGZNZUV3TUZJNXJmRm9GT2NRQzhLRzl0X1Nn?oc=5",
+          "pub": "Tue, 22 Dec 2026 17:51:30 GMT",
+          "source": "Yahoo Finance"
         }
       ]
     },
     {
       "symbol": "META",
-      "price": 729.69,
+      "price": 730.22,
       "prev_close": 722.489990234375,
       "high_52w": 779.8200073242188,
       "currency": "USD",
       "yahoo_name": "Meta Platforms, Inc.",
       "exchange": "NasdaqGS",
-      "day_change_pct": 0.9965549506491265,
-      "drawdown_pct": 6.428407434201236,
+      "day_change_pct": 1.0699123683523173,
+      "drawdown_pct": 6.360443032798077,
       "name": "Meta Platforms",
       "news": [
         {
           "title": "6 AI Stocks to Buy for 2027, According to Citi: Amazon, Alphabet, Meta, 3 Surprises - Barron's",
           "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYjhEZ216bzV5RlV4SS1GSHVfUUJqekc4MFRhMmNjQUFFVGhLS0JWWEFhV1dYa3lXTC1LWDkyYWplZDhwMWo5ZWV4QWJyQ05iWHQ0YTJ4a1VFVF8xWkdJMEp3UThNOG51blF2UGxUdFZJckM3YmFoamptS3BpLVVlYnFieVFPN0FVYTBHZ3hyeGUwYWVIazBYLWRYdGgzaHZkaTAtQkZB?oc=5",
           "pub": "Wed, 23 Dec 2026 15:38:00 GMT",
+          "source": "Barron's"
+        },
+        {
+          "title": "Meta’s Muse AI Will Cost Way More Than Wall Street Thinks—and That’s Not Bad - Barron's",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1OTUFHMjdKcjBndzFwTUFTRnNRQVVrZUpWZmJlQmhMTXM3Qml6RzVnVE5JVXlsX2dMdUtuTDVwakZNS0tMcF9BdmdYZEFnVk8zYXlPLUhDTWthM2dZUVFxNlFwNG01djRLZFZnOXpVMmpUUzBaek43SDVvS2Ixdw?oc=5",
+          "pub": "Tue, 22 Dec 2026 15:09:00 GMT",
           "source": "Barron's"
         },
         {
@@ -69,25 +75,19 @@
           "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSUkwQXhSMFQxUVdsTHJHUk5hMUt0YTZycEFXcFl6QVFJcjEzellTMG9abUw1eDFxc0VFR2o3SFFPZzZCVnBaU0lyNi1tM3RtN0F0T2pqazJldUppbWlQZ0JhVVRTWUJNQ2xyd19HOENLYzRaQ0ZVSXk0Y0JzZzNkLUJWcVRabGVBczRmc0VLQ1Z1NDJkRHNVcEx1U052ZVNXWC1ZdHNsWENUTmdteVctV3RGOG9ZUQ?oc=5",
           "pub": "Tue, 22 Dec 2026 14:22:01 GMT",
           "source": "The Motley Fool"
-        },
-        {
-          "title": "Meta’s Muse AI Will Cost Way More Than Wall Street Thinks—and That’s Not Bad - Barron's",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1OTUFHMjdKcjBndzFwTUFTRnNRQVVrZUpWZmJlQmhMTXM3Qml6RzVnVE5JVXlsX2dMdUtuTDVwakZNS0tMcF9BdmdYZEFnVk8zYXlPLUhDTWthM2dZUVFxNlFwNG01djRLZFZnOXpVMmpUUzBaek43SDVvS2Ixdw?oc=5",
-          "pub": "Tue, 22 Dec 2026 15:09:00 GMT",
-          "source": "Barron's"
         }
       ]
     },
     {
       "symbol": "AVGO",
-      "price": 398.02,
+      "price": 399.65,
       "prev_close": 399.7900085449219,
       "high_52w": 495.0,
       "currency": "USD",
       "yahoo_name": "Broadcom Inc.",
       "exchange": "NasdaqGS",
-      "day_change_pct": -0.4427345624179121,
-      "drawdown_pct": 19.591919191919196,
+      "day_change_pct": -0.03502052125601479,
+      "drawdown_pct": 19.262626262626267,
       "name": "Broadcom",
       "news": [
         {
@@ -118,14 +118,14 @@
     },
     {
       "symbol": "AMD",
-      "price": 480.64,
+      "price": 487.62,
       "prev_close": 504.94000244140625,
       "high_52w": 658.52001953125,
       "currency": "USD",
       "yahoo_name": "Advanced Micro Devices, Inc.",
       "exchange": "NasdaqGS",
-      "day_change_pct": -4.8124534249444935,
-      "drawdown_pct": 27.012089876609853,
+      "day_change_pct": -3.4301109750986853,
+      "drawdown_pct": 25.95213728701834,
       "name": "AMD",
       "news": [
         {
@@ -156,14 +156,14 @@
     },
     {
       "symbol": "RKLB",
-      "price": 57.135,
+      "price": 57.395,
       "prev_close": 61.119998931884766,
       "high_52w": 151.0,
       "currency": "USD",
       "yahoo_name": "Rocket Lab Corporation",
       "exchange": "NasdaqGS",
-      "day_change_pct": -6.519959099354457,
-      "drawdown_pct": 62.16225165562914,
+      "day_change_pct": -6.094566421763342,
+      "drawdown_pct": 61.99006622516555,
       "name": "Rocket Lab",
       "news": [
         {
@@ -194,14 +194,14 @@
     },
     {
       "symbol": "IREN",
-      "price": 12.39,
+      "price": 12.65,
       "prev_close": 13.5,
       "high_52w": 70.70700073242188,
       "currency": "USD",
       "yahoo_name": "IREN LIMITED",
       "exchange": "NasdaqGS",
-      "day_change_pct": -8.222222222222218,
-      "drawdown_pct": 82.4769826584955,
+      "day_change_pct": -6.296296296296294,
+      "drawdown_pct": 82.10926800887555,
       "name": "IREN",
       "news": [
         {
@@ -211,10 +211,10 @@
           "source": "Yahoo Finance"
         },
         {
-          "title": "Iren Is Down Over 80% From Its High. Here's What Has to Happen for the Stock to Double in 2027. - The Motley Fool",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQbkZIOXNwRFhIa3o4TjYtc1c0bmV2WU1mek94T1NEMjFwWFE2VjZTQ1Z1TnZFdkxjREVHeHQtMUU4VE92U2dwVzVPbE1pUkFvT09nbDlnSkFBbmVMclZ1SGF1bldPejNldUU3dk9IS1F2NXo5VWRKVHZZd3dFV1loZXBFb2puR1llQWdOOWpCTFBGOVRySHlIYl9xZ01nUTNHMHlLU1o2R3lDWDB3Xzg1eWZhM2ttdmlaNGlhUFQyNW5qUUpvRmFfdldmY0JIMGs?oc=5",
-          "pub": "Wed, 23 Dec 2026 14:38:01 GMT",
-          "source": "The Motley Fool"
+          "title": "$1,000 in IREN Stock at Its Peak Is Now Worth About $174. Its $9.7 Billion Microsoft Deal Explains Why Bulls Haven’t Given Up. - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRTFaX2l3THZpNi1lX2VFaTNyeC1uWTN1Tm9adXg1cmFYM2R0UUhJekJhQ1ZNOU1RN2N1blNHZjNMTGJBdFFGNEZ1MjNyZkFBLXRTUkZBNHNzeFFFdDBIZ1VxMVhXSzM1YjBkSjd4Nndzb0NMNDQzNG1sT2JrMG9yZmprNktIVDAtV1o1SVpfRQ?oc=5",
+          "pub": "Sun, 20 Dec 2026 16:30:03 GMT",
+          "source": "Yahoo Finance"
         },
         {
           "title": "Stocks to Watch Recap: Anthropic, IREN, Vistra - WSJ",
@@ -325,9 +325,9 @@
           "source": "Yahoo Finance UK"
         },
         {
-          "title": "NORBIT ASA Market Cap – OTC:NBITF - TradingView",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1DUjEzRHc5TWJJLW9zUDJ2MXU2bWpncFJ2WUNoVWx6dVE5YkxyZ2ZtdHlfSGZld1hFV2hDaTFucG13WVpXZC10MHFUVUNsUHpiQ0ZrdjdkRi1oQnY1VjZNdUFoVnBDSmZFRmRNYVdSVVRiekVoQnFJ?oc=5",
-          "pub": "Tue, 22 Dec 2026 22:10:55 GMT",
+          "title": "Norbit ASA Market Cap – OSL:NORBT - TradingView",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5xTHVlXzZyQ0ZlN3ZLdmMyVnl0M1A2R0ptazYyZXk5V3R5SGFQbkpteXFXZDZvMXhpOEwwcHhUeVVMUTdqcHVsU2RYRmFaVG9JeHU4UWV6TVpZM2hvTURTdGdzQkE1VGJ5aUdMYll3M2RhNWJjWkxZ?oc=5",
+          "pub": "Wed, 23 Dec 2026 00:14:09 GMT",
           "source": "TradingView"
         },
         {
