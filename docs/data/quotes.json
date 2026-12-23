@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-23T14:30:45.106966+00:00",
-  "updated_at_display": "2026-12-23 14:30 UTC",
+  "updated_at": "2026-12-23T14:31:11.117632+00:00",
+  "updated_at_display": "2026-12-23 14:31 UTC",
   "quotes": [
     {
       "symbol": "NVDA",
-      "price": 133.77,
+      "price": 133.71,
       "prev_close": 141.44000244140625,
       "high_52w": 243.37,
       "currency": "USD",
       "yahoo_name": "NVIDIA Corporation",
       "exchange": "NasdaqGS",
-      "day_change_pct": -5.422795750151136,
-      "drawdown_pct": 45.03430989850844,
+      "day_change_pct": -5.4652165638985455,
+      "drawdown_pct": 45.05896371779595,
       "name": "NVIDIA",
       "news": [
         {
@@ -42,14 +42,14 @@
     },
     {
       "symbol": "META",
-      "price": 732.655,
+      "price": 733.068,
       "prev_close": 722.489990234375,
       "high_52w": 779.8200073242188,
       "currency": "USD",
       "yahoo_name": "Meta Platforms, Inc.",
       "exchange": "NasdaqGS",
-      "day_change_pct": 1.4069412591207602,
-      "drawdown_pct": 6.048191490502424,
+      "day_change_pct": 1.4641046808404208,
+      "drawdown_pct": 5.9952305512958075,
       "name": "Meta Platforms",
       "news": [
         {
@@ -80,14 +80,14 @@
     },
     {
       "symbol": "AVGO",
-      "price": 385.615,
+      "price": 384.765,
       "prev_close": 399.7900085449219,
       "high_52w": 495.0,
       "currency": "USD",
       "yahoo_name": "Broadcom Inc.",
       "exchange": "NasdaqGS",
-      "day_change_pct": -3.5456135075794695,
-      "drawdown_pct": 22.097979797979797,
+      "day_change_pct": -3.758225124136293,
+      "drawdown_pct": 22.269696969696973,
       "name": "Broadcom",
       "news": [
         {
@@ -118,14 +118,14 @@
     },
     {
       "symbol": "AMD",
-      "price": 472.51,
+      "price": 468.17,
       "prev_close": 504.94000244140625,
       "high_52w": 658.52001953125,
       "currency": "USD",
       "yahoo_name": "Advanced Micro Devices, Inc.",
       "exchange": "NasdaqGS",
-      "day_change_pct": -6.422545705352285,
-      "drawdown_pct": 28.2466764888418,
+      "day_change_pct": -7.28205376156013,
+      "drawdown_pct": 28.905730104719606,
       "name": "AMD",
       "news": [
         {
@@ -156,14 +156,14 @@
     },
     {
       "symbol": "RKLB",
-      "price": 55.875,
+      "price": 56.008,
       "prev_close": 61.119998931884766,
       "high_52w": 151.0,
       "currency": "USD",
       "yahoo_name": "Rocket Lab Corporation",
       "exchange": "NasdaqGS",
-      "day_change_pct": -8.581477459988275,
-      "drawdown_pct": 62.996688741721854,
+      "day_change_pct": -8.36387274414359,
+      "drawdown_pct": 62.908609271523176,
       "name": "Rocket Lab",
       "news": [
         {
@@ -194,14 +194,14 @@
     },
     {
       "symbol": "IREN",
-      "price": 11.91,
+      "price": 11.885,
       "prev_close": 13.5,
       "high_52w": 70.70700073242188,
       "currency": "USD",
       "yahoo_name": "IREN LIMITED",
       "exchange": "NasdaqGS",
-      "day_change_pct": -11.777777777777777,
-      "drawdown_pct": 83.15584047317849,
+      "day_change_pct": -11.962962962962964,
+      "drawdown_pct": 83.19119765102656,
       "name": "IREN",
       "news": [
         {
@@ -232,14 +232,14 @@
     },
     {
       "symbol": "MILDEF.ST",
-      "price": 298.9,
+      "price": 299.5,
       "prev_close": 295.79998779296875,
       "high_52w": 301.3,
       "currency": "SEK",
       "yahoo_name": "Mildef Group AB",
       "exchange": "Stockholm",
-      "day_change_pct": 1.048009579094687,
-      "drawdown_pct": 0.7965482907401374,
+      "day_change_pct": 1.2508493440577486,
+      "drawdown_pct": 0.5974112180550983,
       "name": "MilDef Group",
       "news": [
         {
@@ -319,12 +319,6 @@
       "name": "Norbit ASA",
       "news": [
         {
-          "title": "Norbit ASA (4NK.HA) stock price, news, quote and history - Yahoo Finance UK",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBoR1FPTlBfLU9tSHpjdTlYU1dzV2FYUFNLZHVpaVZ1bEE4ZEFqaEsxU19Zb2hzeG11NnZZS24xXzJWVUYyQkpMZlZkeGkyT01oNWxRLXd1ZnpmNWJQVmVCSldUVnM?oc=5",
-          "pub": "Tue, 22 Dec 2026 07:21:03 GMT",
-          "source": "Yahoo Finance UK"
-        },
-        {
           "title": "NORBIT ASA Market Cap – OTC:NBITF - TradingView",
           "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1DUjEzRHc5TWJJLW9zUDJ2MXU2bWpncFJ2WUNoVWx6dVE5YkxyZ2ZtdHlfSGZld1hFV2hDaTFucG13WVpXZC10MHFUVUNsUHpiQ0ZrdjdkRi1oQnY1VjZNdUFoVnBDSmZFRmRNYVdSVVRiekVoQnFJ?oc=5",
           "pub": "Tue, 22 Dec 2026 22:10:55 GMT",
@@ -341,6 +335,12 @@
           "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZHlyN3FCVGk3aDRTNFd5VzBqaUdNRVB0SUxQRmFvcjZWbWdFMlFBZjc1REZQZFNXd25XSDdLQXRZR3MzdDBVV1hIbmtwbE5sRUlkUGRsUTVuLXpBNGdyeHBiQXNBcGNzdTZIeFRLSl9seFdpbEVZcngtOFQ0WkZXQVdBQ1J2dU93SElERW9LZFJqRTFYbXFOQlN1Y0x0ZHh1QjJFOWFESlJSd1cyM043SURmaWQzZjlxdjMwYW5B?oc=5",
           "pub": "Wed, 23 Dec 2026 11:21:40 GMT",
           "source": "GlobeNewswire"
+        },
+        {
+          "title": "NORBIT ASA (NORBT) Secures Estimated NOK 180M Order - TradingView",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQ2VaSDFDMEdSenNaV24xSTlhMVVIeVp1NHNzOTE0NjgxdFl6LVNaR3BDWGxNQkd5TUhHY29HMDZFNXJURUswU2NodndJcmMwWFJJbktxVmFEbnFVUDB4S3RqQ3B4eFZuSjJwbnVSa3N1SUtaclB4VFFPcDkzTndYeXptamNvZElGVk55Q2ZBekQ4TmU5XzlqZzBOS2tnOC12NWtVRjZTMTczWHFXNTFYUQ?oc=5",
+          "pub": "Wed, 23 Dec 2026 11:21:00 GMT",
+          "source": "TradingView"
         }
       ]
     }
