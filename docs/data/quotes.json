@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-28T16:30:43.712965+00:00",
-  "updated_at_display": "2026-12-28 16:30 UTC",
+  "updated_at": "2026-12-28T17:00:50.298466+00:00",
+  "updated_at_display": "2026-12-28 17:00 UTC",
   "quotes": [
     {
       "symbol": "NVDA",
-      "price": 140.055,
+      "price": 140.72,
       "prev_close": 141.8300018310547,
       "high_52w": 243.37,
       "currency": "USD",
       "yahoo_name": "NVIDIA Corporation",
       "exchange": "NasdaqGS",
-      "day_change_pct": -1.251499547443446,
-      "drawdown_pct": 42.451822328142335,
+      "day_change_pct": -0.7826283696850703,
+      "drawdown_pct": 42.17857583103916,
       "name": "NVIDIA",
       "news": [
         {
@@ -33,23 +33,23 @@
           "source": "CNBC"
         },
         {
-          "title": "After Its CEO Reversal, Could NVIDIA Stock Swing Big? - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdzA1d2E2QUJzbUJTY2tiMjNubXRJQm5zMzNKeHZxMFlkYWVZNUhKUmxqamFsMTgtdkE1OWlVM3J3bGdVOVNXR2NMTjFFR0tlTWVCTmdNUWRlNUNzaFRVenhEbGpWM0dGb3I3ZXJ5VHREWlZlUE9RdDQyM25zdFI5a1RxM1VKeW54T3JkSVpha0NYSGlCN29LNjlmd0c?oc=5",
-          "pub": "Mon, 28 Dec 2026 15:40:05 GMT",
-          "source": "Yahoo Finance"
+          "title": "Cathie Wood’s Flagship ARK Fund Sold About Half Its NVIDIA Stake in Two Weeks. The Stock Is Down 25% This Year as Chip Export Fears Mount - The Globe and Mail",
+          "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxPNDhKZWhDUXRLa3NIT3JZSEVQUjlaZ3RnMFVwTkRZX19CbGlJWW1ZdWJkbUppTVVDWnRkQXBxNFlYNUJEekpmWGZjcW4tWlMwUEdwRkpaRmRfWDdRcXMxM0VUc1FsYWNWUFpRck1JRHl2aFZZbDRFQTRWVTlXZURsaElFaHVOR3RJWUwyRFRRbzYzRWhRYTRaUTlNcWJySXlPblR6Mk9GdmFlM2tZTmpYdU95UUNLU1FtaW5aTDB4Z2cwV0hWaVpOMHliZ2dnVGhZbF9kSlpTUVNCbnFUbTd1bU9qX2RicXdNLW8tU0FsaW5jZWxOTlRxNDFFR3hSR2NYcktWdHZRc1VGYzh6YzBVX2RNUUdZeVJBRGppN0otVjQ0VzNYZFF3MXNVaXlwVEE3dTJaRjFVV2tSTlNWTUww?oc=5",
+          "pub": "Mon, 28 Dec 2026 16:17:16 GMT",
+          "source": "The Globe and Mail"
         }
       ]
     },
     {
       "symbol": "META",
-      "price": 726.03,
+      "price": 728.29,
       "prev_close": 736.8900146484375,
       "high_52w": 779.8200073242188,
       "currency": "USD",
       "yahoo_name": "Meta Platforms, Inc.",
       "exchange": "NasdaqGS",
-      "day_change_pct": -1.4737633069459797,
-      "drawdown_pct": 6.89774650804195,
+      "day_change_pct": -1.1670689624611772,
+      "drawdown_pct": 6.607936041681298,
       "name": "Meta Platforms",
       "news": [
         {
@@ -80,14 +80,14 @@
     },
     {
       "symbol": "AVGO",
-      "price": 396.57,
+      "price": 398.025,
       "prev_close": 398.3800048828125,
       "high_52w": 495.0,
       "currency": "USD",
       "yahoo_name": "Broadcom Inc.",
       "exchange": "NasdaqGS",
-      "day_change_pct": -0.45434129741148477,
-      "drawdown_pct": 19.884848484848487,
+      "day_change_pct": -0.08911212371638758,
+      "drawdown_pct": 19.590909090909093,
       "name": "Broadcom",
       "news": [
         {
@@ -118,16 +118,22 @@
     },
     {
       "symbol": "AMD",
-      "price": 470.42,
+      "price": 471.8,
       "prev_close": 481.1000061035156,
       "high_52w": 658.52001953125,
       "currency": "USD",
       "yahoo_name": "Advanced Micro Devices, Inc.",
       "exchange": "NasdaqGS",
-      "day_change_pct": -2.219913940557642,
-      "drawdown_pct": 28.5640548430318,
+      "day_change_pct": -1.9330712919414479,
+      "drawdown_pct": 28.35449401586328,
       "name": "AMD",
       "news": [
+        {
+          "title": "AMD’s 10-Year Return Is Extraordinary. Can AI Fuel Another Run? - The Globe and Mail",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNYWpSaTRTTE9ROVdtZWhFZlRsRVRnc0g2S1ZqRWR0b3l6Z0Npa3lRSVlKb0tPUE16UVlUbHR0d2k2UmFGcXAyQktwSEs0S085OGtGNUQyMHBlRXFxU1dqaXZIa3RVR0JyVXBQN201NFFPMVpZLVBmZ0JBMzdib2d4RHF4NmNxODFkS2phbHpYeWh5WHl0aDJjVThLOW1id1ZLMkFBRVAzUVVDdU5XRFJvM2JSdU9JWHZ2ajhGR3YwS01kaS00S3VJN3VDNjQ5eXhHaXg4aUhMZE9ibUtY?oc=5",
+          "pub": "Mon, 28 Dec 2026 16:00:05 GMT",
+          "source": "The Globe and Mail"
+        },
         {
           "title": "Trump Says China Chip Bill Is ‘Bad And Dangerous’ But Will Let It Pass – NVDA, AMD, INTC Stocks Slip, While USAR, UUUU, MP Shares Gain - Yahoo Finance",
           "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWjNEcGJGRGtIQ1dpWkxLQ2NaTnl6eEJBNFdHd1VBdXp6cEx0cjBJejZDdnRGNDM3UVhFZ0RFbWpHUERTYXJtTm0xYVcza3hCZ3NpU0NGd2lWNlhocDBhRkozQWNSYXhqb2tBdTJ3ZmU2bFJYYlhfc3I4NTNmX053NGg0LVNMRFl6OXdWS0h4UVk0TG9NTFE?oc=5",
@@ -145,33 +151,21 @@
           "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPa2hyMzJfTGNfQUFyTUFnWWR5bmkzUzAzOGdHdGU0dFdxMnZWVlp5R1hHVXplV0kwYWNCdWdpTm5FRzhQXzdEaXlRbDBmU1RYNnYyc2RzLTdfS0NoYXFqYjZfU01LMHpDYkRrdHFFSEYtaFQyZGZFMGYzNDJPRUR5SGpDRUN6SWxTRzAyR3dDVWRaUEE?oc=5",
           "pub": "Mon, 28 Dec 2026 13:25:32 GMT",
           "source": "FinanceFeeds"
-        },
-        {
-          "title": "US markets today: Why Nvidia, AMD, Intel and other AI chip stocks will remain in focus amid AI-related cyberattacks buzz - Livemint",
-          "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQUHlWODBWeUdVXzZFSms2Q0RTQkNWeV9pZUs0Z0NyX3l1ZFlUVUJ1VWl5X3QtREQ1cHNPdUZtYmdjd1kxNWhIQ1loU0lmVWJDajJScGdoa1VsTC0ydmZESHcwa3lqdy1WQkFnRXlKZFJfZzljMXhyRTZoMmI2c0FHOTQtNEpfLUNRWnFPVHBweTRQRGJXZ0ZjbWpuVDFsUldac05VNWNsb3BWOHpqMnZHVFJmeTZrbEEtNVRPYWotOGdRbVV6cWdKamxzNVVpVVd3Qi1SUUlhVUFKT1o1MUtYOGI5VVMyekVieVVtZHJWT3FKcTZuTlNEN1Z6alFUNnhCSDI5VDhJZzRBWVZoS0laMXlEZWRBZ9IBmwJBVV95cUxNSWRMb2FUazZINWRFSFN1aWF5cEFiQUQ1RUJLQlFfRTViYUFBS1BQUU5uaG40TWlEeTdtTXpaRHltX0RET1FyeDAtS0VWSkRrclZtMFNBaWNpeFJjNDVhdzkyemVuS2FxSTBVQ0ZBZkhpV2NleE1JNERqUnU1TDYyeUlfRGlQZnNTdmxGemZsVmI1OE4xWUJPc0t5WVYtYkswQ242a3J1TEZvaU92LXBNd3FIXzhSbDFfUGdwSWFnT2E0YVJacHNvelY1NzQ1Q202UHNxZmpvc2xnanc5dWRBeTJVTnhON1M4VDRVSk5xTlJHS2FpWWxtZWpxVWxCSXR3cHc5a3NPWUd1dWI5azF3empqajdCZjdTQmlJ?oc=5",
-          "pub": "Mon, 28 Dec 2026 03:12:38 GMT",
-          "source": "Livemint"
         }
       ]
     },
     {
       "symbol": "RKLB",
-      "price": 53.662,
+      "price": 54.14,
       "prev_close": 56.439998626708984,
       "high_52w": 151.0,
       "currency": "USD",
       "yahoo_name": "Rocket Lab Corporation",
       "exchange": "NasdaqGS",
-      "day_change_pct": -4.922038792173816,
-      "drawdown_pct": 64.46225165562913,
+      "day_change_pct": -4.075121691481687,
+      "drawdown_pct": 64.1456953642384,
       "name": "Rocket Lab",
       "news": [
-        {
-          "title": "Here's the Rocket Lab Stock Price I'd Expect in Late 2029 If Neutron Flies Regularly, and If It Doesn't - Nasdaq",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNWNpNjljVGhPb0ktVHF4czE5ejd5Ty1qOVZtM1pscXZMZFFqYkZsVk1kMThBUmhmRFBJSUdySWN0ZmpBSzZSLUd2V3NIb2JKSU1uNGlQVjl0VE5XN0NWdUwwRVVoWXpFTUtpOUZaRjh0Q0lEOEUyWlI5dVRjSFAyUExLdmMySEtQRjdxREJTUXl6TFJVbXBhcmdDNF9MaTRvU1ozNWJpSFFoQ2R0TWN1Mk5tNGthLWVT?oc=5",
-          "pub": "Mon, 28 Dec 2026 13:44:00 GMT",
-          "source": "Nasdaq"
-        },
         {
           "title": "Rocket Lab Just Closed Its $8 Billion Iridium Deal. Here's What the Combined Company Earns -- and What I'd Pay for the Stock. - The Motley Fool",
           "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPVnB0U2phdHJ2NnVubmZFR1VMa2Y0RnQxb0gyWkJjR2VxbldHSXJBOXNOM21XSjdKOGxwNy11bHljLV9Lem1wSHltNm5rVXY0ZGZQTTh3SnlLeDY3ajZDZzZFSWhKcmpETWZwaGlaYTNHUTlOOERQVE03UHdDMmxxMlJMS0ZLWXhCX2stVnhvVm16U3I2Tm5iZE1fOU9QWXFCb0VFblFBRF9hV0NUSUNsUHducTZVR1Vtb0prLW1Fd1B1SWhsbGRJUF9sV0FTaGlYajNicmFaUEQ0NE1pdzVHd3RkQVJoSHJpUldwcGVCcVVOdw?oc=5",
@@ -179,29 +173,35 @@
           "source": "The Motley Fool"
         },
         {
-          "title": "Rocket Lab Closes 2026 at “100% Mission Success” With a Record 26 Electron Launches. Now Neutron Has to Deliver - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOazNYLXZScy04OUQtR3p5Nk1GWWloY2U3ZVJneDRyaDBfMkNtcV82RmNmU21qSnlRVFdGUi10Z3VHT0tnUi1xcWZDV0laSWRQNTVhZVdzQTA5Z25GQXdXcW4yUUxsM1pBTWJjR1o0VnBMQTVBY0tYQUV3NGF1c3l6MEhqZnJhVmMtaE5TU0RvcHZTd2ViUlE?oc=5",
-          "pub": "Mon, 28 Dec 2026 13:20:33 GMT",
+          "title": "Buy Rocket Lab Near $56: Peter Beck’s Launch Cadence Makes a Patient 2-Year Hold Easier to Defend - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORVMydjFYR2RqMGt2RmQtT1hIRGtUTHViSkpWMHBSZVRVNldGM1l0SVRuRlFoMGtGcWZabzc5ODhJSjBYV0xWQjJEenVJRk5pSlpsRFE3dlJtb3g5LS1aSURkeWVUUE1NMlZmUDZBSExoV010azh5ZmlFVFN3MWlwOUFIU0MtNTE5S0M1eFg3NmQ?oc=5",
+          "pub": "Mon, 28 Dec 2026 13:31:00 GMT",
           "source": "Yahoo Finance"
         },
         {
-          "title": "Buy Rocket Lab Near $56: Peter Beck’s Launch Cadence Makes a Patient 2-Year Hold Easier to Defend - The Globe and Mail",
-          "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNMVh1LTl1MEwtbkZEeG1YNkVsQ25KR3ZqN0RwMXRCU3RaQk1iQV9iTlpDdHlCY19rdUZSUVd3RjV2bVJ5TU4tTzRXS0luQ2dYX2JrOWQyckhseDY5ZG50eDRWVkE3d19rdVlKTmo2MVB5OGl1eTZYaVJSOFFvamJ6RFNleE9CRVFtODR5d3ZMVER3T3NqVXQ2Q01uTHhEM3k1bWwxNXdiMHpvWmNqTnVlRmlNeGxtR1k5RlNWdXl1a3YtVjZSa2JIdnhSUWhrak9YWnZmZFJnQ0c5aDF6SVE3TWNoVVpMZ3ZrODJpaXA3OHdUVTN5VGVBdmhvRllTNHV4OWpSMnJkV3Ewd1k?oc=5",
-          "pub": "Mon, 28 Dec 2026 13:54:59 GMT",
-          "source": "The Globe and Mail"
+          "title": "Rocket Lab: I Think The Iridium Acquisition Is A Bad Deal (NASDAQ:RKLB) - Seeking Alpha",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNlJNTWhTdlYzajRJMlNMSUVIUEgycWpuOEZXaVU1ZzhadGV5LXJpRHJrR1pGT3Y0Ni00MFRFU0VFVkJGdnY1YUxZdUZUNDFvRWlxSlNhZFFMcVRyalU3bmJQV0hoY1RjSS1sME1xcllWbGpDbGNBb3AycDlkU1NfcWE3WDZLVm1IY2w5SWh5cDdUbmtUTWJLTVRxMENGQQ?oc=5",
+          "pub": "Mon, 28 Dec 2026 14:14:47 GMT",
+          "source": "Seeking Alpha"
+        },
+        {
+          "title": "Rocket Lab (RKLB) Maps Out 2027 After 26 Electron Missions Set A New Mark - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNcE9DRGFPaFVpZjEtTjlIaS1nYXJxeVV1MUlLOWwzVGVnNWZWamc3WW10T3VzbFJoemlMVFE2Y1RjRTZnR3lIRDRjVms1ckFZQ0puY05qc3BybEUwS2c1M1p4X1hfaC02Y0xOdzliTUI3TVhvZUhzSmFlTWVrYXZDNU11RjNUNV9iSFcwRk5NSExOUFR2?oc=5",
+          "pub": "Sun, 27 Dec 2026 21:08:26 GMT",
+          "source": "Yahoo Finance"
         }
       ]
     },
     {
       "symbol": "IREN",
-      "price": 13.397,
+      "price": 13.515,
       "prev_close": 13.739999771118164,
       "high_52w": 70.70700073242188,
       "currency": "USD",
       "yahoo_name": "IREN LIMITED",
       "exchange": "NasdaqGS",
-      "day_change_pct": -2.4963593655886243,
-      "drawdown_pct": 81.05279553477516,
+      "day_change_pct": -1.6375529466246344,
+      "drawdown_pct": 80.88590965533226,
       "name": "IREN",
       "news": [
         {
