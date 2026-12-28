@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-28T17:23:25.899822+00:00",
-  "updated_at_display": "2026-12-28 17:23 UTC",
+  "updated_at": "2026-12-28T17:30:44.570625+00:00",
+  "updated_at_display": "2026-12-28 17:30 UTC",
   "quotes": [
     {
       "symbol": "NVDA",
-      "price": 140.32,
+      "price": 140.13,
       "prev_close": 141.8300018310547,
       "high_52w": 243.37,
       "currency": "USD",
       "yahoo_name": "NVIDIA Corporation",
       "exchange": "NasdaqGS",
-      "day_change_pct": -1.0646561457803414,
-      "drawdown_pct": 42.34293462628919,
+      "day_change_pct": -1.1986193394255915,
+      "drawdown_pct": 42.42100505403295,
       "name": "NVIDIA",
       "news": [
         {
@@ -27,29 +27,29 @@
           "source": "The Motley Fool"
         },
         {
+          "title": "Stocks making the biggest moves Monday: Nvidia, CoreWeave, Coinbase & more - CNBC",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOU1ZsWWNGSGpDdE4zQTZ2aEw2VVF4VDJyc202bzdicDI5NlotREhQRGw1bnAzOHBQOUR5TU5fbVI5NnJQbFVHOVVWSGsyMVI4ajNkMUJ6N0JaVjlZeVFPMnVqSjAzYmhrWDd4QXhSOEEzT2ttWGw3WDd4Mlc2cjEwcGdjaGHSAYoBQVVfeXFMTlIyWUM0Rk5mcUxTeGZGX0F5cWNneDJScU9ibWZyUEdPYTh0RE9laC1KQ1lVamNUXzZuSUtXUlA4Tk95UUx2R0lFbmtXVHFmcmhBTEF2VzhOeERUMkN0MG1ISUYzZ0YtMGtCVzBwemtPcjdWeS1GcURNd3hjR2ZLQi1Penc0SG5ZVF9B?oc=5",
+          "pub": "Mon, 28 Dec 2026 17:23:00 GMT",
+          "source": "CNBC"
+        },
+        {
           "title": "Why Nvidia, Intel, and crypto stocks are sliding as chip standoff 'gets ugly' - Yahoo Finance",
           "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRVQ5NzFndXpUb2pTS2lpamtzYTdLT2thbmRTM0JsVnliN1RBZEhrSGpiMTF5akFId0puUlFOcWx2c2VDM0NVMWlvY0ZBa3RUSFlfSWppdXZ1eFJGQnRyT3hsZk1pa3lEWUlUdV9POG01UU1lTVg3eDJMSkJuVmVPRkEwSklaOG1abVNmM0hlQ29JU29URzdsUVJMMmE5b1REWGlxeGdMMGszV0xKTUVTWGlKcjBKZzViUFJzVA?oc=5",
           "pub": "Mon, 28 Dec 2026 16:58:21 GMT",
           "source": "Yahoo Finance"
-        },
-        {
-          "title": "Stocks making the biggest moves Monday: Nvidia, CoreWeave, Coinbase & more - CNBC",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOU1ZsWWNGSGpDdE4zQTZ2aEw2VVF4VDJyc202bzdicDI5NlotREhQRGw1bnAzOHBQOUR5TU5fbVI5NnJQbFVHOVVWSGsyMVI4ajNkMUJ6N0JaVjlZeVFPMnVqSjAzYmhrWDd4QXhSOEEzT2ttWGw3WDd4Mlc2cjEwcGdjaGHSAYoBQVVfeXFMTlIyWUM0Rk5mcUxTeGZGX0F5cWNneDJScU9ibWZyUEdPYTh0RE9laC1KQ1lVamNUXzZuSUtXUlA4Tk95UUx2R0lFbmtXVHFmcmhBTEF2VzhOeERUMkN0MG1ISUYzZ0YtMGtCVzBwemtPcjdWeS1GcURNd3hjR2ZLQi1Penc0SG5ZVF9B?oc=5",
-          "pub": "Mon, 28 Dec 2026 16:02:00 GMT",
-          "source": "CNBC"
         }
       ]
     },
     {
       "symbol": "META",
-      "price": 728.96,
+      "price": 728.545,
       "prev_close": 736.8900146484375,
       "high_52w": 779.8200073242188,
       "currency": "USD",
       "yahoo_name": "Meta Platforms, Inc.",
       "exchange": "NasdaqGS",
-      "day_change_pct": -1.0761463028130176,
-      "drawdown_pct": 6.522018779530121,
+      "day_change_pct": -1.1324640696100163,
+      "drawdown_pct": 6.575236188176003,
       "name": "Meta Platforms",
       "news": [
         {
@@ -80,14 +80,14 @@
     },
     {
       "symbol": "AVGO",
-      "price": 398.62,
+      "price": 397.934,
       "prev_close": 398.3800048828125,
       "high_52w": 495.0,
       "currency": "USD",
       "yahoo_name": "Broadcom Inc.",
       "exchange": "NasdaqGS",
-      "day_change_pct": 0.06024276174656445,
-      "drawdown_pct": 19.470707070707068,
+      "day_change_pct": -0.11195463561070815,
+      "drawdown_pct": 19.609292929292923,
       "name": "Broadcom",
       "news": [
         {
@@ -118,22 +118,16 @@
     },
     {
       "symbol": "AMD",
-      "price": 471.26,
+      "price": 470.82,
       "prev_close": 481.1000061035156,
       "high_52w": 658.52001953125,
       "currency": "USD",
       "yahoo_name": "Advanced Micro Devices, Inc.",
       "exchange": "NasdaqGS",
-      "day_change_pct": -2.0453140674869195,
-      "drawdown_pct": 28.436496078668355,
+      "day_change_pct": -2.1367711438573003,
+      "drawdown_pct": 28.503312574287303,
       "name": "AMD",
       "news": [
-        {
-          "title": "AMD’s 10-Year Return Is Extraordinary. Can AI Fuel Another Run? - The Globe and Mail",
-          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNYWpSaTRTTE9ROVdtZWhFZlRsRVRnc0g2S1ZqRWR0b3l6Z0Npa3lRSVlKb0tPUE16UVlUbHR0d2k2UmFGcXAyQktwSEs0S085OGtGNUQyMHBlRXFxU1dqaXZIa3RVR0JyVXBQN201NFFPMVpZLVBmZ0JBMzdib2d4RHF4NmNxODFkS2phbHpYeWh5WHl0aDJjVThLOW1id1ZLMkFBRVAzUVVDdU5XRFJvM2JSdU9JWHZ2ajhGR3YwS01kaS00S3VJN3VDNjQ5eXhHaXg4aUhMZE9ibUtY?oc=5",
-          "pub": "Mon, 28 Dec 2026 16:00:05 GMT",
-          "source": "The Globe and Mail"
-        },
         {
           "title": "Trump Says China Chip Bill Is ‘Bad And Dangerous’ But Will Let It Pass – NVDA, AMD, INTC Stocks Slip, While USAR, UUUU, MP Shares Gain - Yahoo Finance",
           "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWjNEcGJGRGtIQ1dpWkxLQ2NaTnl6eEJBNFdHd1VBdXp6cEx0cjBJejZDdnRGNDM3UVhFZ0RFbWpHUERTYXJtTm0xYVcza3hCZ3NpU0NGd2lWNlhocDBhRkozQWNSYXhqb2tBdTJ3ZmU2bFJYYlhfc3I4NTNmX053NGg0LVNMRFl6OXdWS0h4UVk0TG9NTFE?oc=5",
@@ -147,6 +141,12 @@
           "source": "The Motley Fool"
         },
         {
+          "title": "AMD’s 10-Year Return Is Extraordinary. Can AI Fuel Another Run? - The Globe and Mail",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNYWpSaTRTTE9ROVdtZWhFZlRsRVRnc0g2S1ZqRWR0b3l6Z0Npa3lRSVlKb0tPUE16UVlUbHR0d2k2UmFGcXAyQktwSEs0S085OGtGNUQyMHBlRXFxU1dqaXZIa3RVR0JyVXBQN201NFFPMVpZLVBmZ0JBMzdib2d4RHF4NmNxODFkS2phbHpYeWh5WHl0aDJjVThLOW1id1ZLMkFBRVAzUVVDdU5XRFJvM2JSdU9JWHZ2ajhGR3YwS01kaS00S3VJN3VDNjQ5eXhHaXg4aUhMZE9ibUtY?oc=5",
+          "pub": "Mon, 28 Dec 2026 16:00:05 GMT",
+          "source": "The Globe and Mail"
+        },
+        {
           "title": "AMD Stock $469: Chip Curbs to Become Law, Lowest Target $500 - FinanceFeeds",
           "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPa2hyMzJfTGNfQUFyTUFnWWR5bmkzUzAzOGdHdGU0dFdxMnZWVlp5R1hHVXplV0kwYWNCdWdpTm5FRzhQXzdEaXlRbDBmU1RYNnYyc2RzLTdfS0NoYXFqYjZfU01LMHpDYkRrdHFFSEYtaFQyZGZFMGYzNDJPRUR5SGpDRUN6SWxTRzAyR3dDVWRaUEE?oc=5",
           "pub": "Mon, 28 Dec 2026 13:25:32 GMT",
@@ -156,14 +156,14 @@
     },
     {
       "symbol": "RKLB",
-      "price": 53.989,
+      "price": 53.951,
       "prev_close": 56.439998626708984,
       "high_52w": 151.0,
       "currency": "USD",
       "yahoo_name": "Rocket Lab Corporation",
       "exchange": "NasdaqGS",
-      "day_change_pct": -4.342662449231716,
-      "drawdown_pct": 64.24569536423841,
+      "day_change_pct": -4.409990586943636,
+      "drawdown_pct": 64.27086092715231,
       "name": "Rocket Lab",
       "news": [
         {
@@ -194,14 +194,14 @@
     },
     {
       "symbol": "IREN",
-      "price": 13.537,
+      "price": 13.555,
       "prev_close": 13.739999771118164,
       "high_52w": 70.70700073242188,
       "currency": "USD",
       "yahoo_name": "IREN LIMITED",
       "exchange": "NasdaqGS",
-      "day_change_pct": -1.4774364956313466,
-      "drawdown_pct": 80.85479533882595,
+      "day_change_pct": -1.346432126636848,
+      "drawdown_pct": 80.82933817077534,
       "name": "IREN",
       "news": [
         {
@@ -211,16 +211,16 @@
           "source": "Yahoo Finance"
         },
         {
-          "title": "Nvidia Will “Retain Ownership” of Chips Wherever There Are Questions. Bad News for IREN, Which Sells It GPU Time - TIKR.com",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNdm56WTRaVFVoTjlHdVlQTm93bGtJZnB1Q0laQmNMNTNRUUhGY056NzhlQ3dSODAzMUVRQUdWWHZhY3RDeVJnM2hqSTZZanB0WkhaMjNoUkF4b2F0SkZMSTJSZjFMMEx6OU9MaEZjNEZQQ0xwbGczTjF1WHdIUHI1MFo2VWJfYzYxNlJKXzNGMjJ6d2drOXAweG8xRmlxeWliZmdkOGV3M29IdHpkREFrM1JLLWdnemlvUXVIZElKbVlUdUhkNG1FeXFuOV9iUjA?oc=5",
-          "pub": "Sun, 27 Dec 2026 22:23:11 GMT",
-          "source": "TIKR.com"
-        },
-        {
           "title": "IREN: A Top AI Turnaround Bet For 2027 (IREN) - Seeking Alpha",
           "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOU19TN0JST3kxWFVlNjMwYTllbkVmQ3EyZEVwSTl2a0t4YnhmSHBjTnYtMWcwc2lKZXJNSkxoRmM4ZmRsNXAyWS13LTVKelFJWmNpN0F2OFNNX3hNV2FKN1VtZzF3WE5Sd216OFV5NVotRjV0VGVzekdwN0l2dFljcTc0WDQ?oc=5",
           "pub": "Mon, 28 Dec 2026 15:41:22 GMT",
           "source": "Seeking Alpha"
+        },
+        {
+          "title": "Nvidia Will “Retain Ownership” of Chips Wherever There Are Questions. Bad News for IREN, Which Sells It GPU Time - TIKR.com",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNdm56WTRaVFVoTjlHdVlQTm93bGtJZnB1Q0laQmNMNTNRUUhGY056NzhlQ3dSODAzMUVRQUdWWHZhY3RDeVJnM2hqSTZZanB0WkhaMjNoUkF4b2F0SkZMSTJSZjFMMEx6OU9MaEZjNEZQQ0xwbGczTjF1WHdIUHI1MFo2VWJfYzYxNlJKXzNGMjJ6d2drOXAweG8xRmlxeWliZmdkOGV3M29IdHpkREFrM1JLLWdnemlvUXVIZElKbVlUdUhkNG1FeXFuOV9iUjA?oc=5",
+          "pub": "Sun, 27 Dec 2026 22:23:11 GMT",
+          "source": "TIKR.com"
         },
         {
           "title": "Dow, S&P 500, Nasdaq Futures Slip Overnight After Trump Lets Tighter Chip Export Controls Move Forward Without His Signature — INTC, USAR, ANT, IREN Stocks In Focus - TradingView",
@@ -325,16 +325,16 @@
           "source": "extraETF"
         },
         {
-          "title": "Norbit ASA (4NK.HA) stock price, news, quote and history - Yahoo Finance UK",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBoR1FPTlBfLU9tSHpjdTlYU1dzV2FYUFNLZHVpaVZ1bEE4ZEFqaEsxU19Zb2hzeG11NnZZS24xXzJWVUYyQkpMZlZkeGkyT01oNWxRLXd1ZnpmNWJQVmVCSldUVnM?oc=5",
-          "pub": "Wed, 23 Dec 2026 07:38:08 GMT",
-          "source": "Yahoo Finance UK"
-        },
-        {
           "title": "Norbit ASA (NORBT) Stock News Today - TipRanks",
           "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0wV0ViWVh0LVYwZXV2azRobkF6VmRWQ3JrWFBUZ0N0TFR1MVNkaE8tTklHcERZd01MWEd3OUNFV0JkN0EwQzBoaDFpUTlVV0NHdVljR3pDelJsV3hlVlN1Qg?oc=5",
           "pub": "Wed, 23 Dec 2026 15:25:17 GMT",
           "source": "TipRanks"
+        },
+        {
+          "title": "Key information relating to the cash dividend to be paid by NORBIT ASA - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQYUlXd1U0VUlXWktaQmc0Q1k3Zm45dXZGUWtXOUdua2s5N1p1SkZDWHcySEFYaW5lTm1uenpkVWRoNmhEWE92VDJYQWRBSnJjMEtDSktkR2xPSUtnUC15M3lnTWRUOEx0N3FwdVdtdGRuaFlTLVJmT2czT2VBRlNpOGVJWHhYUS1VcmhfQlhVcDhJeWxxa29OUEFmRFdRdXh6blRveTd3?oc=5",
+          "pub": "Wed, 11 Nov 2026 08:00:00 GMT",
+          "source": "Yahoo Finance"
         },
         {
           "title": "Norbit ASA Market Cap – OSL:NORBT - TradingView",
