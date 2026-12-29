@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-29T22:30:40.057327+00:00",
-  "updated_at_display": "2026-12-29 22:30 UTC",
+  "updated_at": "2026-12-29T23:00:51.158793+00:00",
+  "updated_at_display": "2026-12-29 23:00 UTC",
   "quotes": [
     {
       "symbol": "NVDA",
@@ -167,6 +167,12 @@
       "name": "Rocket Lab",
       "news": [
         {
+          "title": "What Is Going on With Rocket Lab Stock on Tuesday? - Benzinga",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPb09BRHF5VURfaVhQYTM2RmIzVjB6UkpuRGF4blZyLW95NzlocFk5TWxqRXd6QjZzQVgzYm5mT2tyNG4xTEpIcVhfWkV0UTZqeGJKTk1YMVdVTE9HSmFIVzdldlJBTERvV2hmbHBHMHYwLVZDRkotb19sX29OWTQycFpLNm12VkVKWkVNQWFTTTZSTng0eTJGRkpPcTR2d25GVXJJcQ?oc=5",
+          "pub": "Tue, 29 Dec 2026 14:40:58 GMT",
+          "source": "Benzinga"
+        },
+        {
           "title": "If Wall Street Is Right, This Is Where Rocket Lab Stock Will Be at the End of 2027 - The Motley Fool",
           "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaHRkektTYnNGWkxpazhyMVFfeXpfb25VNTdubXZEajJ3M0F0anRlVm5DVUdZZ1oyMUpGaW9KQXpObk5sUmw3TklPWTRqSUdJeXhLWTRHN25OZnkzR2hmTWdKX2xIcXhTQ3VuWDliVktuUjlvUEdjV3VHNFVOLUtCLWZacE81ajhReFhBMUpGYXZsckEzc1QwX3hoREt0VWZ5c2hCaVFhYlRBOE1ydXpUSXliMGxTNHBVQWtJYzBOVzNlUQ?oc=5",
           "pub": "Tue, 29 Dec 2026 12:11:01 GMT",
@@ -183,12 +189,6 @@
           "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNbUwwaVRPMjJoVTh1VWczYXRXbDd4NlZoZUpsMy1sSVNRa3ctZjdPMlFaMUJIa2k3aVhZTTZnSkhGTU8wLWlJeXozMGJTaEdNWEVGRzBDdFlNNnhIM21rdHJZUVYzcU5wWjQ1TTdRY3NnSEJYWkl2UlEzNHUtRWhST1RwWURnWm9RbkxnVEw1RUF5RDNlQmdVcmlfSVRBMkxJak5VMGl4Tmd3OGJwUG5FZUd4Y1NId01SZlhQemlJV3hzaVp0dS0tZ0FWRmx4MWk2TUEw?oc=5",
           "pub": "Tue, 29 Dec 2026 21:00:00 GMT",
           "source": "TheStreet"
-        },
-        {
-          "title": "Rocket Lab Ends Record 2026 With 26 Successful Launches - StockTitan",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVE5iaHRwSDJSeXpwNnRxQzhNUmUxeGFuUHBOYjhSalVqQk1oUGU4TE5pbE5TUXZ6a1d3NXFWT1RsSllJeFBwYUE1WUxqeFhGUFZuckMzdVhmTC0yRmZKTE80UDBxM19yLVhNTVpkVUJCdnVOWXBubHh5akZwa1hJZVYtNnNCSlM4cWhwTVVLQTNnTmJaUF9nM1JZZWw2WDMtcHNudFlPS0J4RUk0RFNZdXdzR1VmVHJib2c?oc=5",
-          "pub": "Sun, 27 Dec 2026 15:15:00 GMT",
-          "source": "StockTitan"
         }
       ]
     },
@@ -233,12 +233,12 @@
     {
       "symbol": "MILDEF.ST",
       "price": 308.2,
-      "prev_close": 302.3999938964844,
+      "prev_close": 296.8999938964844,
       "high_52w": 308.3,
       "currency": "SEK",
       "yahoo_name": "Mildef Group AB",
       "exchange": "Stockholm",
-      "day_change_pct": 1.917991475059697,
+      "day_change_pct": 3.8059974185972587,
       "drawdown_pct": 0.03243593902044201,
       "name": "MilDef Group",
       "news": [
@@ -271,12 +271,12 @@
     {
       "symbol": "IVSO.ST",
       "price": 214.4,
-      "prev_close": 210.39999389648438,
+      "prev_close": 212.0,
       "high_52w": 332.0,
       "currency": "SEK",
       "yahoo_name": "INVISIO AB",
       "exchange": "Stockholm",
-      "day_change_pct": 1.901143640471592,
+      "day_change_pct": 1.1320754716981158,
       "drawdown_pct": 35.42168674698795,
       "name": "Invisio",
       "news": [
@@ -309,12 +309,12 @@
     {
       "symbol": "NORBT.OL",
       "price": 190.5,
-      "prev_close": 188.60000610351562,
+      "prev_close": 190.8000030517578,
       "high_52w": 244.8000030517578,
       "currency": "NOK",
       "yahoo_name": "NORBIT",
       "exchange": "Oslo",
-      "day_change_pct": 1.0074198488845953,
+      "day_change_pct": -0.1572343013414059,
       "drawdown_pct": 22.181373519132357,
       "name": "Norbit ASA",
       "news": [
