@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-29T15:30:41.296844+00:00",
-  "updated_at_display": "2026-12-29 15:30 UTC",
+  "updated_at": "2026-12-29T15:31:24.120394+00:00",
+  "updated_at_display": "2026-12-29 15:31 UTC",
   "quotes": [
     {
       "symbol": "NVDA",
-      "price": 142.225,
+      "price": 142.14,
       "prev_close": 141.85000610351562,
       "high_52w": 243.37,
       "currency": "USD",
       "yahoo_name": "NVIDIA Corporation",
       "exchange": "NasdaqGS",
-      "day_change_pct": 0.2643594503695093,
-      "drawdown_pct": 41.56017586391092,
+      "day_change_pct": 0.20443699965210937,
+      "drawdown_pct": 41.59510210790155,
       "name": "NVIDIA",
       "news": [
         {
@@ -42,14 +42,14 @@
     },
     {
       "symbol": "META",
-      "price": 727.49,
+      "price": 726.81,
       "prev_close": 729.1099853515625,
       "high_52w": 779.8200073242188,
       "currency": "USD",
       "yahoo_name": "Meta Platforms, Inc.",
       "exchange": "NasdaqGS",
-      "day_change_pct": -0.2221866911864286,
-      "drawdown_pct": 6.710523817384178,
+      "day_change_pct": -0.315451083892857,
+      "drawdown_pct": 6.797723426731639,
       "name": "Meta Platforms",
       "news": [
         {
@@ -65,9 +65,9 @@
           "source": "Seeking Alpha"
         },
         {
-          "title": "Zacks Investment Ideas feature highlights: SpaceX, Anthropic and Meta Platforms - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNX25WTi1PdzVRS3VzM3RpcUFzMEY5cXFFazBXbUFXSkstTWdJWVhnbUJMMnZLR1pmVGxNMWhKbUg0T1hyTkt4VUVJZHVyTTdfSnc4SExzVmtTOF9WMjNvdlFTR2F3NWVFbE1vNURWeUtIcXpzaHJReDEwVks1R1RucThDVUh5QVhtZjZiRUdnR0U2TWhCOTc1bjU5SmkzbXd4X0hHRjVqdW9QUQ?oc=5",
-          "pub": "Tue, 29 Dec 2026 13:25:00 GMT",
+          "title": "Apple vs. Meta: Steady 30% Climb vs. 20% Analyst Upside—Stop Calling Both “Safe” AI Plays - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTU5CV2NLRWt6aXZnMS1hZVJZaXZua21DU3ZTM1Jabi1QWWNDV3dWcFN6WURvQkhOMWhjTFFuNGsxcEUyWV9nUGhwOXRUSmVZaE1MN01ubnRlazBvSHpKck15dXlISDVQeE5QQVdVeDZQclZFZkwtLWNkTzJ5VFZNbHAtMjNuM1kyWWFCckpOXzlUQQ?oc=5",
+          "pub": "Tue, 29 Dec 2026 13:59:27 GMT",
           "source": "Yahoo Finance"
         },
         {
@@ -80,14 +80,14 @@
     },
     {
       "symbol": "AVGO",
-      "price": 405.05,
+      "price": 404.86,
       "prev_close": 404.1199951171875,
       "high_52w": 495.0,
       "currency": "USD",
       "yahoo_name": "Broadcom Inc.",
       "exchange": "NasdaqGS",
-      "day_change_pct": 0.23013087549474676,
-      "drawdown_pct": 18.17171717171717,
+      "day_change_pct": 0.18311513702704207,
+      "drawdown_pct": 18.210101010101006,
       "name": "Broadcom",
       "news": [
         {
@@ -118,14 +118,14 @@
     },
     {
       "symbol": "AMD",
-      "price": 482.38,
+      "price": 482.52,
       "prev_close": 484.1300048828125,
       "high_52w": 658.52001953125,
       "currency": "USD",
       "yahoo_name": "Advanced Micro Devices, Inc.",
       "exchange": "NasdaqGS",
-      "day_change_pct": -0.3614741629649885,
-      "drawdown_pct": 26.747861007571284,
+      "day_change_pct": -0.3325563106137643,
+      "drawdown_pct": 26.72660121351071,
       "name": "AMD",
       "news": [
         {
@@ -156,14 +156,14 @@
     },
     {
       "symbol": "RKLB",
-      "price": 56.23,
+      "price": 56.22,
       "prev_close": 54.20500183105469,
       "high_52w": 151.0,
       "currency": "USD",
       "yahoo_name": "Rocket Lab Corporation",
       "exchange": "NasdaqGS",
-      "day_change_pct": 3.7358142247772492,
-      "drawdown_pct": 62.76158940397352,
+      "day_change_pct": 3.717365742788141,
+      "drawdown_pct": 62.7682119205298,
       "name": "Rocket Lab",
       "news": [
         {
@@ -194,14 +194,14 @@
     },
     {
       "symbol": "IREN",
-      "price": 14.462,
+      "price": 14.435,
       "prev_close": 13.970000267028809,
       "high_52w": 70.70700073242188,
       "currency": "USD",
       "yahoo_name": "IREN LIMITED",
       "exchange": "NasdaqGS",
-      "day_change_pct": 3.521830519448025,
-      "drawdown_pct": 79.5465797584473,
+      "day_change_pct": 3.328559227508804,
+      "drawdown_pct": 79.5847655105232,
       "name": "IREN",
       "news": [
         {
@@ -308,14 +308,14 @@
     },
     {
       "symbol": "NORBT.OL",
-      "price": 190.1,
+      "price": 190.2,
       "prev_close": 188.60000610351562,
       "high_52w": 244.8000030517578,
       "currency": "NOK",
       "yahoo_name": "NORBIT",
       "exchange": "Oslo",
-      "day_change_pct": 0.7953307783357535,
-      "drawdown_pct": 22.344772209905837,
+      "day_change_pct": 0.8483530459729601,
+      "drawdown_pct": 22.30392253721247,
       "name": "Norbit ASA",
       "news": [
         {
