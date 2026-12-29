@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-29T14:30:39.583163+00:00",
-  "updated_at_display": "2026-12-29 14:30 UTC",
+  "updated_at": "2026-12-29T15:00:49.731160+00:00",
+  "updated_at_display": "2026-12-29 15:00 UTC",
   "quotes": [
     {
       "symbol": "NVDA",
-      "price": 141.78,
+      "price": 141.45,
       "prev_close": 141.85000610351562,
       "high_52w": 243.37,
       "currency": "USD",
       "yahoo_name": "NVIDIA Corporation",
       "exchange": "NasdaqGS",
-      "day_change_pct": -0.0493522033862562,
-      "drawdown_pct": 41.74302502362658,
+      "day_change_pct": -0.281992306171443,
+      "drawdown_pct": 41.87862102970786,
       "name": "NVIDIA",
       "news": [
         {
@@ -42,14 +42,14 @@
     },
     {
       "symbol": "META",
-      "price": 725.71,
+      "price": 726.125,
       "prev_close": 729.1099853515625,
       "high_52w": 779.8200073242188,
       "currency": "USD",
       "yahoo_name": "Meta Platforms, Inc.",
       "exchange": "NasdaqGS",
-      "day_change_pct": -0.46631995444734686,
-      "drawdown_pct": 6.938781618323096,
+      "day_change_pct": -0.40940124419269863,
+      "drawdown_pct": 6.885564209677229,
       "name": "Meta Platforms",
       "news": [
         {
@@ -59,35 +59,35 @@
           "source": "The Motley Fool"
         },
         {
-          "title": "Meta Is Up 13.3% in 2026 on Muse Hype. Evercore Sees $45 Billion a Year From It by 2030 - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNajNidDB1LVRVNk1hRkNkVkYySVB4b0tnZVBwZzJrdGhOcTFwbzJCbWN2dXNsTGFhYWl3a0tEZENMdndQc1NOVG8ycG1vVm5GNUhKbWRjYmtlMXFfQTNiYnBIdUczWk1fREk3Rkg0eGdQMnRMSmFKaWlTM00zVUVsR0RWYnFUNjBoY2YxMw?oc=5",
-          "pub": "Sun, 27 Dec 2026 16:37:03 GMT",
+          "title": "Apple vs. Meta: Steady 30% Climb vs. 20% Analyst Upside—Stop Calling Both “Safe” AI Plays - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTU5CV2NLRWt6aXZnMS1hZVJZaXZua21DU3ZTM1Jabi1QWWNDV3dWcFN6WURvQkhOMWhjTFFuNGsxcEUyWV9nUGhwOXRUSmVZaE1MN01ubnRlazBvSHpKck15dXlISDVQeE5QQVdVeDZQclZFZkwtLWNkTzJ5VFZNbHAtMjNuM1kyWWFCckpOXzlUQQ?oc=5",
+          "pub": "Tue, 29 Dec 2026 13:59:27 GMT",
           "source": "Yahoo Finance"
-        },
-        {
-          "title": "Why Is Meta Stock Falling Today? Tech Weakness Weighs On Shares - Benzinga",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQ2lNSnNvdHNocGY3ZXRLWFRPRVFzRmtLakZiVS1zZWlzeU1aZTE1RWdCRjQ5TlBoM1praURQVGdsbXhheG9fOVgwZmx3Zkl0Q0ZPV1paNl9qS3R6ZGRvcW5FekJFam05LVMweFVkYkxiMnAtY3d4YlhfN0J5eUJZUjVWZHZQR0laTXVtVmNqdnpTaFRoUjRKRkJQbVpvbnpmS1J0QWhaTEJESGp5NVc2bUhTbl9kT2xLaGFQeWQyNTU?oc=5",
-          "pub": "Mon, 28 Dec 2026 18:20:16 GMT",
-          "source": "Benzinga"
         },
         {
           "title": "Meta’s 2026 Legal Bill Could Reach $45.8 Billion - 24/7 Wall St.",
           "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQa19CU3hGbDBSQ2d1Ql91QkVUa2tVVlE4NDJENVJFdmhxZEJtUGlBRWJBQVNsM2o4eHQ2NEhHcFBOaE9USDBWamNnLXFQX1pVWUdMRG5NeVd3NnhKN3Q2dU5GMlVFUzdKcE93eGozYmpLOWhyX0lmUW1FeGpzVUNxTVlzTHhNVVFsZDNCclZ5bHRxMlNW?oc=5",
           "pub": "Tue, 29 Dec 2026 14:07:00 GMT",
           "source": "24/7 Wall St."
+        },
+        {
+          "title": "Why Is Meta Stock Falling Today? Tech Weakness Weighs On Shares - Benzinga",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQ2lNSnNvdHNocGY3ZXRLWFRPRVFzRmtLakZiVS1zZWlzeU1aZTE1RWdCRjQ5TlBoM1praURQVGdsbXhheG9fOVgwZmx3Zkl0Q0ZPV1paNl9qS3R6ZGRvcW5FekJFam05LVMweFVkYkxiMnAtY3d4YlhfN0J5eUJZUjVWZHZQR0laTXVtVmNqdnpTaFRoUjRKRkJQbVpvbnpmS1J0QWhaTEJESGp5NVc2bUhTbl9kT2xLaGFQeWQyNTU?oc=5",
+          "pub": "Mon, 28 Dec 2026 18:20:16 GMT",
+          "source": "Benzinga"
         }
       ]
     },
     {
       "symbol": "AVGO",
-      "price": 402.01,
+      "price": 403.48,
       "prev_close": 404.1199951171875,
       "high_52w": 495.0,
       "currency": "USD",
       "yahoo_name": "Broadcom Inc.",
       "exchange": "NasdaqGS",
-      "day_change_pct": -0.5221209399885419,
-      "drawdown_pct": 18.785858585858588,
+      "day_change_pct": -0.15836759500155265,
+      "drawdown_pct": 18.488888888888884,
       "name": "Broadcom",
       "news": [
         {
@@ -118,14 +118,14 @@
     },
     {
       "symbol": "AMD",
-      "price": 478.63,
+      "price": 479.73,
       "prev_close": 484.1300048828125,
       "high_52w": 658.52001953125,
       "currency": "USD",
       "yahoo_name": "Advanced Micro Devices, Inc.",
       "exchange": "NasdaqGS",
-      "day_change_pct": -1.1360594938014272,
-      "drawdown_pct": 27.317319777050958,
+      "day_change_pct": -0.9088477967560672,
+      "drawdown_pct": 27.150278538003587,
       "name": "AMD",
       "news": [
         {
@@ -135,9 +135,9 @@
           "source": "The Motley Fool"
         },
         {
-          "title": "Chip Stocks SanDisk, Micron, Nvidia, and AMD Are Falling in Premarket Today. Here’s Why - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPd0RURFV5eVZtU2dVVDEtSTZRSV9BXy1RNFI5NlYxRlp6WkNCZThjZXNUUG8tV0VnQ1ZwWmtqaENSenRURGp4eVlHa0NXUWFIZFRlMWZmbW9oSjhuaEVLQk5jaldNbEhoZGhnWGVyTG1XN3BwMURDVTVtNWw5VXl0dXY5WVZIMGxjc2lFcUhBdXlrSFNBOEVsRFRSd3lYU3c?oc=5",
-          "pub": "Mon, 28 Dec 2026 19:56:05 GMT",
+          "title": "Is AMD Stock a Buy for 2027? - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNV2JvVS13RHJEd1Z6UkxLQUpWUHZhM2Z6UnNJUWhZa0d2dGd0bGpNX2NmS19HTXZVY0F4RHA2eWJuY3VPdi1jY1NmV2d5b19OUzdRVWZ2bWZZV2ZpQWxlbTEzcUFlbkF1TGt4dVNTNUF6NmtfY3pacnlOLXdGem5RSU51c0owRnl1SFJ3?oc=5",
+          "pub": "Tue, 29 Dec 2026 14:20:02 GMT",
           "source": "Yahoo Finance"
         },
         {
@@ -156,14 +156,14 @@
     },
     {
       "symbol": "RKLB",
-      "price": 54.885,
+      "price": 56.295,
       "prev_close": 54.20500183105469,
       "high_52w": 151.0,
       "currency": "USD",
       "yahoo_name": "Rocket Lab Corporation",
       "exchange": "NasdaqGS",
-      "day_change_pct": 1.2544933972416759,
-      "drawdown_pct": 63.652317880794705,
+      "day_change_pct": 3.855729357706487,
+      "drawdown_pct": 62.71854304635761,
       "name": "Rocket Lab",
       "news": [
         {
@@ -194,20 +194,20 @@
     },
     {
       "symbol": "IREN",
-      "price": 14.62,
+      "price": 14.521,
       "prev_close": 13.970000267028809,
       "high_52w": 70.70700073242188,
       "currency": "USD",
       "yahoo_name": "IREN LIMITED",
       "exchange": "NasdaqGS",
-      "day_change_pct": 4.652825487092384,
-      "drawdown_pct": 79.32312239444748,
+      "day_change_pct": 3.944164083315232,
+      "drawdown_pct": 79.46313681872583,
       "name": "IREN",
       "news": [
         {
-          "title": "“At Least Four Neocloud Acquisitions” Are Coming in 2027, per SemiAnalysis. So Where Does That Leave Nebius and IREN? - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPY0JNSEhOS2lWa0xPeWRwT0xjNTNEaGVzSUZYNWFZbUFMbld6X2F3amE4dVdiWkQ1dmlMbmwweF9NN004VGJXMjdjNkJpbHBQVllQbFZ0bFMySWpvUGRxb2JpOHVnLWRPQnZYQzVDOEZJaFVKNHFtMjF4dlZXQjZOdzlRWmlobG54MlFNM3lpdVBOVTNpRmdKZG9QNG52eVV0V1dSWTVEOA?oc=5",
-          "pub": "Sun, 27 Dec 2026 18:06:27 GMT",
+          "title": "Wondering Why IREN Fell 68%? Here's What Investors Missed - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOT2FScnlieUZtR2ViYW5ieHM5YWR6LW52NWpkRHloY3FGa3NHNEdIbHdxZTVoM2Z5OEhrd2JTN296U1ZXU0piSHJyVTFMMXp1SFFGVnlpTTcxREMxa29SUVVsUFI0SURNdzRhM2N0ME56VHo3WjZIQ1FRZ3lhY2ptdTlOSHFmMUlEWmNmWDBoOVdYaHdXbEE?oc=5",
+          "pub": "Mon, 28 Dec 2026 12:05:52 GMT",
           "source": "Yahoo Finance"
         },
         {
@@ -217,29 +217,29 @@
           "source": "The Motley Fool"
         },
         {
-          "title": "Wondering Why IREN Fell 68%? Here's What Investors Missed - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOT2FScnlieUZtR2ViYW5ieHM5YWR6LW52NWpkRHloY3FGa3NHNEdIbHdxZTVoM2Z5OEhrd2JTN296U1ZXU0piSHJyVTFMMXp1SFFGVnlpTTcxREMxa29SUVVsUFI0SURNdzRhM2N0ME56VHo3WjZIQ1FRZ3lhY2ptdTlOSHFmMUlEWmNmWDBoOVdYaHdXbEE?oc=5",
-          "pub": "Mon, 28 Dec 2026 12:05:52 GMT",
-          "source": "Yahoo Finance"
-        },
-        {
           "title": "IREN: A Top AI Turnaround Bet For 2027 (IREN) - Seeking Alpha",
           "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOU19TN0JST3kxWFVlNjMwYTllbkVmQ3EyZEVwSTl2a0t4YnhmSHBjTnYtMWcwc2lKZXJNSkxoRmM4ZmRsNXAyWS13LTVKelFJWmNpN0F2OFNNX3hNV2FKN1VtZzF3WE5Sd216OFV5NVotRjV0VGVzekdwN0l2dFljcTc0WDQ?oc=5",
           "pub": "Mon, 28 Dec 2026 15:41:22 GMT",
           "source": "Seeking Alpha"
+        },
+        {
+          "title": "This Beaten-Down NeoCloud Stock Could Triple by 2027. Microsoft and Nvidia Are Pouring Billions Into Its AI Future. - Barchart.com",
+          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOTjRBMGdRc0tiWXZMdmdkd2hIN3dBQmM5Y1hqZEs1ZFkzRUZuVWYxcVlxYk15MTB3U1J5VUgydDd2RWVTLUJYNnFCUGxFdGZ5dEpxLW1hbG1hX3ZsZGI3TWtmUzQtejd2QTlDT0c1Z3drVkdQaWZVdEhKdmRGTE5jWkFBREtHOXR4dTM4YjNQWVo1Qm1jY0xrcDdvX0xWZVhDR3YyRHd4SklsYlZsVzQ2VFlZWDVkVVdYUUZxb2R3djZwRUp1UjFERkt6YXlPeVhMR0w1UFVONEFKREVuYkJMQ1dSUTVaTXNhcU9HRkVn?oc=5",
+          "pub": "Mon, 28 Dec 2026 22:08:26 GMT",
+          "source": "Barchart.com"
         }
       ]
     },
     {
       "symbol": "MILDEF.ST",
-      "price": 303.9,
+      "price": 304.4,
       "prev_close": 302.3999938964844,
       "high_52w": 308.4,
       "currency": "SEK",
       "yahoo_name": "Mildef Group AB",
       "exchange": "Stockholm",
-      "day_change_pct": 0.4960337744018192,
-      "drawdown_pct": 1.4591439688715955,
+      "day_change_pct": 0.6613776930829673,
+      "drawdown_pct": 1.297016861219196,
       "name": "MilDef Group",
       "news": [
         {
@@ -270,79 +270,29 @@
     },
     {
       "symbol": "IVSO.ST",
-      "price": 212.4,
+      "price": 213.0,
       "prev_close": 210.39999389648438,
       "high_52w": 332.0,
       "currency": "SEK",
       "yahoo_name": "INVISIO AB",
       "exchange": "Stockholm",
-      "day_change_pct": 0.9505732706910736,
-      "drawdown_pct": 36.024096385542165,
+      "day_change_pct": 1.2357443816252265,
+      "drawdown_pct": 35.8433734939759,
       "name": "Invisio",
-      "news": [
-        {
-          "title": "Invisio (OM:IVSO) Stock May Still Trade At A Discount To Cash Flow - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNUhlR3g0cmtST1VtWTJIcUVEazIydXZLQjZKLUx4M2NjQURSMUZ0MHl3MDNfSEJEeE96bUgtdldXTV96VjJqb25XUXkyMDdTZ2xrRm4yMWlFOXIyREdkSDJCQ2k5dm1GQUxhdmhjLWRvZXhHbWdTVTgwTzNxTkRxbll0QlNLTmlIQm8yYWRjVjcwZzlQ?oc=5",
-          "pub": "Sat, 17 Oct 2026 07:00:00 GMT",
-          "source": "Yahoo Finance"
-        },
-        {
-          "title": "INVISIO AB Market Cap – FWB:ICQ - TradingView",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5OQmhfNWl0cktwbk9hNTcteUoyTGxIbXh2SEFVYTl4aHpQMFdhNEV4UWlDNTNDSzRZX0RrM0c0OVhYcTNIM0JEdE96cEFUd2QzN095OUFwU1VScXhoUTNUanR1SGp5NDgtSGFuM0FHWU0xbTNJ?oc=5",
-          "pub": "Wed, 23 Dec 2026 16:19:13 GMT",
-          "source": "TradingView"
-        },
-        {
-          "title": "Invisio AB (publ) Stock Price Today | IVSO/SEK Live Chart & News - Traders Union",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5VSmItZTVZY1BMSlB1MUI1Tk9WbnZCRWROZ0dOSy04TFF3RElNN3FKR0liODRURmZQM1dOeUxleW00R2NBR3Y0UUFUZVJuX0c3b2NkUEZvcm9qZlhHbEpFQw?oc=5",
-          "pub": "Sat, 19 Dec 2026 02:27:38 GMT",
-          "source": "Traders Union"
-        },
-        {
-          "title": "Invisio AB (publ) Just Missed EPS By 22%: Here's What Analysts Think Will Happen Next - Simply Wall St",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQclBEREE4VDFKcTJ0WEZNS0RDb0I4Slp3eU9VaG5MOWg5VmdoZ2cxVTV6R0Y0MkNsMXo4TmlhZlBPVjdHQnFYMTByaHRhc1NmVDJKWjJrVkVCTFJhYXJLVmVzRFpvWF9qekV3RGJPQWhrS2hrRUNxcms4d3YtR1Q1WWpUSmhkaHV0aWhIYW0yOHNsU3Y3MXp6cjV1a21JLW16Ny0tSi1nSDlWb2FLUmtUZGROdF82QXhnLU44RGR4NXV2SnRhMTlVV0xORW96V3dx0gHWAUFVX3lxTE85emlmbFZZdVJIa2lsZFdzZjVJcFZSbUZpdGxReTdWcDUzZzgwVzY5ZXRveUptUXJJR2JiOFBkVlRWVlVjWmFvM0REZWl1ejV4bU1HYjBrRWNNdUtoSVU2bHl6d2FiWXRVUDNOSGg2cExXUjd2T3B1SGlHTHlkRjlpM0Q3SzlQLTNnRE5ULUQ3T3hXbUtTYXZkRGJFM3BkYTJpTlY4TlRSdC02MHNrTHZaRWt0RnZ3MENvUE9EWmdKSUgxN3UwSEFaTDZqRmUtRUlNbmhBX3c?oc=5",
-          "pub": "Tue, 03 Nov 2026 08:00:00 GMT",
-          "source": "Simply Wall St"
-        }
-      ]
+      "news": []
     },
     {
       "symbol": "NORBT.OL",
-      "price": 189.4,
+      "price": 189.9,
       "prev_close": 188.60000610351562,
       "high_52w": 244.8000030517578,
       "currency": "NOK",
       "yahoo_name": "NORBIT",
       "exchange": "Oslo",
-      "day_change_pct": 0.4241749048752912,
-      "drawdown_pct": 22.63071991875941,
+      "day_change_pct": 0.68928624306134,
+      "drawdown_pct": 22.42647155529257,
       "name": "Norbit ASA",
-      "news": [
-        {
-          "title": "Norbit ASA Stock | Price | Dividend | News (A2PMG8, NO0010856511) - extraETF",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1yS3VMcUJRMHNXNTV1YXdYR3UtS0JTOXFXSlhwbkJuYnlZX1dKTkI5LV9xa1RWbzYySWFYR25OVEpOR05wLUFsR3gzYmtkbE1XUEo0dFBMSmxIaXlKckxv?oc=5",
-          "pub": "Wed, 23 Dec 2026 13:31:50 GMT",
-          "source": "extraETF"
-        },
-        {
-          "title": "Key information relating to the cash dividend to be paid by NORBIT ASA - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQYUlXd1U0VUlXWktaQmc0Q1k3Zm45dXZGUWtXOUdua2s5N1p1SkZDWHcySEFYaW5lTm1uenpkVWRoNmhEWE92VDJYQWRBSnJjMEtDSktkR2xPSUtnUC15M3lnTWRUOEx0N3FwdVdtdGRuaFlTLVJmT2czT2VBRlNpOGVJWHhYUS1VcmhfQlhVcDhJeWxxa29OUEFmRFdRdXh6blRveTd3?oc=5",
-          "pub": "Wed, 11 Nov 2026 08:00:00 GMT",
-          "source": "Yahoo Finance"
-        },
-        {
-          "title": "Norbit ASA (NORBT) Stock News Today - TipRanks",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0wV0ViWVh0LVYwZXV2azRobkF6VmRWQ3JrWFBUZ0N0TFR1MVNkaE8tTklHcERZd01MWEd3OUNFV0JkN0EwQzBoaDFpUTlVV0NHdVljR3pDelJsV3hlVlN1Qg?oc=5",
-          "pub": "Wed, 23 Dec 2026 15:25:17 GMT",
-          "source": "TipRanks"
-        },
-        {
-          "title": "NORBIT ASA (NORBT) Issues 86,208 Shares Under Employee Program - TradingView",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOb1o2SHNHU0E3OFBUSDJMM0tWWVI5eXVUYS05LWNKSjUtOUNSdzRsaEh5cFM5eHdLejg2bFd1Tk4tWEY3clRkMWt1WnhqSnNLblhSRE9SQmpoYzBvdWQxZ0EzeFVsMHZpXzBkR3BGRS1NMVp3T0YtcWdUek1ZenlsZkM1WUpELXpITWNGQXoxN21feHpvaDNWbXdHZXlQb2JpMUtzQy14bG04RGJmSW5kT0pVLTAxSkZGMmlmQmdSWQ?oc=5",
-          "pub": "Thu, 17 Dec 2026 08:00:00 GMT",
-          "source": "TradingView"
-        }
-      ]
+      "news": []
     }
   ],
   "config": {
