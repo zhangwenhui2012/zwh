@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-30T18:30:42.247303+00:00",
-  "updated_at_display": "2026-12-30 18:30 UTC",
+  "updated_at": "2026-12-30T19:00:49.493795+00:00",
+  "updated_at_display": "2026-12-30 19:00 UTC",
   "quotes": [
     {
       "symbol": "NVDA",
-      "price": 136.695,
+      "price": 136.15,
       "prev_close": 140.11000061035156,
       "high_52w": 243.37,
       "currency": "USD",
       "yahoo_name": "NVIDIA Corporation",
       "exchange": "NasdaqGS",
-      "day_change_pct": -2.437371062361742,
-      "drawdown_pct": 43.8324362082426,
+      "day_change_pct": -2.8263511477416876,
+      "drawdown_pct": 44.056375066770755,
       "name": "NVIDIA",
       "news": [
         {
@@ -27,29 +27,29 @@
           "source": "TheStreet"
         },
         {
-          "title": "Elon Musk says SpaceX pays 'same price as everyone else' for Nvidia chips - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPR3hkNG1kZHdIZHlrd3NXZEpnNm5HWVlSQXZzMjhDUHRXcThDZldDdXZYZUsxc0lHaTlYcUl3cTlBczJQZHlsN3RWUTRtVW5mdEpseGxMZEFZdjJOemszbmhhVExIOS1RZFNMQmdMU1JRSGhIb2ltWTIxVnFrczlLNEtJbXhEeDZIcXkwR3R1NHNRbFZMa2VlSVFleE9VZWhqeGdqSjIzOVVac0tlMXFTOTFaWjI0TXBrTGNoSHhWMWg4X3RlU09RUm9teGxoQXhq?oc=5",
-          "pub": "Tue, 29 Dec 2026 12:36:58 GMT",
+          "title": "Jensen Huang Wants Nvidia to Get Paid for the Same AI Chip for Years. Here’s the Catch for NVDA Stock. - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWkdsbEsxSkFqanUyNlRWaktVdWRSOXliNVN3TVBmUjA4ZFZKbkRqYnBaT015YlE1UW55MDF2am1ydWpabU9VZUtBZC1xRVBrMHJ4VUFud0ZFNC1FMTJjMWx1TWROd01sU2lfZ25pUGtoanNmQWhmSDNlUjVqZHFwWUNXYzMwTFpCR0hNdUdYeGx6ZlloX2VrVWNPUQ?oc=5",
+          "pub": "Wed, 30 Dec 2026 16:19:46 GMT",
           "source": "Yahoo Finance"
         },
         {
-          "title": "‘NVIDIA Is Rigorous About Consistent Pricing,’ Says Elon Musk, Pushing Back on Talk of a SpaceX Discount. NVDA Stock Has Lost 25% This Year - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNLVR6M2QyTVljOVRvMkZxMWdCSnRvdXJQYmdBWm05UTM1SzJHeTJQdWYzS2dJUUdqYmVTWUpiQTNTd01nTWlQWllaMlN1d2FLdmhJbHJ0bjhpdmg5R2daZGVDVTIwdzFkVHJ1VTlVSVZvR2Jad3ROa1N0ZVJxbGdkc0k4MHlMN01QbURfOU9VUDdmVU8xMG1kQ0RBeHVVUHk4OGRJZWFlRQ?oc=5",
-          "pub": "Tue, 29 Dec 2026 19:55:44 GMT",
-          "source": "Yahoo Finance"
+          "title": "Jensen Huang’s Family Still Holds $115 Billion of Nvidia After a $126 Million Gift - 24/7 Wall St.",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNX1JKdVl0MVZLMzB5YlRmd19GakJSb2ppbEVLblpTTlBhQ0dNb1FfVGR5a2V6X19sTUtyWGNBN1ZQSWtKSE5RZ1pSMzhCeDQzOUhFQzlPZC02NlNJSkROYndxcW01T1RLV3Zsby1qZnlvMlhES253T1RxZl90QUxGYkdWa0RfOVBKcGpNT1UtZjhzMVBrZmk1eS1PQVNzMDc5VUdJN2NmLTdhMFhRaXFMQnhMdVpMTzhYWDV3N2VpUlY?oc=5",
+          "pub": "Tue, 29 Dec 2026 12:32:00 GMT",
+          "source": "24/7 Wall St."
         }
       ]
     },
     {
       "symbol": "META",
-      "price": 703.23,
+      "price": 701.7,
       "prev_close": 722.0700073242188,
       "high_52w": 779.8200073242188,
       "currency": "USD",
       "yahoo_name": "Meta Platforms, Inc.",
       "exchange": "NasdaqGS",
-      "day_change_pct": -2.6091663042527293,
-      "drawdown_pct": 9.8214981155742,
+      "day_change_pct": -2.8210571160134488,
+      "drawdown_pct": 10.017697236605965,
       "name": "Meta Platforms",
       "news": [
         {
@@ -80,14 +80,14 @@
     },
     {
       "symbol": "AVGO",
-      "price": 395.045,
+      "price": 392.97,
       "prev_close": 397.9800109863281,
       "high_52w": 495.0,
       "currency": "USD",
       "yahoo_name": "Broadcom Inc.",
       "exchange": "NasdaqGS",
-      "day_change_pct": -0.7374769851013788,
-      "drawdown_pct": 20.19292929292929,
+      "day_change_pct": -1.2588599547780321,
+      "drawdown_pct": 20.612121212121206,
       "name": "Broadcom",
       "news": [
         {
@@ -97,9 +97,9 @@
           "source": "The Motley Fool"
         },
         {
-          "title": "Nvidia, Micron or Broadcom: Where Would $1,000 Go the Furthest? - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdktKZFdKckV1RXp5T3V5YVBUZ18tSVl2dUM2MzBuVEpuczR5NVZBZ3lFVXpkZG9jenJKWEJHZ0ZfeEh0MDZIeGNwbXZuQjNGSUc4aDM4QlA3NWdBMnNkMVZUTTRpRk9sUFh3ai11TVdwZWFudERZWEFWcmt4bGNtSHRfWVo3ZVBiNTY3NEt3ckxPSlpNQmFqTlBWNA?oc=5",
-          "pub": "Wed, 30 Dec 2026 17:03:10 GMT",
+          "title": "Broadcom, not Nvidia, is financing Oracle's $15.7 billion AI chip deal: Report - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPeGw5VHdTSDZZcjdGQnhmUkJ3VjVoTkJkQzJWXzhPSEhMeENMM0RlYm03dW5ra2NRcl9ySmozaFUwQ09vZHR1NjRZekxqS2NveGhhT2pSWXFUMk0xYlRtdnc4Rno4cy1sakJQLUp2OWVjWEtuSHI4VWk3VGV6enBIcGlwQ0RBZGNySWFMemduQTdPU2hvZkFZNXFIcVMtWGN0T0I2N2E3cl92LUpoLTkxOTEyUXppNWtEcGVZMDBJa3Badm1iQlJsZ1BxNko?oc=5",
+          "pub": "Wed, 30 Dec 2026 12:59:58 GMT",
           "source": "Yahoo Finance"
         },
         {
@@ -109,23 +109,23 @@
           "source": "Yahoo Finance"
         },
         {
-          "title": "Is Broadcom Stock a Buy Right Now? - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRUtVSnVKdmtjM2Nnb2N1cTA5QWlSVS16emlyNXJuRmNkeEhyenA3cHU2a1hoWGE0WXFXVHNoc1F4T0QtWURqakl0WGhGUTNtSWFaT0VWaEhTTXBBajlOQkZiNjhLMC1nNmxZLWhfNDB5VVNBZTVlU19uYzJtazhHdjBCalN1Tk83LXZZOFVSYnk?oc=5",
-          "pub": "Mon, 28 Dec 2026 18:35:02 GMT",
-          "source": "Yahoo Finance"
+          "title": "Broadcom (AVGO) and Oracle (ORCL) Stocks Rise amid Reports of a $15.7B Chip Deal - TipRanks",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNa204eTU5OXFoNTNhdkprd3VFWDdzOG5KOFBOM0Z5ZzJpM3Zad25QNjlMZ1dCSDV4ZWxyS0QzZlhhZFpOWkJHNDd4V2lQR2Rib2Y5Z1doWDNKWmM4eWQtamo5TDBmYVBSczJ6TkFMeU9BQVZJSmxzYnU3bVM2eWw5YV9TZmZqOFF3NFc2Smh5eV9fWHpSd1hrT0xraVlYMFBUUU1FUTM2M1I?oc=5",
+          "pub": "Wed, 30 Dec 2026 15:48:54 GMT",
+          "source": "TipRanks"
         }
       ]
     },
     {
       "symbol": "AMD",
-      "price": 473.32,
+      "price": 472.32,
       "prev_close": 476.95001220703125,
       "high_52w": 658.52001953125,
       "currency": "USD",
       "yahoo_name": "Advanced Micro Devices, Inc.",
       "exchange": "NasdaqGS",
-      "day_change_pct": -0.7610886076370548,
-      "drawdown_pct": 28.123673394634185,
+      "day_change_pct": -0.9707541856653716,
+      "drawdown_pct": 28.275529066495437,
       "name": "AMD",
       "news": [
         {
@@ -135,16 +135,16 @@
           "source": "The Motley Fool"
         },
         {
-          "title": "Nvidia vs. AMD: My Prediction Is That a $5,000 Investment in This One Will Be Worth More by Year-End 2027 - The Motley Fool",
-          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOLTBmNnNkM0Fhd0hkalNYZmNfMkZSWi03X3l2RF81RHVIRlV2SW9HVG9DdFNENHJHbTdqbjZxdzNxZG11X0hSVk9obFBKcndIbHVYUTJPUnB3aHpIa0xMWk00a2dNMFRjZGhaNDhpNzVfQnJneHJVQm1uNkFETFBpX25zcFR4WWxtZWtMNVVYQzluMUJxUVhuUE55V2R0ZHZTU1F4djEzUTNDMllFMHJUd3hFUENXWTlDazBNdUZRNVQyTEpWZDdzaWp1Y3BmdjRaWGMwN2ppaExlZ1BEMUkwQ2s4Uno?oc=5",
-          "pub": "Wed, 30 Dec 2026 16:15:01 GMT",
-          "source": "The Motley Fool"
+          "title": "Export Curbs To China Change The Bull Case For AMD Stock? - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbDhIenhXY1B0VDd4YXg3Zm1JY0FiTWRGOFdwN1B5ZEkzTjM3bEluem1laF94Ym10a1hQdFFqRVlkclYxSjZFdVY4NmdqTHc0NW8zRmIzRGRCdlo5SnVEUzdLZ3RnN0pYSk5wUFZ4SWQ4SkJtTWRJSFNObXhXaEZDMHVKaE9rbjcyQUUwOHVvOEVva0FsX3VNT1p3?oc=5",
+          "pub": "Tue, 29 Dec 2026 16:07:14 GMT",
+          "source": "Yahoo Finance"
         },
         {
-          "title": "Nvidia Rivals Google and AMD Can Win Big From the Huang Turmoil in 2027 - Barron's",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9XU3FzcjgtS3VHOHR5dDl6Z1ZZLVhZNGFWQWk5cmJxNk5mQkhnTEpRQ2ZUR1VtSFhKem12SFQxNDdhdWJZUV9BR2NTdVUySnVSQ1dNMFByQk9sb0dOaEVlYzRHdWVwMEE5aF9rR2N6d1gzUUJMQzhQUzhNOA?oc=5",
-          "pub": "Wed, 30 Dec 2026 14:58:00 GMT",
-          "source": "Barron's"
+          "title": "AMD Stock Investors May Have a Much Cheaper Alternative in 2027 - BeInCrypto",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE16c0daMmU2LW4wWk5Oc3BhdElJSnVady00OVBWOTByY2gtUThKWnNBYzlFSl9nV0Y0VEhaNjg4c3hycEZaVnQ1ZlNsY3BpOS1mQWZxenpBZ1JYMXVYQ2lTeXF1ODd6V1FYdVVua19qOVBQQVdXVkNR?oc=5",
+          "pub": "Tue, 29 Dec 2026 04:00:00 GMT",
+          "source": "BeInCrypto"
         },
         {
           "title": "Dear AMD Stock Fans, Mark Your Calendars for January 1 - Barchart.com",
@@ -156,14 +156,14 @@
     },
     {
       "symbol": "RKLB",
-      "price": 52.49,
+      "price": 52.44,
       "prev_close": 53.66999816894531,
       "high_52w": 151.0,
       "currency": "USD",
       "yahoo_name": "Rocket Lab Corporation",
       "exchange": "NasdaqGS",
-      "day_change_pct": -2.1986178669707583,
-      "drawdown_pct": 65.23841059602648,
+      "day_change_pct": -2.2917797855581443,
+      "drawdown_pct": 65.27152317880794,
       "name": "Rocket Lab",
       "news": [
         {
@@ -194,27 +194,27 @@
     },
     {
       "symbol": "IREN",
-      "price": 13.325,
+      "price": 13.17,
       "prev_close": 14.119999885559082,
       "high_52w": 70.70700073242188,
       "currency": "USD",
       "yahoo_name": "IREN LIMITED",
       "exchange": "NasdaqGS",
-      "day_change_pct": -5.630310849875794,
-      "drawdown_pct": 81.1546242069776,
+      "day_change_pct": -6.72804456982095,
+      "drawdown_pct": 81.37383870963565,
       "name": "IREN",
       "news": [
         {
-          "title": "IREN Limited Stock 12‑Month Price Target Raised to $48.3, Implies 242% Upside - TradingView",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOUmRxLXFiX2JDZ2h1SE9ZRWRUb3YxdV9BZG9WUkJINHJydnFtdEk3aGlmTjFIQzFQRkVDeVNYY3E0OEVlUE5JU3FHejFwcGdiVV8tall1RVl0alJMWlA5aVlqVTd5WnRxWDNyUlpXdnNkY3VVdWY1ZGVIMVY2OFhrSmVWN1pYRlR6SkQ1WXRVMzlwZ2xVR0s0OElzd3FoNHU2UmNUeWtydkZnVGR1RlZFRjdDU3NhR1pWZkwxT0szc0NhNmJwbGRDMTFWeEd4QUltaXc?oc=5",
-          "pub": "Wed, 30 Dec 2026 07:20:00 GMT",
-          "source": "TradingView"
+          "title": "Will Iren Ever Return to Its All-Time High? - The Motley Fool",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPc012Q09xOEdZcTdPSDJYemlWbkMxTXlfcjZRSi05Tm1ILTIyZ2tNbDZfaThtWldxWDVJY0lIam9kOFBWZ3F5SHVKVDNfb3B6d0hhaEVMckh0d1ZoWnFERGNTSGVhblZOUU5IY2xhbUtia2NtWjNyeEh5RHNDQURfQUlXd3M0czVGX2lkQ0hn?oc=5",
+          "pub": "Tue, 29 Dec 2026 02:30:00 GMT",
+          "source": "The Motley Fool"
         },
         {
-          "title": "IREN Is Sliding 6% Today and Has Lost 65% This Year as Cipher and Other Data Center Stocks Fall. Can IREN Hit $20 by 2028? - 24/7 Wall St.",
-          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPNHZ5a1pnZzFaeFBiSG9QRnhfaEk3d0toZno2LWUyelRjek9ZOFRjSlpDWUZMMmU5SWJMMWgzVHUyWndnZ0ZwLWgwaml4RjB3SmNOR2F1RU5xTGFTeF9xMTVzMHk4aUNVX2xPeXk0ZEpxVXhlaHVzb3VDSHdGa0R0c1lkOXpQZHllcWREbmRHRk1sQktxV1RuVGxaZjJleUJqa3lDaENvQWgzYURRQXJBaXI4a2FBZDdKTXRIVC1JZTdMMlZQLWd1dGQ3NkdKNmcyQXktTldaQnBpaXJCWEZMV3JoMm56YmxUTnFiVEgyTjlweDA?oc=5",
-          "pub": "Wed, 30 Dec 2026 17:53:00 GMT",
-          "source": "24/7 Wall St."
+          "title": "Neocloud Stocks CRWV, NBIS, and IREN Draw Attention amid M&A Speculation - TipRanks",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPck5IMlhPeDM4RFg2aWVpdmVOR01ET3FPUjJjRUdIZ2h2VzhDQWtWQTRMS3ltLTJyOTNiUXM3Yy1tOGtTSFc3SjZOVi1JN3RrNkI0WS1WWlZ3dkJHV0dwbmNIZ1BGX0FPUEoxejlSc1JMSmhST3RyMDhBcG05bWJJSC1HT1ZzUmJRSHlJa2YtSVZkOW9lME5qVzc5OTZyY1Zi?oc=5",
+          "pub": "Wed, 30 Dec 2026 10:06:41 GMT",
+          "source": "TipRanks"
         },
         {
           "title": "Why is IREN stock sliding today? - Investing.com",
@@ -223,10 +223,10 @@
           "source": "Investing.com"
         },
         {
-          "title": "IREN stock climbs on neocloud M&A speculation - StreetInsider",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVjBmRHdxTW0walpLb2tBN3pqNEtzQXNGb1VvU3ZoMFpYUkdpWDAwZGFzSE1oMkl2SmY2MUdzZmwyQ1NIZVVYNlc4LVpEWDU1R2ZUXzFKY09NbWVpaEk1LWw5S3I1dFlLaWM2c0N3NGpEVER5dHVGZFRucGtUd0xzbHlCT19LaWxCT0NtUUMzbEhacHMxY2VaUFR2cXA2YW8tSFdB?oc=5",
-          "pub": "Wed, 30 Dec 2026 06:30:28 GMT",
-          "source": "StreetInsider"
+          "title": "IREN Is Sliding 6% Today and Has Lost 65% This Year as Cipher and Other Data Center Stocks Fall. Can IREN Hit $20 by 2028? - 24/7 Wall St.",
+          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPNHZ5a1pnZzFaeFBiSG9QRnhfaEk3d0toZno2LWUyelRjek9ZOFRjSlpDWUZMMmU5SWJMMWgzVHUyWndnZ0ZwLWgwaml4RjB3SmNOR2F1RU5xTGFTeF9xMTVzMHk4aUNVX2xPeXk0ZEpxVXhlaHVzb3VDSHdGa0R0c1lkOXpQZHllcWREbmRHRk1sQktxV1RuVGxaZjJleUJqa3lDaENvQWgzYURRQXJBaXI4a2FBZDdKTXRIVC1JZTdMMlZQLWd1dGQ3NkdKNmcyQXktTldaQnBpaXJCWEZMV3JoMm56YmxUTnFiVEgyTjlweDA?oc=5",
+          "pub": "Wed, 30 Dec 2026 17:53:00 GMT",
+          "source": "24/7 Wall St."
         }
       ]
     },
