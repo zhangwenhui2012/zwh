@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-30T16:00:51.088545+00:00",
-  "updated_at_display": "2026-12-30 16:00 UTC",
+  "updated_at": "2026-12-30T16:30:41.267194+00:00",
+  "updated_at_display": "2026-12-30 16:30 UTC",
   "quotes": [
     {
       "symbol": "NVDA",
-      "price": 137.725,
+      "price": 137.079,
       "prev_close": 140.11000061035156,
       "high_52w": 243.37,
       "currency": "USD",
       "yahoo_name": "NVIDIA Corporation",
       "exchange": "NasdaqGS",
-      "day_change_pct": -1.702234387239993,
-      "drawdown_pct": 43.40921231047376,
+      "day_change_pct": -2.163300690277507,
+      "drawdown_pct": 43.67465176480256,
       "name": "NVIDIA",
       "news": [
         {
@@ -27,29 +27,29 @@
           "source": "TheStreet"
         },
         {
-          "title": "Broadcom, not Nvidia, is financing Oracle's $15.7 billion AI chip deal: Report - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPeGw5VHdTSDZZcjdGQnhmUkJ3VjVoTkJkQzJWXzhPSEhMeENMM0RlYm03dW5ra2NRcl9ySmozaFUwQ09vZHR1NjRZekxqS2NveGhhT2pSWXFUMk0xYlRtdnc4Rno4cy1sakJQLUp2OWVjWEtuSHI4VWk3VGV6enBIcGlwQ0RBZGNySWFMemduQTdPU2hvZkFZNXFIcVMtWGN0T0I2N2E3cl92LUpoLTkxOTEyUXppNWtEcGVZMDBJa3Badm1iQlJsZ1BxNko?oc=5",
-          "pub": "Wed, 30 Dec 2026 12:59:58 GMT",
-          "source": "Yahoo Finance"
+          "title": "Nvidia Rivals Google and AMD Can Win Big From the Huang Turmoil in 2027 - Barron's",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9XU3FzcjgtS3VHOHR5dDl6Z1ZZLVhZNGFWQWk5cmJxNk5mQkhnTEpRQ2ZUR1VtSFhKem12SFQxNDdhdWJZUV9BR2NTdVUySnVSQ1dNMFByQk9sb0dOaEVlYzRHdWVwMEE5aF9rR2N6d1gzUUJMQzhQUzhNOA?oc=5",
+          "pub": "Wed, 30 Dec 2026 14:58:00 GMT",
+          "source": "Barron's"
         },
         {
-          "title": "Nvidia Stock: Could a US-China 'AI Hotline' Be the Next Catalyst? - Microsoft (NASDAQ:MSFT) - Benzinga",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPV0F5Uk1TOU95U19xRGNsQ1lGVlFYVlRKTE1TdjNKYm1ZTDZYdWFkSE1ETWtHT3hJNmloeGVRYlJWR2IxRWNzYTdyaVk1WXU2UWxxcHBYbG11cEczOTRYZ01ZbWtjVTgzVV8yTlZCYzlhTDVaLXVicTlGc3hxOVNqcHY1T1ozWXctMGl2Zk1ORGZJd3M?oc=5",
-          "pub": "Wed, 30 Dec 2026 14:31:49 GMT",
-          "source": "Benzinga"
+          "title": "Jensen Huang Wants Nvidia to Get Paid for the Same AI Chip for Years. Here's the Catch for NVDA Stock. - 24/7 Wall St.",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOWVRIUWpWMFZhblhvRFZOVFY3SGxrWkhzVm5DQXRsWmhUZGdqQXN1VDdNMmQwWUtzYnRNTXdiOXZZZWlibjduX0pxZnVaWUZWU1lsZURkcS1rVDNQSjJNT2pic3RsdVFTUExZZC1kTTVQQzB6U3RXZU5sM1dlSVBwZ0RMXzR6VmlJck0yd3AzOWVzUS1yNG51YkNac3Z2SkozdDlSa0IxcnFLbmlGU3RkcjVsd3RQSEMzZ3NFSko5VklzWWFvQWRMcllYU281V0dnd28zVVd1dEREeE0?oc=5",
+          "pub": "Wed, 30 Dec 2026 16:19:00 GMT",
+          "source": "24/7 Wall St."
         }
       ]
     },
     {
       "symbol": "META",
-      "price": 709.76,
+      "price": 708.23,
       "prev_close": 722.0700073242188,
       "high_52w": 779.8200073242188,
       "currency": "USD",
       "yahoo_name": "Meta Platforms, Inc.",
       "exchange": "NasdaqGS",
-      "day_change_pct": -1.7048218592870326,
-      "drawdown_pct": 8.984125396399396,
+      "day_change_pct": -1.916712671047752,
+      "drawdown_pct": 9.180324517431162,
       "name": "Meta Platforms",
       "news": [
         {
@@ -80,14 +80,14 @@
     },
     {
       "symbol": "AVGO",
-      "price": 397.52,
+      "price": 396.061,
       "prev_close": 397.9800109863281,
       "high_52w": 495.0,
       "currency": "USD",
       "yahoo_name": "Broadcom Inc.",
       "exchange": "NasdaqGS",
-      "day_change_pct": -0.11558645500513492,
-      "drawdown_pct": 19.692929292929296,
+      "day_change_pct": -0.4821877816356135,
+      "drawdown_pct": 19.98767676767677,
       "name": "Broadcom",
       "news": [
         {
@@ -97,35 +97,35 @@
           "source": "The Motley Fool"
         },
         {
+          "title": "5 Stocks I Like More Than Nvidia for 2027 - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUms1WHlmMExmWVlNSmpqQ1dNM05Zc2lKY0czVHkxMDItbG80a2lIbXFHeWtJb1pEbUZEMGFISl9IemwzSnF5Q1BxOFZ1RzBHWnp5d0ZZRWN0OVl5dmhQbVVpQ0tRWkh2TEJHenpOck85a1RMNktfM0stWEZqR29DWEFxc0tmTTY2N3lOZFhxdXRHX3Q5?oc=5",
+          "pub": "Wed, 30 Dec 2026 05:26:30 GMT",
+          "source": "Yahoo Finance"
+        },
+        {
+          "title": "$10,000 in Nvidia Stock vs. $10,000 in Broadcom: Which Could Be Worth More by 2030? - 24/7 Wall St.",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZnBuUnRpUEtpMVJZc0ZVb2RVZmktMjFhOS1GT003aWVxendpakN0UHh4clAzRkFzdlZ2Snd4SUpuczI3RGswUF9ueElJWXNZY0ZaZ3k5Y1FyaDdudkh3SWJ0alNST1ZxZGNSNm15VlowdGk4am1pZzBncFVZQk91d01pVlB1a3RZR1FHakM2bXhLa0tzdWdUOV9qc2djZTBDTzJTQm9MUm1BMVRzZE1ESXF3cEl2VUNld3lTTw?oc=5",
+          "pub": "Tue, 29 Dec 2026 18:03:00 GMT",
+          "source": "24/7 Wall St."
+        },
+        {
           "title": "Broadcom, not Nvidia, is financing Oracle's $15.7 billion AI chip deal: Report - Yahoo Finance",
           "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPeGw5VHdTSDZZcjdGQnhmUkJ3VjVoTkJkQzJWXzhPSEhMeENMM0RlYm03dW5ra2NRcl9ySmozaFUwQ09vZHR1NjRZekxqS2NveGhhT2pSWXFUMk0xYlRtdnc4Rno4cy1sakJQLUp2OWVjWEtuSHI4VWk3VGV6enBIcGlwQ0RBZGNySWFMemduQTdPU2hvZkFZNXFIcVMtWGN0T0I2N2E3cl92LUpoLTkxOTEyUXppNWtEcGVZMDBJa3Badm1iQlJsZ1BxNko?oc=5",
           "pub": "Wed, 30 Dec 2026 12:59:58 GMT",
           "source": "Yahoo Finance"
-        },
-        {
-          "title": "Broadcom Stock Could Have Another 50% Rally Ahead. Here’s My Price Prediction - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNUE0UUVZbE01OGVHOHl0RHNYTTZESjhNOXJzdWR4djNXRVhHRzFvMURYWGVLd0VuXzZ0YS1ydlRndWdJbElrZ0N1TW5lMm56a2tiLW1oS0cxLXZCZEUzNkg2a2x4bVZJRm1qY0Jmcjk3bkY4VTVaNjRFSGVyZTZuNjlYMnVmRkYxdFhBS2tUM25KWVdqRUZ4UTNuU00?oc=5",
-          "pub": "Wed, 30 Dec 2026 14:04:48 GMT",
-          "source": "Yahoo Finance"
-        },
-        {
-          "title": "Are Computer and Technology Stocks Lagging Broadcom (AVGO) This Year? - Yahoo Finance Australia",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSXd6T3RneWxKYmlCRGVyRlRLM1dMMmJfYkNRazA0ZHlRaW5PNlVBeGphbnppRVR0TlRiZzFVZGMtNlBSeDR0QVRRU3VkR0NfY2tTeHpSQlMxcGdMRU5laFBfcm1wVUNMdDYxTFQzR0t5RjBPYmQzS25rdjY5TDZKcDlHVmkwU1FvSGlzUmNHWVBnNnhRbERJ?oc=5",
-          "pub": "Wed, 30 Dec 2026 13:40:02 GMT",
-          "source": "Yahoo Finance Australia"
         }
       ]
     },
     {
       "symbol": "AMD",
-      "price": 479.275,
+      "price": 476.38,
       "prev_close": 476.95001220703125,
       "high_52w": 658.52001953125,
       "currency": "USD",
       "yahoo_name": "Advanced Micro Devices, Inc.",
       "exchange": "NasdaqGS",
-      "day_change_pct": 0.48746990952156893,
-      "drawdown_pct": 27.219372868700457,
+      "day_change_pct": -0.11951193887040461,
+      "drawdown_pct": 27.65899503873877,
       "name": "AMD",
       "news": [
         {
@@ -156,20 +156,20 @@
     },
     {
       "symbol": "RKLB",
-      "price": 52.95,
+      "price": 52.66,
       "prev_close": 53.66999816894531,
       "high_52w": 151.0,
       "currency": "USD",
       "yahoo_name": "Rocket Lab Corporation",
       "exchange": "NasdaqGS",
-      "day_change_pct": -1.3415282159668809,
-      "drawdown_pct": 64.93377483443709,
+      "day_change_pct": -1.8818673437736837,
+      "drawdown_pct": 65.12582781456953,
       "name": "Rocket Lab",
       "news": [
         {
-          "title": "Rocket Lab Stock Could Be Headed for a Breakout. Here’s My 2027 Price Prediction - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZGJRYktTV3BxN0RYRndJV3pPV0VOOUZUMmpQbnZkdHlCaVlSaDE3OUdMU0ZueGFlZkFGT1FMaWU3OWs2SGNzQlEtOWFUN3hCNkFTWHFUbW1rcjZyOFZmTHpBQWRhdVVTRVJvTnNrTmp4dGdfcF9tazZ1Tm1CZFZ4WUV6T2hVbExTSWQtcnVOdWt1WFh0TjBYS0tn?oc=5",
-          "pub": "Wed, 30 Dec 2026 12:17:53 GMT",
+          "title": "If Wall Street Is Right, This Is Where Rocket Lab Stock Will Be at the End of 2027 - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQWRvT0JzdDRWNWJzSDZTZDJ3a19tcV9RdktsYV9JTzd3bGRlNTZvNF9mVGVtREhCVGRHbGthMXdPUThUWktrTWRrclJMaDlUNWdNMGM3Mm9xRml6NnlHMFhxa05fNGJwWk8xcmtJbzc4NzVSVndfQ0pVT0t1dVZMTWVwbXFiYk92cVdpODJwa3lIWUFpYS1iOQ?oc=5",
+          "pub": "Tue, 29 Dec 2026 12:31:01 GMT",
           "source": "Yahoo Finance"
         },
         {
@@ -179,29 +179,29 @@
           "source": "Benzinga"
         },
         {
-          "title": "If Wall Street Is Right, This Is Where Rocket Lab Stock Will Be at the End of 2027 - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQWRvT0JzdDRWNWJzSDZTZDJ3a19tcV9RdktsYV9JTzd3bGRlNTZvNF9mVGVtREhCVGRHbGthMXdPUThUWktrTWRrclJMaDlUNWdNMGM3Mm9xRml6NnlHMFhxa05fNGJwWk8xcmtJbzc4NzVSVndfQ0pVT0t1dVZMTWVwbXFiYk92cVdpODJwa3lIWUFpYS1iOQ?oc=5",
-          "pub": "Tue, 29 Dec 2026 12:31:01 GMT",
+          "title": "Rocket Lab Flew 26 Flawless Missions and Still Sank—The Quiet Reason I’m Still Buying - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQT0FYSExxekVZd0JicGI2VHFyaFJsMDlYU1BmNG5FcEpVWXB3d2ZwSzhnLUI1VmRDUWVROUJINDk2U29URmhPX2kzVXVaSk1EZ0pmZ2RtX1RUM3RqQTVHTVktNzFfdnFlNTNNMkxpWFhPQkVwNk42ZUQ0VUVEdEMyQjJJNDdTekhJRi1ZZ2dhQUI1MEswdEdZ?oc=5",
+          "pub": "Wed, 30 Dec 2026 15:38:50 GMT",
           "source": "Yahoo Finance"
         },
         {
-          "title": "Rocket Lab Stock Could Be Headed for a Breakout. Here’s My 2027 Price Prediction - 24/7 Wall St.",
-          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPM1pwdGh4ZUxtYUxJbnh6OW85eXUwLTF6UXlqcjB1dlJxRzZhMFJEOVdlNGxKaERkVWhhZTJIMVVuVEZ6aWhsb3padlpNR0tyVTlyWmtUdmhVTTNUYkhlalFNSTFmcGFTOERuUGRNdlFJU0NtVl9UN2cxY0ZBUy00RTBhU3lTOUhDa2JnYnNiVGRMSUNNZXNrX2RtNnFLSy16UTZJcWVmcGtsSDJTanE3LTVNOUxQMXo5UmJpOUY1dFVnYnhjdk0tbDFnQS01YWY3OFhBOEQyZHA1Y1p4cUJDZFBDYmFCbDBkLV9leTJMZGY?oc=5",
-          "pub": "Wed, 30 Dec 2026 12:17:00 GMT",
-          "source": "24/7 Wall St."
+          "title": "Rocket Lab Stock Could Be Headed for a Breakout. Here’s My 2027 Price Prediction - The Globe and Mail",
+          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQakNjZGlpMmpsWXJmbTFHSDV6ZjVRQjA5Y0F4WDVmTmxXVnpGWC1uTFNwRlE5UDhTbHF5SUstcXNiVmdIQW1jS0lxNFMwSWZVaEZxOGY0SXp4SExtWUswYXBhVVZlNzhTV05ZX1lraVZjOF9aZ2plYVdQeW93VDh6ZWNLU0wtU1N0dkVrZDU1X0JvQVY5QTZRdUM4TkpqLTBjME9JbTNyQ0I4Umo3dkh0TDJhLXRIWC1WUWlXdEVKWkJBU0RMMFQyb1FzQTRybVRxNFFWakM4SXl5WkpiTU1Odms2UHVpUEJkU3NKeWNETnoxN19VRUE?oc=5",
+          "pub": "Wed, 30 Dec 2026 12:32:47 GMT",
+          "source": "The Globe and Mail"
         }
       ]
     },
     {
       "symbol": "IREN",
-      "price": 13.555,
+      "price": 13.415,
       "prev_close": 14.119999885559082,
       "high_52w": 70.70700073242188,
       "currency": "USD",
       "yahoo_name": "IREN LIMITED",
       "exchange": "NasdaqGS",
-      "day_change_pct": -4.001415652537813,
-      "drawdown_pct": 80.82933817077534,
+      "day_change_pct": -4.992917077004412,
+      "drawdown_pct": 81.02733836672455,
       "name": "IREN",
       "news": [
         {
@@ -232,14 +232,14 @@
     },
     {
       "symbol": "MILDEF.ST",
-      "price": 307.2,
+      "price": 307.4,
       "prev_close": 308.20001220703125,
       "high_52w": 309.0,
       "currency": "SEK",
       "yahoo_name": "Mildef Group AB",
       "exchange": "Stockholm",
-      "day_change_pct": -0.3244685812534978,
-      "drawdown_pct": 0.5825242718446638,
+      "day_change_pct": -0.2595756571527551,
+      "drawdown_pct": 0.5177993527508165,
       "name": "MilDef Group",
       "news": [
         {
@@ -270,14 +270,14 @@
     },
     {
       "symbol": "IVSO.ST",
-      "price": 211.4,
+      "price": 211.8,
       "prev_close": 214.39999389648438,
       "high_52w": 332.0,
       "currency": "SEK",
       "yahoo_name": "INVISIO AB",
       "exchange": "Stockholm",
-      "day_change_pct": -1.3992509243879983,
-      "drawdown_pct": 36.325301204819276,
+      "day_change_pct": -1.2126837548977174,
+      "drawdown_pct": 36.20481927710843,
       "name": "Invisio",
       "news": [
         {
