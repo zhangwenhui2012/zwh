@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-30T19:30:42.349669+00:00",
-  "updated_at_display": "2026-12-30 19:30 UTC",
+  "updated_at": "2026-12-30T20:00:48.575418+00:00",
+  "updated_at_display": "2026-12-30 20:00 UTC",
   "quotes": [
     {
       "symbol": "NVDA",
-      "price": 135.53,
+      "price": 135.89,
       "prev_close": 140.11000061035156,
       "high_52w": 243.37,
       "currency": "USD",
       "yahoo_name": "NVIDIA Corporation",
       "exchange": "NasdaqGS",
-      "day_change_pct": -3.2688606026693456,
-      "drawdown_pct": 44.31113119940831,
+      "day_change_pct": -3.011919628840395,
+      "drawdown_pct": 44.16320828368329,
       "name": "NVIDIA",
       "news": [
         {
@@ -23,7 +23,7 @@
         {
           "title": "Nvidia Rivals Google and AMD Can Win Big From the Huang Turmoil in 2027 - Barron's",
           "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9XU3FzcjgtS3VHOHR5dDl6Z1ZZLVhZNGFWQWk5cmJxNk5mQkhnTEpRQ2ZUR1VtSFhKem12SFQxNDdhdWJZUV9BR2NTdVUySnVSQ1dNMFByQk9sb0dOaEVlYzRHdWVwMEE5aF9rR2N6d1gzUUJMQzhQUzhNOA?oc=5",
-          "pub": "Wed, 30 Dec 2026 14:58:00 GMT",
+          "pub": "Wed, 30 Dec 2026 11:05:36 GMT",
           "source": "Barron's"
         },
         {
@@ -33,23 +33,23 @@
           "source": "Yahoo Finance"
         },
         {
-          "title": "How One Trader Tried to Ride Out the Nvidia Storm - The New York Times",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE10ZDI4ZG5PeXppejBMREhNMy1OVk5pUWZWeUlXVnFtV2Z5YXhPTkIyZ1BRdmVpbkZjUFNrVVlvLVFJNERVTncycUNzc1R2elZYNEZCOW9Da3BEYXBJU0xIMkk4U3hHNDRtTjdVZmVIbTlEdV9WVDNkTWlCdlc?oc=5",
-          "pub": "Mon, 28 Dec 2026 10:01:52 GMT",
-          "source": "The New York Times"
+          "title": "Jensen Huang makes a $126 million move with his Nvidia stock - TheStreet",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNS1JERF9hemdoekliN2xQOUEwdk5saFFEZV9tZ0pKWG1XUGVIejJGcE9fSnV2OHBybl9VZUhfR2JfUzJMNDlwR3JzNkg1SFJYak93bWFyZm5oR2h3WHpmczRxTElqZmZ3d0ZtTTNKcHFDaC1lNU8xN0JXMk4zMDZTdjZwODN1T0MwbG0zSmVabVJxWHRteC1WMHhxZjdxYUtfUWJwdA?oc=5",
+          "pub": "Wed, 30 Dec 2026 12:07:00 GMT",
+          "source": "TheStreet"
         }
       ]
     },
     {
       "symbol": "META",
-      "price": 700.275,
+      "price": 700.81,
       "prev_close": 722.0700073242188,
       "high_52w": 779.8200073242188,
       "currency": "USD",
       "yahoo_name": "Meta Platforms, Inc.",
       "exchange": "NasdaqGS",
-      "day_change_pct": -3.0184064014768768,
-      "drawdown_pct": 10.20043171207674,
+      "day_change_pct": -2.9443138627239485,
+      "drawdown_pct": 10.13182613707544,
       "name": "Meta Platforms",
       "news": [
         {
@@ -80,14 +80,14 @@
     },
     {
       "symbol": "AVGO",
-      "price": 390.935,
+      "price": 392.295,
       "prev_close": 397.9800109863281,
       "high_52w": 495.0,
       "currency": "USD",
       "yahoo_name": "Broadcom Inc.",
       "exchange": "NasdaqGS",
-      "day_change_pct": -1.770192168412735,
-      "drawdown_pct": 21.02323232323232,
+      "day_change_pct": -1.428466462986104,
+      "drawdown_pct": 20.748484848484846,
       "name": "Broadcom",
       "news": [
         {
@@ -109,23 +109,23 @@
           "source": "TipRanks"
         },
         {
-          "title": "Broadcom Could Lend Oracle $15.7 Billion for OpenAI's Nvidia Rival - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSWFWR2dzUWxfYnlqcEFwM3JEODlhSDg1bnBxNW9XYU04RVZaT21oajJTQlhxM0dERjl6Sm5jOFRtWGdENExBU0RvaTFWUFFTaEkxQmtfVXdZVkhlSTFTZGZOWkhtWmk1eDQydGJRNUV1eXA2QTU5cGVpZl9TYjhZTW85SXFaOFFscnhZdVY0Z2lzTjQ0MmNjSA?oc=5",
-          "pub": "Wed, 30 Dec 2026 18:15:51 GMT",
-          "source": "Yahoo Finance"
+          "title": "Why Broadcom Bankrolling Oracle’s Chip Purchases for OpenAI Would Matter - The Globe and Mail",
+          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxONERqZFhRaWpKWFBUV2VHYkQzQm8wR2hFUzBRbjZLR2hCUzlRUXBpZ2FrRGUzT25YX3VVb241alVzN0R0N1ppOW9maGp6NFBhaHpSOW1VUVE0YlJvNW5aNGNURTZORUdRM3o3UHY2S19EbTZtZEt5ZDVZck1HMUpiSDJNVTFaY3c3TTFiQUdGZlNxZ2hGMVNKN25pY2xfX25acnEtSG9HX3NkYVFmczd5aU1kQ1lQNTBucG5rTWNNcVVJNFQ4anRLQi1tYmtsZUJwem1wZkx6endyTjFWTFBHRWJaVm5xNGVDRlVTRg?oc=5",
+          "pub": "Wed, 30 Dec 2026 13:28:47 GMT",
+          "source": "The Globe and Mail"
         }
       ]
     },
     {
       "symbol": "AMD",
-      "price": 470.305,
+      "price": 471.096,
       "prev_close": 476.95001220703125,
       "high_52w": 658.52001953125,
       "currency": "USD",
       "yahoo_name": "Advanced Micro Devices, Inc.",
       "exchange": "NasdaqGS",
-      "day_change_pct": -1.3932303253924272,
-      "drawdown_pct": 28.581518245295847,
+      "day_change_pct": -1.2273848531720293,
+      "drawdown_pct": 28.4614004088536,
       "name": "AMD",
       "news": [
         {
@@ -135,16 +135,16 @@
           "source": "The Motley Fool"
         },
         {
-          "title": "AMD Stock Has Beaten Nvidia Stock This Year. Can It Crush Its Rival Once Again in 2027? - The Motley Fool",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOeHM1eHVKSjhpLWtFM1J4U1JYd2dSeXZZNGhOSUxoUDhXTHFMejFOTjkwbHlLTS1DYmlvZ2RrV0QxTTZ2NE5zN2UzdnAyNU5XMVJfZWZEdXY4N0p4MlFUTTkxaG11NFZRTjFWN3U2aEQ0SXFkZWV2YWVnSnZuNDVtVkcyV1lfdWZNSnpMUXVQMFNEVFYwUDFKdl9EYmNRU3BSNE15Sk5kbThOR2VkODBObFN6TEV1SnowNWJENE9XbkZqdXZEWWJz?oc=5",
-          "pub": "Wed, 30 Dec 2026 19:22:00 GMT",
-          "source": "The Motley Fool"
+          "title": "AMD Stock Has Beaten Nvidia Stock This Year. Can It Crush Its Rival Once Again in 2027? - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZGcycjFlMF9zbVN4dV90RWhOd1BmeUZzeXJoYVdTUTg3SjlDMTRRSUJ3Wmh4OXdPREZDd1c5WURRamxCTWtwaHhCSVJSTFpSbjRReWdGTHh6aXAwclVpLTEwalRRZHNlb3MyZUs3a3BkNlNfWmdFdDB4RElETU5Ma29IdkpwS01zVFh1TVlYelcxSHlyT3JWak9n?oc=5",
+          "pub": "Wed, 30 Dec 2026 19:42:00 GMT",
+          "source": "Yahoo Finance"
         },
         {
-          "title": "Export Curbs To China Change The Bull Case For AMD Stock? - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbDhIenhXY1B0VDd4YXg3Zm1JY0FiTWRGOFdwN1B5ZEkzTjM3bEluem1laF94Ym10a1hQdFFqRVlkclYxSjZFdVY4NmdqTHc0NW8zRmIzRGRCdlo5SnVEUzdLZ3RnN0pYSk5wUFZ4SWQ4SkJtTWRJSFNObXhXaEZDMHVKaE9rbjcyQUUwOHVvOEVva0FsX3VNT1p3?oc=5",
-          "pub": "Tue, 29 Dec 2026 16:07:14 GMT",
-          "source": "Yahoo Finance"
+          "title": "AMD Stock Has Beaten Nvidia Stock This Year. Can It Crush Its Rival Once Again in 2027? - The Globe and Mail",
+          "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQcGxscG1iQzM2N2Y4bkd4Q2Q1aVBueGhXdVBqWmZaWDBKWGVsT0FaSkh5NTN4VnRmUkdLU0dhM1VYS2pPVVV5bld1RVg0bE5JNW9LdDVWS0tsalBLS2ZPbldnYUZjYzNaVHU2YzFGYmJheVFRdkNBUVp3SldiMzRZWVNSMjJuNXJYeWkwRlkwdHE5Mm5OaG9od1oxVUtMSzNoTktkZG96NVFjNDhpbm9ERkVsS1BHYk9BSXg4d3BVbVFCNHI5NHJPMTJpWDl5OGpJdktLeDFKeXlmZHZVZ0xLUHV1cURHZHBlNmFaRTdyNUltQU1ldzJvenMxbG9UOGFs?oc=5",
+          "pub": "Wed, 30 Dec 2026 19:55:20 GMT",
+          "source": "The Globe and Mail"
         },
         {
           "title": "Dear AMD Stock Fans, Mark Your Calendars for January 1 - Barchart.com",
@@ -156,14 +156,14 @@
     },
     {
       "symbol": "RKLB",
-      "price": 52.03,
+      "price": 52.3,
       "prev_close": 53.66999816894531,
       "high_52w": 151.0,
       "currency": "USD",
       "yahoo_name": "Rocket Lab Corporation",
       "exchange": "NasdaqGS",
-      "day_change_pct": -3.055707517974636,
-      "drawdown_pct": 65.54304635761589,
+      "day_change_pct": -2.552633157602803,
+      "drawdown_pct": 65.36423841059603,
       "name": "Rocket Lab",
       "news": [
         {
@@ -173,10 +173,10 @@
           "source": "The Motley Fool"
         },
         {
-          "title": "What Is Going on With Rocket Lab Stock on Tuesday? - Benzinga",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPb09BRHF5VURfaVhQYTM2RmIzVjB6UkpuRGF4blZyLW95NzlocFk5TWxqRXd6QjZzQVgzYm5mT2tyNG4xTEpIcVhfWkV0UTZqeGJKTk1YMVdVTE9HSmFIVzdldlJBTERvV2hmbHBHMHYwLVZDRkotb19sX29OWTQycFpLNm12VkVKWkVNQWFTTTZSTng0eTJGRkpPcTR2d25GVXJJcQ?oc=5",
-          "pub": "Tue, 29 Dec 2026 14:40:58 GMT",
-          "source": "Benzinga"
+          "title": "Rocket Lab Is Up Nearly 10-Fold Since 2023. Too Late to Buy? - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNY0hOMWhFanZyakpXbTlqeDhUV2I5eTRyVUNkMFpkN1ZSV1NjbUJMc0JYRDRXR0FydjlJR1FzaGppcHJ6WU1uNmFpX3BTcXhicU90U2FBdUd1NlRya3dQa2wtdDB1bVo3SWY4QVdaT0l6eW5IUFhEZGYzMEJROV9vLWpHVmF0NmdtZmlJYkY0SGVsY2g0?oc=5",
+          "pub": "Wed, 30 Dec 2026 18:50:02 GMT",
+          "source": "Yahoo Finance"
         },
         {
           "title": "Rocket Lab Stock Could Be Headed for a Breakout. Here’s My 2027 Price Prediction - 24/7 Wall St.",
@@ -211,10 +211,10 @@
           "source": "Yahoo Finance"
         },
         {
-          "title": "IREN Is Sliding 6% Today and Has Lost 65% This Year as Cipher and Other Data Center Stocks Fall. Can IREN Hit $20 by 2028? - 24/7 Wall St.",
-          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPNHZ5a1pnZzFaeFBiSG9QRnhfaEk3d0toZno2LWUyelRjek9ZOFRjSlpDWUZMMmU5SWJMMWgzVHUyWndnZ0ZwLWgwaml4RjB3SmNOR2F1RU5xTGFTeF9xMTVzMHk4aUNVX2xPeXk0ZEpxVXhlaHVzb3VDSHdGa0R0c1lkOXpQZHllcWREbmRHRk1sQktxV1RuVGxaZjJleUJqa3lDaENvQWgzYURRQXJBaXI4a2FBZDdKTXRIVC1JZTdMMlZQLWd1dGQ3NkdKNmcyQXktTldaQnBpaXJCWEZMV3JoMm56YmxUTnFiVEgyTjlweDA?oc=5",
-          "pub": "Wed, 30 Dec 2026 17:53:00 GMT",
-          "source": "24/7 Wall St."
+          "title": "Neocloud Stocks CRWV, NBIS, and IREN Draw Attention amid M&A Speculation - TipRanks",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPck5IMlhPeDM4RFg2aWVpdmVOR01ET3FPUjJjRUdIZ2h2VzhDQWtWQTRMS3ltLTJyOTNiUXM3Yy1tOGtTSFc3SjZOVi1JN3RrNkI0WS1WWlZ3dkJHV0dwbmNIZ1BGX0FPUEoxejlSc1JMSmhST3RyMDhBcG05bWJJSC1HT1ZzUmJRSHlJa2YtSVZkOW9lME5qVzc5OTZyY1Zi?oc=5",
+          "pub": "Wed, 30 Dec 2026 10:06:41 GMT",
+          "source": "TipRanks"
         },
         {
           "title": "Why is IREN stock sliding today? - Investing.com",
