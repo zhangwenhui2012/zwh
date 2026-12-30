@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-30T06:30:42.963335+00:00",
-  "updated_at_display": "2026-12-30 06:30 UTC",
+  "updated_at": "2026-12-30T07:00:49.247411+00:00",
+  "updated_at_display": "2026-12-30 07:00 UTC",
   "quotes": [
     {
       "symbol": "NVDA",
@@ -53,16 +53,16 @@
       "name": "Meta Platforms",
       "news": [
         {
+          "title": "Amazon, Meta, Shopify: A look at some of Wall Street analysts' favorite stocks heading into 2027 - CNBC",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPOFlhMi15QjNGNGtzc19Mck8xczQyY0c5V2F4alEzblh1Y0xHSExPb3ZiQmN2d19NX1JyODFkd0pERmxQRU5lZm45VUp6WnZuOTlkY0UwOEU4a05HUU9LRkxaemZhdzJuVTB6N1pMMW1LOGlzOHM0SV82UmVXLUZGYm52czZsbVFRdnpn?oc=5",
+          "pub": "Tue, 29 Dec 2026 11:40:59 GMT",
+          "source": "CNBC"
+        },
+        {
           "title": "Meta Platforms: 'All Your iPhone Are Belong To Us' (NASDAQ:META) - Seeking Alpha",
           "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONWx6X1VoQ3Z2SXQ0YkdNbmxkWnpzQjZxQm9SYVNFZ1dONkp1cU9NaGhRb1lva1JyR0I1dXNPOHhRNDF6OUVRc0trRnozbFZjUmRCSER2emZuY2R5Y3pkVll6bTltSmU0TFRsbHNtME56eV9qSUdRWGlTYVJMYTFtank2bzZoTXZGcWxZRm5Va0l4Zw?oc=5",
           "pub": "Tue, 29 Dec 2026 15:15:30 GMT",
           "source": "Seeking Alpha"
-        },
-        {
-          "title": "Meta Platforms (META) Registers a Bigger Fall Than the Market: Important Facts to Note - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcWRDSWNHNlhEdF9Fb042MUlfcHM4QUVyS2xOaFc0aVpHWnYtRkQ4cjM3ai11eEVUSHVNN0tTWlZjakN0Q0F0NElmeV92M215ZTY5eTl0VFNjNmpfNVFFQlo5NFpxQ0VtTTFSOWw3eV9GTHZIOWxlNUU5b05OdnlEM0xmaHlKS2NMdzluRjFxS0VyS3FvMjVDNktQaVpCWGdjRTF3?oc=5",
-          "pub": "Tue, 29 Dec 2026 21:45:04 GMT",
-          "source": "Yahoo Finance"
         },
         {
           "title": "Meta Stock Has Gained About 30% Since Nov. 20. Here's the 1 Number That Could Change My Mind About It. - The Motley Fool",
@@ -71,10 +71,10 @@
           "source": "The Motley Fool"
         },
         {
-          "title": "The Zacks Analyst Blog Highlights Anthropic, Meta Platforms, Alphabet and Microsoft - Nasdaq",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMzhlRUFVTDhzb0JkVkRSaTQ0WTJKWkRVWHgzUGh1ckZqNHN5STRQRGtTeUJHZ1pCalh1bDU2Ym9kcnZNS2dBbzZxUDZQTjYzSTg0MkZsQ0JPa2cwdFVPcTNFbnRlUjlXT3czcGs0MWNObTRxeWRIMHQ5Y19YQmJQWHJibUZ5dEhKakJzVldKVVliVlpTU2t1cHA2ekd4UDkwcndhMVVaVUhyN1hBdEE?oc=5",
-          "pub": "Tue, 29 Dec 2026 12:51:00 GMT",
-          "source": "Nasdaq"
+          "title": "Meta Is Up 13.3% in 2026 on Muse Hype. Evercore Sees $45 Billion a Year From It by 2030 - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNajNidDB1LVRVNk1hRkNkVkYySVB4b0tnZVBwZzJrdGhOcTFwbzJCbWN2dXNsTGFhYWl3a0tEZENMdndQc1NOVG8ycG1vVm5GNUhKbWRjYmtlMXFfQTNiYnBIdUczWk1fREk3Rkg0eGdQMnRMSmFKaWlTM00zVUVsR0RWYnFUNjBoY2YxMw?oc=5",
+          "pub": "Sun, 27 Dec 2026 16:37:03 GMT",
+          "source": "Yahoo Finance"
         }
       ]
     },
@@ -234,12 +234,12 @@
       "symbol": "MILDEF.ST",
       "price": 308.2,
       "prev_close": 296.8999938964844,
-      "high_52w": 308.3,
+      "high_52w": 308.4,
       "currency": "SEK",
       "yahoo_name": "Mildef Group AB",
       "exchange": "Stockholm",
       "day_change_pct": 3.8059974185972587,
-      "drawdown_pct": 0.03243593902044201,
+      "drawdown_pct": 0.06485084306095612,
       "name": "MilDef Group",
       "news": [
         {
