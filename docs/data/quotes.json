@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-30T00:30:44.557650+00:00",
-  "updated_at_display": "2026-12-30 00:30 UTC",
+  "updated_at": "2026-12-30T01:00:48.811890+00:00",
+  "updated_at_display": "2026-12-30 01:00 UTC",
   "quotes": [
     {
       "symbol": "NVDA",
       "price": 140.11,
-      "prev_close": 141.85000610351562,
+      "prev_close": 141.8300018310547,
       "high_52w": 243.37,
       "currency": "USD",
       "yahoo_name": "NVIDIA Corporation",
       "exchange": "NasdaqGS",
-      "day_change_pct": -1.226652117480936,
+      "day_change_pct": -1.212720728230342,
       "drawdown_pct": 42.42922299379545,
       "name": "NVIDIA",
       "news": [
@@ -33,22 +33,22 @@
           "source": "Yahoo Finance"
         },
         {
-          "title": "Opinion: “Nvidia Is the US Economy.” Then Washington’s Chip Curbs Hit Every Portfolio - TIKR.com",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUU9KT2pxOGs1dkVBVGlBbUI1ZDRNR19NRlZDQVhFN2xpNzcwbTB4cU5lS1FFTldQdklwWnB3SjZTZWlZTmtzR1p4VzEyejU2WXFnbXFfQnpwWmdsNnlqQm42U0pZV3NZZWtabE9sWVlwWU9WQW9GSG5DWjFFaXdiN0luR1pRU2YxY0lzRnNtRHJubEprYUhmeENRMFdNNEszdFNvVmIwMUx1UQ?oc=5",
-          "pub": "Wed, 30 Dec 2026 00:11:15 GMT",
-          "source": "TIKR.com"
+          "title": "How One Trader Tried to Ride Out the Nvidia Storm - The New York Times",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE10ZDI4ZG5PeXppejBMREhNMy1OVk5pUWZWeUlXVnFtV2Z5YXhPTkIyZ1BRdmVpbkZjUFNrVVlvLVFJNERVTncycUNzc1R2elZYNEZCOW9Da3BEYXBJU0xIMkk4U3hHNDRtTjdVZmVIbTlEdV9WVDNkTWlCdlc?oc=5",
+          "pub": "Mon, 28 Dec 2026 10:01:52 GMT",
+          "source": "The New York Times"
         }
       ]
     },
     {
       "symbol": "META",
       "price": 722.07,
-      "prev_close": 729.1099853515625,
+      "prev_close": 736.8900146484375,
       "high_52w": 779.8200073242188,
       "currency": "USD",
       "yahoo_name": "Meta Platforms, Inc.",
       "exchange": "NasdaqGS",
-      "day_change_pct": -0.9655587624640619,
+      "day_change_pct": -2.011156937105183,
       "drawdown_pct": 7.405555997771226,
       "name": "Meta Platforms",
       "news": [
@@ -81,12 +81,12 @@
     {
       "symbol": "AVGO",
       "price": 397.98,
-      "prev_close": 404.1199951171875,
+      "prev_close": 398.3800048828125,
       "high_52w": 495.0,
       "currency": "USD",
       "yahoo_name": "Broadcom Inc.",
       "exchange": "NasdaqGS",
-      "day_change_pct": -1.5193494980140725,
+      "day_change_pct": -0.10040787135643199,
       "drawdown_pct": 19.599999999999994,
       "name": "Broadcom",
       "news": [
@@ -119,12 +119,12 @@
     {
       "symbol": "AMD",
       "price": 476.95,
-      "prev_close": 484.1300048828125,
+      "prev_close": 481.1000061035156,
       "high_52w": 658.52001953125,
       "currency": "USD",
       "yahoo_name": "Advanced Micro Devices, Inc.",
       "exchange": "NasdaqGS",
-      "day_change_pct": -1.4830737220161532,
+      "day_change_pct": -0.8626077844244928,
       "drawdown_pct": 27.572437305777857,
       "name": "AMD",
       "news": [
@@ -157,12 +157,12 @@
     {
       "symbol": "RKLB",
       "price": 53.67,
-      "prev_close": 54.20500183105469,
+      "prev_close": 56.439998626708984,
       "high_52w": 151.0,
       "currency": "USD",
       "yahoo_name": "Rocket Lab Corporation",
       "exchange": "NasdaqGS",
-      "day_change_pct": -0.9869971644354358,
+      "day_change_pct": -4.907864447392353,
       "drawdown_pct": 64.45695364238411,
       "name": "Rocket Lab",
       "news": [
@@ -195,12 +195,12 @@
     {
       "symbol": "IREN",
       "price": 14.12,
-      "prev_close": 13.970000267028809,
+      "prev_close": 13.739999771118164,
       "high_52w": 70.70700073242188,
       "currency": "USD",
       "yahoo_name": "IREN LIMITED",
       "exchange": "NasdaqGS",
-      "day_change_pct": 1.073727488217816,
+      "day_change_pct": 2.765649455690716,
       "drawdown_pct": 80.03026595140892,
       "name": "IREN",
       "news": [
@@ -234,12 +234,12 @@
       "symbol": "MILDEF.ST",
       "price": 308.2,
       "prev_close": 296.8999938964844,
-      "high_52w": 308.3,
+      "high_52w": 308.4,
       "currency": "SEK",
       "yahoo_name": "Mildef Group AB",
       "exchange": "Stockholm",
       "day_change_pct": 3.8059974185972587,
-      "drawdown_pct": 0.03243593902044201,
+      "drawdown_pct": 0.06485084306095612,
       "name": "MilDef Group",
       "news": [
         {
