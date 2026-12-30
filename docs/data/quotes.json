@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-30T20:58:30.674660+00:00",
-  "updated_at_display": "2026-12-30 20:58 UTC",
+  "updated_at": "2026-12-30T21:00:50.706999+00:00",
+  "updated_at_display": "2026-12-30 21:00 UTC",
   "quotes": [
     {
       "symbol": "NVDA",
-      "price": 136.42,
+      "price": 136.67,
       "prev_close": 140.11000061035156,
       "high_52w": 243.37,
       "currency": "USD",
       "yahoo_name": "NVIDIA Corporation",
       "exchange": "NasdaqGS",
-      "day_change_pct": -2.63364541736998,
-      "drawdown_pct": 43.945432879977,
+      "day_change_pct": -2.455214185544313,
+      "drawdown_pct": 43.84270863294573,
       "name": "NVIDIA",
       "news": [
         {
@@ -42,14 +42,14 @@
     },
     {
       "symbol": "META",
-      "price": 704.925,
+      "price": 705.19,
       "prev_close": 722.0700073242188,
       "high_52w": 779.8200073242188,
       "currency": "USD",
       "yahoo_name": "Meta Platforms, Inc.",
       "exchange": "NasdaqGS",
-      "day_change_pct": -2.374424522596251,
-      "drawdown_pct": 9.604140265803718,
+      "day_change_pct": -2.337724480036373,
+      "drawdown_pct": 9.570158065102124,
       "name": "Meta Platforms",
       "news": [
         {
@@ -80,14 +80,14 @@
     },
     {
       "symbol": "AVGO",
-      "price": 393.62,
+      "price": 393.69,
       "prev_close": 397.9800109863281,
       "high_52w": 495.0,
       "currency": "USD",
       "yahoo_name": "Broadcom Inc.",
       "exchange": "NasdaqGS",
-      "day_change_pct": -1.0955351690961936,
-      "drawdown_pct": 20.48080808080808,
+      "day_change_pct": -1.077946346022766,
+      "drawdown_pct": 20.466666666666665,
       "name": "Broadcom",
       "news": [
         {
@@ -118,14 +118,14 @@
     },
     {
       "symbol": "AMD",
-      "price": 472.3,
+      "price": 473.05,
       "prev_close": 476.95001220703125,
       "high_52w": 658.52001953125,
       "currency": "USD",
       "yahoo_name": "Advanced Micro Devices, Inc.",
       "exchange": "NasdaqGS",
-      "day_change_pct": -0.9749474972259342,
-      "drawdown_pct": 28.278566179932657,
+      "day_change_pct": -0.8176983137046965,
+      "drawdown_pct": 28.164674426036722,
       "name": "AMD",
       "news": [
         {
@@ -156,14 +156,14 @@
     },
     {
       "symbol": "RKLB",
-      "price": 53.45,
+      "price": 53.46,
       "prev_close": 53.66999816894531,
       "high_52w": 151.0,
       "currency": "USD",
       "yahoo_name": "Rocket Lab Corporation",
       "exchange": "NasdaqGS",
-      "day_change_pct": -0.40990903009310264,
-      "drawdown_pct": 64.60264900662251,
+      "day_change_pct": -0.39127664637563075,
+      "drawdown_pct": 64.59602649006622,
       "name": "Rocket Lab",
       "news": [
         {
@@ -194,14 +194,14 @@
     },
     {
       "symbol": "IREN",
-      "price": 13.035,
+      "price": 13.04,
       "prev_close": 14.119999885559082,
       "high_52w": 70.70700073242188,
       "currency": "USD",
       "yahoo_name": "IREN LIMITED",
       "exchange": "NasdaqGS",
-      "day_change_pct": -7.684135229128023,
-      "drawdown_pct": 81.56476747001524,
+      "day_change_pct": -7.648724463968508,
+      "drawdown_pct": 81.55769603444563,
       "name": "IREN",
       "news": [
         {
