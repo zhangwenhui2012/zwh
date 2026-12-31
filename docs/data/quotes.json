@@ -1,30 +1,24 @@
 {
-  "updated_at": "2026-12-31T18:30:40.824907+00:00",
-  "updated_at_display": "2026-12-31 18:30 UTC",
+  "updated_at": "2026-12-31T19:00:57.751169+00:00",
+  "updated_at_display": "2026-12-31 19:00 UTC",
   "quotes": [
     {
       "symbol": "NVDA",
-      "price": 134.26,
+      "price": 134.2,
       "prev_close": 136.6699981689453,
       "high_52w": 243.37,
       "currency": "USD",
       "yahoo_name": "NVIDIA Corporation",
       "exchange": "NasdaqGS",
-      "day_change_pct": -1.7633703089438766,
-      "drawdown_pct": 44.83297037432716,
+      "day_change_pct": -1.8072716777913636,
+      "drawdown_pct": 44.85762419361466,
       "name": "NVIDIA",
       "news": [
         {
-          "title": "Prediction: Nvidia Stock Will Be Worth This Much by Year-End 2027 - The Motley Fool",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQ3lHM0M0TEJBQmd6cU9jc0lrVTJKZXBwRF82QU5JS1JsSE1OSnBiY1loYW9vQ0dLTXNzNFNhenZ5eHVLbkJtMjhSbDhSUmU3QU9QYjRYc3o0TGU5SGRsREVmOFR2QmZGNTVpRGhuVk9TRi1Ec0pwUWEtcS1Qdkc4dEdnT0ZTWTc2bW5GNWlTaklqNVBuODRCQnBEQjNPemNKSmZGTGhlakFUeDg?oc=5",
-          "pub": "Thu, 31 Dec 2026 11:30:01 GMT",
+          "title": "Prediction: Nvidia Will Be Worth This Much by Year-End 2027 - The Motley Fool",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPc2h4ZTUtZEEtaWhtRlJ0X2Z6U0JzWk95MG9aVDVVazd4dFExX0I1RThaSENUU19jZmVoZHU1UXR1Z0ZUWmlXNDFMMmMwSlpudjRsRHhZNTVnRDFMYnZfMHZBUEJfcmRpblF1am5FVFozcVl3X2hrMkJ4czZDQ0NBc25rU2poQVpGWFFuaVBRMDlPbU1t?oc=5",
+          "pub": "Wed, 30 Dec 2026 12:43:01 GMT",
           "source": "The Motley Fool"
-        },
-        {
-          "title": "Nvidia Stock Hasn’t Been So Unloved in Years. It Can Have a Better 2027. - Barron's",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdlh6RlZpLVk5SUg2Q1U5bjJ4WnJsS2hkRENuY0d1c0F5Wm5ycnJiTVphcl9uNVVKbzd3SWtraGdJMTRBV3hHY01fOUx2UEI3R2F4SzNZRmpUUzdvSTRHNlktVE9tbm5RYjZsbW9uLTNUV0xUN0NrLVVzV2ZjUGVGUjlB?oc=5",
-          "pub": "Thu, 31 Dec 2026 14:58:00 GMT",
-          "source": "Barron's"
         },
         {
           "title": "2 Things Nvidia Has to Do in 2027 to Hit Wall Street's $217 Price Target - Nasdaq",
@@ -37,19 +31,25 @@
           "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNV1VHUHJZRVlvUnFDVVB4WDVGVmVyQkxoU1BZZEhDQ1BLOENfYjRGRFY3SVREeDlQRU5lVjNYMVNFMlpUUDNKX0pQZV9PS0gwaWYyS1RKX3RUNEtFRFJsdHRXaGMyUWlQZS1Rc1Y5TFY1YUl5b0dNcFAwQzJqR3FfVnE2MDNLUE5fUERFS3FabnI?oc=5",
           "pub": "Thu, 31 Dec 2026 03:07:00 GMT",
           "source": "TheStreet"
+        },
+        {
+          "title": "Nvidia Stock Could Pay The Price For A $518 Billion Bet In 2027 - Forbes",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQ09LTzlYVXZEUkpfeDdZSk1yRDZ2eHRka2hoRFVfVVFwRnhZVUs2elYzeHZnSGxKS3Z0ZGhnQmpWdm5XS1RJZ3VFOUVmWHk3NEp2cG5qLTV4R1JmLXRGLVBJZmdKM1dPR3YtWDhYVDY4OEIwckNpT1NTSmFSTEpIcmEtdzBVblF3Z0N3ek1vb1JVTnJIZUlwenQ3azQ2QWNlUVBWMTJKemVobXZOWmpwQkF3?oc=5",
+          "pub": "Wed, 30 Dec 2026 21:00:40 GMT",
+          "source": "Forbes"
         }
       ]
     },
     {
       "symbol": "META",
-      "price": 695.29,
+      "price": 696.815,
       "prev_close": 705.1900024414062,
       "high_52w": 779.8200073242188,
       "currency": "USD",
       "yahoo_name": "Meta Platforms, Inc.",
       "exchange": "NasdaqGS",
-      "day_change_pct": -1.403877310672576,
-      "drawdown_pct": 10.839681789425352,
+      "day_change_pct": -1.1876235358430325,
+      "drawdown_pct": 10.644123841991714,
       "name": "Meta Platforms",
       "news": [
         {
@@ -80,52 +80,27 @@
     },
     {
       "symbol": "AVGO",
-      "price": 387.16,
+      "price": 386.8,
       "prev_close": 393.69000244140625,
       "high_52w": 495.0,
       "currency": "USD",
       "yahoo_name": "Broadcom Inc.",
       "exchange": "NasdaqGS",
-      "day_change_pct": -1.6586660572814775,
-      "drawdown_pct": 21.78585858585858,
+      "day_change_pct": -1.750108562239066,
+      "drawdown_pct": 21.858585858585855,
       "name": "Broadcom",
-      "news": [
-        {
-          "title": "Broadcom CEO Hock Tan Delivers Bad News for Nvidia Stock Investors. Is It Time to Sell? - The Motley Fool",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUlQwM0o1YjBkUDFJMnhmLWV6QWE0c0hmNl83YXpHN3BFRWd1S0FCMU5BVjdXOW5zUzRhOFZ5U2h5a0lyeFlQRkNqbmhIOVV3ZUMtRHg4VnlRYTVzeDdtNW1NYUF6c2Rta1p0SU9XR2o4RUdyc0xxTjRoSzZTN3AteVEyb0FBcmoyZlYxaC1qR0ZJSEVQNkVxa0VzTQ?oc=5",
-          "pub": "Tue, 29 Dec 2026 09:53:02 GMT",
-          "source": "The Motley Fool"
-        },
-        {
-          "title": "Broadcom (AVGO) and Oracle (ORCL) Stocks Rise amid Reports of a $15.7B Chip Deal - TipRanks",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNa204eTU5OXFoNTNhdkprd3VFWDdzOG5KOFBOM0Z5ZzJpM3Zad25QNjlMZ1dCSDV4ZWxyS0QzZlhhZFpOWkJHNDd4V2lQR2Rib2Y5Z1doWDNKWmM4eWQtamo5TDBmYVBSczJ6TkFMeU9BQVZJSmxzYnU3bVM2eWw5YV9TZmZqOFF3NFc2Smh5eV9fWHpSd1hrT0xraVlYMFBUUU1FUTM2M1I?oc=5",
-          "pub": "Wed, 30 Dec 2026 15:48:54 GMT",
-          "source": "TipRanks"
-        },
-        {
-          "title": "Broadcom Is Reportedly Lending Oracle Up to $15.7 Billion - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZmNhVkZGLWtDX0R3dWJqcGVIV0x3aW5SbFhuaGRlbno2X1NfTm9jbkNBZlBKZUwyQWF5V0VsTGp0NkNDZlRqck1vMnBBYnVMSzBaaFdwVUdTdXNzbUg3ZjB6OGJRNlk5czVObk4zSE5wR1ZWNm9NeWF2WTA0cHhaY3g2MnB2T1drMDVMNG5DcDBsZ0VwMUIzNGNOVGdzbUdTRVRKZQ?oc=5",
-          "pub": "Thu, 31 Dec 2026 14:52:00 GMT",
-          "source": "Yahoo Finance"
-        },
-        {
-          "title": "Michael Burry Declares Broadcom a ‘Natural Winner’ Amid Nvidia Woes. What This Means for AVGO Stock. - Barchart.com",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPSm4zMUxUMzgzVV9xaWxEWGRLaGF3MU91Y2ZxNXlTVnp2emtwdHUxeWk5OWJDVVNnUGpYNm9kZHpSNVlyM1V2WURYV04ySy1QMnl0OWJDNm9sY1JpM2V4THJqZ1FRZ1MzOUVGVjY5VmhpNjE5WUhlcWRhT1NfVGdZdGxPT0V3aE9zenQ1M2VHbkxnSUFoeGlqX0otcEpjVENVS0hqSUltX3JUaF8ySWEwemhoMTBvOTJSd3FZbUhJWHFWSkZWbXdIelVBWF9SSHp0cnZpRldEUQ?oc=5",
-          "pub": "Thu, 31 Dec 2026 14:30:03 GMT",
-          "source": "Barchart.com"
-        }
-      ]
+      "news": []
     },
     {
       "symbol": "AMD",
-      "price": 462.22,
+      "price": 461.205,
       "prev_close": 473.04998779296875,
       "high_52w": 658.52001953125,
       "currency": "USD",
       "yahoo_name": "Advanced Micro Devices, Inc.",
       "exchange": "NasdaqGS",
-      "day_change_pct": -2.2893960622420497,
-      "drawdown_pct": 29.809271352294033,
+      "day_change_pct": -2.5039611243268327,
+      "drawdown_pct": 29.963404859233204,
       "name": "AMD",
       "news": [
         {
@@ -156,14 +131,14 @@
     },
     {
       "symbol": "RKLB",
-      "price": 51.42,
+      "price": 51.345,
       "prev_close": 53.459999084472656,
       "high_52w": 151.0,
       "currency": "USD",
       "yahoo_name": "Rocket Lab Corporation",
       "exchange": "NasdaqGS",
-      "day_change_pct": -3.8159355020736765,
-      "drawdown_pct": 65.94701986754967,
+      "day_change_pct": -3.956227311434718,
+      "drawdown_pct": 65.99668874172185,
       "name": "Rocket Lab",
       "news": [
         {
@@ -194,14 +169,14 @@
     },
     {
       "symbol": "IREN",
-      "price": 12.445,
+      "price": 12.41,
       "prev_close": 13.039999961853027,
       "high_52w": 70.70700073242188,
       "currency": "USD",
       "yahoo_name": "IREN LIMITED",
       "exchange": "NasdaqGS",
-      "day_change_pct": -4.562883156392859,
-      "drawdown_pct": 82.39919686722973,
+      "day_change_pct": -4.831288065153507,
+      "drawdown_pct": 82.44869691621705,
       "name": "IREN",
       "news": [
         {
@@ -293,16 +268,16 @@
           "source": "Kalkine"
         },
         {
-          "title": "IVSO Forecast — Price Target — Prediction for 2027 - TradingView",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1keUhnMUVzX0VnclVQS3Ywd29Ka1hUdVMzRndVV01Qb2xGYllhOFlfb0IyNEk1Q2VGYWViMkJXSVZDYi1FQWdLRzZqQTFlUnVocmdGRDM5ejdhaF9mQWlhaGVDZ29rZE9hdnNzU0FzVnpPX1pENHlDbl9n?oc=5",
-          "pub": "Thu, 25 Jun 2026 19:04:11 GMT",
-          "source": "TradingView"
-        },
-        {
           "title": "INVISIO (Investment Case): US recovery lifts Q3 orders, margins lag behind - Inderes",
           "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZW9ZRndHZ3dhNnBwRENrRHNhYnlBVHh3WGxxdkxLaXhRZDhDY1lmSnc0bzg2SVVjVEtYUVRYZGdzSEV4Vm4taGpaU3R5Wi1DWDJSSTdWbi02SkJsTjEyaGtWU1A1dndKYnp6dmI0dUhwNUNJUXpFSHM2ZGNKT2swMWlRUzZXQ1VGSC0wYlhUYWhVMG5TTzlqenY3T184TkxDLXptcUR3bi0?oc=5",
           "pub": "Tue, 10 Nov 2026 08:00:00 GMT",
           "source": "Inderes"
+        },
+        {
+          "title": "IVSO Forecast — Price Target — Prediction for 2027 - TradingView",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1keUhnMUVzX0VnclVQS3Ywd29Ka1hUdVMzRndVV01Qb2xGYllhOFlfb0IyNEk1Q2VGYWViMkJXSVZDYi1FQWdLRzZqQTFlUnVocmdGRDM5ejdhaF9mQWlhaGVDZ29rZE9hdnNzU0FzVnpPX1pENHlDbl9n?oc=5",
+          "pub": "Thu, 25 Jun 2026 19:04:11 GMT",
+          "source": "TradingView"
         }
       ]
     },
