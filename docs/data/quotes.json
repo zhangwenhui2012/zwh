@@ -1,16 +1,16 @@
 {
-  "updated_at": "2027-01-01T00:30:36.798885+00:00",
-  "updated_at_display": "2027-01-01 00:30 UTC",
+  "updated_at": "2027-01-01T01:00:43.153728+00:00",
+  "updated_at_display": "2027-01-01 01:00 UTC",
   "quotes": [
     {
       "symbol": "NVDA",
       "price": 134.85,
-      "prev_close": 136.6699981689453,
+      "prev_close": 140.11000061035156,
       "high_52w": 243.37,
       "currency": "USD",
       "yahoo_name": "NVIDIA Corporation",
       "exchange": "NasdaqGS",
-      "day_change_pct": -1.3316735152769361,
+      "day_change_pct": -3.7541935532351647,
       "drawdown_pct": 44.59054115133336,
       "name": "NVIDIA",
       "news": [
@@ -21,34 +21,34 @@
           "source": "Yahoo Finance"
         },
         {
-          "title": "Prediction: Nvidia Stock Will Trade at This Price by the End of 2027 - Nasdaq",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWFpjZXNXWlpNLXZZdDF2ek1xTEc0YnhQWWxUOU5LVWFtY2N2RDdDb3JfSDJWQ2RnM1pINWVlN0RNb1RpNjZmSHhHRnJtMDZoT3gtV05ZSzJMcjUyRjhIWTZPWnEybFVJVi1MbXFDZGp3ZndBelpEd2tvNGhLdWMzN2VRREFHVDlf?oc=5",
-          "pub": "Thu, 31 Dec 2026 22:53:00 GMT",
+          "title": "SpaceX Is Reportedly Nvidia's Biggest Customer. Is That Good News or Bad News for SpaceX Stock? - Nasdaq",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVW1GZDV4QjlVUnlpME5EYkpoMkRBSXVlME1WSEVSSGtPV2tXcHozM3pIdm81TGYyeGZVd1R2Y0NVbU5ubTFocS0yNGVadlV2endSMnh2SlBxa0xiY0xST1BZMVlSUFhXaE82YzJMUkkwTTE0RVZxY3BVeXE2MVlTdWI0NGVlNGl6TmZNZEEzM0dIXzFZTjBPdjI2aGcyNnloNy1CWEFuazhvbUZYb2c?oc=5",
+          "pub": "Fri, 01 Jan 2027 00:05:00 GMT",
           "source": "Nasdaq"
         },
         {
-          "title": "Prediction: Nvidia Stock Will Trade at This Price by the End of 2027 - The Motley Fool",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZWZwU1ZXTlliU3V0UlJ6WWFqd3BrbWxvUWx4aXVIYmxmWGxtM05YRUNRNVhCN0RmVGpCQmdRcFhaNUVBbmdleWF6UVl2SUVFTmV5MmgyWXhoMUNBa3g3d0lyVUQ4Vnh4d2FoR1VfWm9yLVkyc2t4MU5NaER3T1IwdF9mN2VzSU5kM2dHLWp6SFFLaVoxc1pydVFTWDFXTmFISkVsNmRpSmVkUjlMTVdN?oc=5",
-          "pub": "Thu, 31 Dec 2026 22:33:01 GMT",
-          "source": "The Motley Fool"
+          "title": "Michael Burry sends a strong signal to Nvidia stock investors - TheStreet",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNV1VHUHJZRVlvUnFDVVB4WDVGVmVyQkxoU1BZZEhDQ1BLOENfYjRGRFY3SVREeDlQRU5lVjNYMVNFMlpUUDNKX0pQZV9PS0gwaWYyS1RKX3RUNEtFRFJsdHRXaGMyUWlQZS1Rc1Y5TFY1YUl5b0dNcFAwQzJqR3FfVnE2MDNLUE5fUERFS3FabnI?oc=5",
+          "pub": "Thu, 31 Dec 2026 03:07:00 GMT",
+          "source": "TheStreet"
         },
         {
-          "title": "META_TITLE_QUOTE - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBpVTJIYnhWcW1kNFFKTHNoajhPeE9zSW9lTElhZkZvcEo3MExtQnpIZjBRek95cWJ0XzRKMzBtMHh0Ty1SYVRESUxfRTJ4Zw?oc=5",
-          "pub": "Thu, 31 Dec 2026 00:17:40 GMT",
-          "source": "Yahoo Finance"
+          "title": "Nvidia Stock Hasn’t Been So Unloved in Years. It Can Have a Better 2027. - Barron's",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdlh6RlZpLVk5SUg2Q1U5bjJ4WnJsS2hkRENuY0d1c0F5Wm5ycnJiTVphcl9uNVVKbzd3SWtraGdJMTRBV3hHY01fOUx2UEI3R2F4SzNZRmpUUzdvSTRHNlktVE9tbm5RYjZsbW9uLTNUV0xUN0NrLVVzV2ZjUGVGUjlB?oc=5",
+          "pub": "Thu, 31 Dec 2026 14:58:00 GMT",
+          "source": "Barron's"
         }
       ]
     },
     {
       "symbol": "META",
       "price": 703.13,
-      "prev_close": 705.1900024414062,
+      "prev_close": 722.0700073242188,
       "high_52w": 779.8200073242188,
       "currency": "USD",
       "yahoo_name": "Meta Platforms, Inc.",
       "exchange": "NasdaqGS",
-      "day_change_pct": -0.29212019941780426,
+      "day_change_pct": -2.623015376916832,
       "drawdown_pct": 9.834321587537064,
       "name": "Meta Platforms",
       "news": [
@@ -59,16 +59,16 @@
           "source": "Benzinga"
         },
         {
-          "title": "Meta, IBD Stock Of The Day, Slips After AI Chief Disparages Humans - Investor's Business Daily",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeENaa3Yxb3VtZ3h0WDZZLXpCdmthMlJqQ0lnQVZreHJVemhJTEdWMnNzRXRscThHVEw0Nkcza3hXeEpIU0tiREM1U2F3T2J4M0lOVWtPWlNjSWU5MVgwajdrMjUtVFhGTHNUa2VXMWtVVmZ1cEdfSGpHeE9NblhzakxsMnp5UmhrUnRobXhJNXVEcVRpRE93a1VR?oc=5",
-          "pub": "Wed, 30 Dec 2026 21:14:00 GMT",
-          "source": "Investor's Business Daily"
-        },
-        {
           "title": "Amazon, Meta, Shopify: A look at some of Wall Street analysts' favorite stocks heading into 2027 - CNBC",
           "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPOFlhMi15QjNGNGtzc19Mck8xczQyY0c5V2F4alEzblh1Y0xHSExPb3ZiQmN2d19NX1JyODFkd0pERmxQRU5lZm45VUp6WnZuOTlkY0UwOEU4a05HUU9LRkxaemZhdzJuVTB6N1pMMW1LOGlzOHM0SV82UmVXLUZGYm52czZsbVFRdnpn?oc=5",
           "pub": "Tue, 29 Dec 2026 11:40:59 GMT",
           "source": "CNBC"
+        },
+        {
+          "title": "Meta, IBD Stock Of The Day, Slips After AI Chief Disparages Humans - Investor's Business Daily",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeENaa3Yxb3VtZ3h0WDZZLXpCdmthMlJqQ0lnQVZreHJVemhJTEdWMnNzRXRscThHVEw0Nkcza3hXeEpIU0tiREM1U2F3T2J4M0lOVWtPWlNjSWU5MVgwajdrMjUtVFhGTHNUa2VXMWtVVmZ1cEdfSGpHeE9NblhzakxsMnp5UmhrUnRobXhJNXVEcVRpRE93a1VR?oc=5",
+          "pub": "Wed, 30 Dec 2026 21:14:00 GMT",
+          "source": "Investor's Business Daily"
         },
         {
           "title": "Meta Stock Once Turned $500,000 Into $116,000 - Trefis",
@@ -81,32 +81,32 @@
     {
       "symbol": "AVGO",
       "price": 386.85,
-      "prev_close": 393.69000244140625,
+      "prev_close": 397.9800109863281,
       "high_52w": 495.0,
       "currency": "USD",
       "yahoo_name": "Broadcom Inc.",
       "exchange": "NasdaqGS",
-      "day_change_pct": -1.7374082143282874,
+      "day_change_pct": -2.796625629197858,
       "drawdown_pct": 21.848484848484844,
       "name": "Broadcom",
       "news": [
         {
-          "title": "Broadcom CEO Hock Tan Delivers Bad News for Nvidia Stock Investors. Is It Time to Sell? - The Motley Fool",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUlQwM0o1YjBkUDFJMnhmLWV6QWE0c0hmNl83YXpHN3BFRWd1S0FCMU5BVjdXOW5zUzRhOFZ5U2h5a0lyeFlQRkNqbmhIOVV3ZUMtRHg4VnlRYTVzeDdtNW1NYUF6c2Rta1p0SU9XR2o4RUdyc0xxTjRoSzZTN3AteVEyb0FBcmoyZlYxaC1qR0ZJSEVQNkVxa0VzTQ?oc=5",
-          "pub": "Tue, 29 Dec 2026 09:53:02 GMT",
+          "title": "Prediction: A $10,000 Investment in Broadcom Stock Will Be Worth This Much by Year-End 2027 - The Motley Fool",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZ2R6eUltN3ZKblZkNVlqMURwUWd5UGJ6MEVJeXVfekUydm14OVdrbTFkeWlaRndscHFTSUtoZ1hpUmFtQ2w2NjBWWXBxdjRDNEMwLTA1N0hBRTJwcWxENkRKZ0pSdkNIOFF1Mk45a3BwbGtPZjA4dTBNZEExcXVIQ19oVVR6b0Z2ME56MzJvNzZuYTdXY0padEo4WUFkOTg0R1hEMGlPaGxhQ1NIejhwS29kUHRPWm9IS2JVeC04MkM1ZE9nWVNXQzAzY0pIbnhT?oc=5",
+          "pub": "Mon, 28 Dec 2026 18:30:02 GMT",
           "source": "The Motley Fool"
         },
         {
-          "title": "Broadcom (AVGO) and Oracle (ORCL) Stocks Rise amid Reports of a $15.7B Chip Deal - TipRanks",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNa204eTU5OXFoNTNhdkprd3VFWDdzOG5KOFBOM0Z5ZzJpM3Zad25QNjlMZ1dCSDV4ZWxyS0QzZlhhZFpOWkJHNDd4V2lQR2Rib2Y5Z1doWDNKWmM4eWQtamo5TDBmYVBSczJ6TkFMeU9BQVZJSmxzYnU3bVM2eWw5YV9TZmZqOFF3NFc2Smh5eV9fWHpSd1hrT0xraVlYMFBUUU1FUTM2M1I?oc=5",
-          "pub": "Wed, 30 Dec 2026 15:48:54 GMT",
-          "source": "TipRanks"
+          "title": "Should You Buy Broadcom Stock After It Reportedly Agreed to Lend Oracle Up to $15.7 Billion? - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbkpsR0txekhSeVpLbHFiWEVIQlh6LXpKQnFQOU50c1ZVTHdLdXNUM3R2Ung5U1NENExrSzQ0N1pNdDZERWVHYjl5RzdVT0tGaWFsWWs2Q04xSVRCeEFfcUt5OFBjdWVuLXFXeWh6UXkxaWVONnV0QnhocUhkbE5wN2FES2Q0LThGbml4QnNzQ1lvbjRxQ3pBVEs2UVFEQUN2ZHhj?oc=5",
+          "pub": "Thu, 31 Dec 2026 00:52:00 GMT",
+          "source": "Yahoo Finance"
         },
         {
-          "title": "Prediction: Broadcom Will Become a $2 Trillion Company Again on This Date - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPLXFjZUxwZXAwNHFyYlhqaENnQU5ZN0FYLWw3dmpITTJBRUoyWkRKVnY2cTdiZHczSml6NEV0NFFlQlJmU2JyVDlDaU1LLVZHdmpyZUw5SnFVZ1hCNGVaNlZaZ0lOM0xGU0Zyb3dxOGJHUUY1WjNXYU5VMWdyem5FTEROS3BqNFFma0Z4a1EyX1cyUHNEbHZZSnZTanBzMXpwX19TMw?oc=5",
-          "pub": "Thu, 31 Dec 2026 12:17:25 GMT",
-          "source": "Yahoo Finance"
+          "title": "Broadcom’s Reported $15.7B Oracle Deal Locks Out Nvidia—Buy the Custom Silicon Breakout - 24/7 Wall St.",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSFJjSjlvendIMzhhR0JXQV9mdTF5ZU9LQnh6a0pZUWt1UUJRQ2N4NkpXVmdoWURUUEt3VVhRLVZwbjNEcHJHbS1OZk83dUkwUWh3dXpJZk9fUlRNbHZPeVcxMFpfWkhrUkQwb3JTMkxZQmxEUkpQRkp0bHRORG84Tzh5STBWNUgtMFhuazdRcXhQTnpTSDNlTXo3NGhHMXFBakExTzA5YjBmdlRkYVJNVFNsenhkak0wZlRoMENOdDdDazJlbVdlNA?oc=5",
+          "pub": "Thu, 31 Dec 2026 17:55:00 GMT",
+          "source": "24/7 Wall St."
         },
         {
           "title": "Why Samsung Could Be the Next Big Catalyst for Broadcom Stock - Barchart.com",
@@ -119,12 +119,12 @@
     {
       "symbol": "AMD",
       "price": 466.37,
-      "prev_close": 473.04998779296875,
+      "prev_close": 476.95001220703125,
       "high_52w": 658.52001953125,
       "currency": "USD",
       "yahoo_name": "Advanced Micro Devices, Inc.",
       "exchange": "NasdaqGS",
-      "day_change_pct": -1.4121103404176083,
+      "day_change_pct": -2.2182643749338546,
       "drawdown_pct": 29.179070314069854,
       "name": "AMD",
       "news": [
@@ -141,10 +141,10 @@
           "source": "Yahoo Finance"
         },
         {
-          "title": "AMD vs. Intel: Here’s the 1 I’d Buy Heading Into 2027 - The Globe and Mail",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOaUNoRWVJbDdxSTNjU1VCMHZFY01qcGdLaUNaR2o2WExZdTRHeTVMLVNJLXVOVDlTMS1yUVBBVFlRVGpjbS03VEFBbGVsUFFSbkVvUnpXQVVBWlBHRWNHZ1hSblc4T3ZiWFk1QnFQX1dDdWlwMjNTNGZQS1drODF5Rl9qOTdlanFEZENiZVNaUlVMVWMxODIwaHR0RzB3MU1vYlpza3FoZ2pGN3NrU2lLdE9QbHFjSmxmS09FaXl3bmFVN01QUVFLU1pRTXlzQQ?oc=5",
-          "pub": "Thu, 31 Dec 2026 20:49:29 GMT",
-          "source": "The Globe and Mail"
+          "title": "Nvidia Rivals Google and AMD Can Win Big From the Huang Turmoil in 2027 - Barron's",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9XU3FzcjgtS3VHOHR5dDl6Z1ZZLVhZNGFWQWk5cmJxNk5mQkhnTEpRQ2ZUR1VtSFhKem12SFQxNDdhdWJZUV9BR2NTdVUySnVSQ1dNMFByQk9sb0dOaEVlYzRHdWVwMEE5aF9rR2N6d1gzUUJMQzhQUzhNOA?oc=5",
+          "pub": "Wed, 30 Dec 2026 14:58:00 GMT",
+          "source": "Barron's"
         },
         {
           "title": "Dear AMD Stock Fans, Mark Your Calendars for January 1 - Barchart.com",
@@ -157,12 +157,12 @@
     {
       "symbol": "RKLB",
       "price": 51.95,
-      "prev_close": 53.459999084472656,
+      "prev_close": 53.66999816894531,
       "high_52w": 151.0,
       "currency": "USD",
       "yahoo_name": "Rocket Lab Corporation",
       "exchange": "NasdaqGS",
-      "day_change_pct": -2.8245400492556865,
+      "day_change_pct": -3.2047665877144373,
       "drawdown_pct": 65.59602649006622,
       "name": "Rocket Lab",
       "news": [
@@ -179,28 +179,28 @@
           "source": "24/7 Wall St."
         },
         {
-          "title": "$10,000 Invested in Rocket Lab Stock the Day SpaceX Went Public Is Worth This Much Today - Nasdaq",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNLWdRaXFMcnlzZlhCamdPZDNNWGFTR2dEZTNtTjhyMzhKNngwX1czd1RiV0xBd3BQaDRVUkllUExDSWJGNTRnWkNVNXBKWThOdUtoSmNVOW4zTGhCNVo5aEtueFU3RTgzSnMtVHV1bzJEZHI1U2JPb09FbGd2Ri0wbGg5YnNtSmlqbzlPYTR2dXFkZjR2bGpIc2VodnQ4VVVfb1F6cnF3?oc=5",
-          "pub": "Thu, 31 Dec 2026 12:15:00 GMT",
-          "source": "Nasdaq"
-        },
-        {
           "title": "If Wall Street Is Right, This Is Where Rocket Lab Stock Will Be at the End of 2027 - The Motley Fool",
           "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaHRkektTYnNGWkxpazhyMVFfeXpfb25VNTdubXZEajJ3M0F0anRlVm5DVUdZZ1oyMUpGaW9KQXpObk5sUmw3TklPWTRqSUdJeXhLWTRHN25OZnkzR2hmTWdKX2xIcXhTQ3VuWDliVktuUjlvUEdjV3VHNFVOLUtCLWZacE81ajhReFhBMUpGYXZsckEzc1QwX3hoREt0VWZ5c2hCaVFhYlRBOE1ydXpUSXliMGxTNHBVQWtJYzBOVzNlUQ?oc=5",
           "pub": "Tue, 29 Dec 2026 12:11:01 GMT",
           "source": "The Motley Fool"
+        },
+        {
+          "title": "$10,000 Invested in Rocket Lab Stock the Day SpaceX Went Public Is Worth This Much Today - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdXN4SFNTdjJoNE42NjEzbTZCZldmand3MUNxZWRqcnhHalVUUGdRUWI1TzlJZF9OWmtGN3cyYWFyZUs5OERaU2J6MnhaTWFNQzZJNVpscHhhaHlSVWdrTUFMeFI4Qk1BUElZdWtGYVFZeWljNy1SYTR1b3J2dmxqanJpU2d2eklEUjV6Ym54S1lNalhMOVE?oc=5",
+          "pub": "Thu, 31 Dec 2026 12:15:02 GMT",
+          "source": "Yahoo Finance"
         }
       ]
     },
     {
       "symbol": "IREN",
       "price": 12.63,
-      "prev_close": 13.039999961853027,
+      "prev_close": 14.119999885559082,
       "high_52w": 70.70700073242188,
       "currency": "USD",
       "yahoo_name": "IREN LIMITED",
       "exchange": "NasdaqGS",
-      "day_change_pct": -3.144171495800865,
+      "day_change_pct": -10.552407207049242,
       "drawdown_pct": 82.137553751154,
       "name": "IREN",
       "news": [
