@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-02T09:01:01.845500+00:00",
-  "updated_at_display": "2027-01-02 09:01 UTC",
+  "updated_at": "2027-01-02T09:30:34.569463+00:00",
+  "updated_at_display": "2027-01-02 09:30 UTC",
   "quotes": [
     {
       "symbol": "NVDA",
@@ -15,16 +15,16 @@
       "name": "NVIDIA",
       "news": [
         {
-          "title": "Jensen Huang donated $126 million in Nvidia stock in a single day, including $42 million to an unnamed donor-advised fund - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeXUxNmlvenpzSzVkZ1Znc2VQcG9VYmhnY2g0YnB0U0h3WkZuQ3BpdmZlcVFKT05XY3lYRjgtaFdlZ1dNV3hLMnR3azFNa2dfTUhtcGpKMWE1M0xTcmhoUHpFSFR1WnpHUExzMkVBVDNfMEc4dGNqZDJzcFBnV1RGcThMZ0FQRGtvcGd2Q3JUbEQ5VGNKcTRIalNsUU5YZw?oc=5",
-          "pub": "Fri, 01 Jan 2027 12:58:00 GMT",
-          "source": "Yahoo Finance"
-        },
-        {
           "title": "Prediction: Jensen Huang Will Be Out as Nvidia's CEO Again By the End of 2027 - The Motley Fool",
           "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTkhQeHQxNmYzd2NnbEhkdHRFaGJWUFpyQkU2V0E0WGFlMTdDVHZ0SnV6ekxka2hHWkZYY3JOR2Mzc2kzWWptclo1dkFiN1Z0Z1lQWTExVUtvcXJkRGI1TURKXzFSYzZTYXh3S0pwN2E3dUZZUFhqSXRKZktrb0VKN0NNQm1BVmFIbG5iaGdpcU55OEtYOVFiWlZKRlYzUTNJQlQwdW1rR2tMbWg3aldqUlJSVWFwd2h1ZzZ3?oc=5",
           "pub": "Sat, 02 Jan 2027 05:00:02 GMT",
           "source": "The Motley Fool"
+        },
+        {
+          "title": "Jensen Huang Gives Away $126 Million of Nvidia Stock in a Single Day - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQW9iRVRvTU1QLUtJQVR1ZlFyY1pfbXNKZjU4ajlXVzBQblRYN3QyU0pPMnZUYkVqYlRFU3NiSlRMdmtneDlKZHcwQ1VSdTM4WGlWVld5QXJRTzh1TVRUX2xqOURRNkNYTUo0Rk5BeTRMQ2Z3R1F3QTZzTGE1WkM1T0JxaXEtTjNCNzRPeTJmaGlkcGVYU0o4?oc=5",
+          "pub": "Wed, 30 Dec 2026 22:10:32 GMT",
+          "source": "Yahoo Finance"
         },
         {
           "title": "Nvidia Rivals Google and AMD Can Win Big From the Huang Turmoil in 2027 - Barron's",
@@ -33,10 +33,10 @@
           "source": "Barron's"
         },
         {
-          "title": "Prediction: Nvidia Stock Will Trade at This Price by the End of 2027 - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQY0k2ZEphTXJRQ0lwd0FvY2tmajl3eVlwbFpBbXEwdy0wT09pRnhEWm54RHJyNTgxbVA0Q2k2NHozdW91U0swVW5LQ2FzeHpIb1c2bE4xeHQxTTBrX1hFMGVvMWxIcHQ5eklXOVR5U05tN1VoVmVHcEtmMy1fRnczX2twTFJXNnZRTDlic1NDQTNHOXNSX0dEWHFUR2JlNFZ1X3c?oc=5",
-          "pub": "Thu, 31 Dec 2026 22:53:01 GMT",
-          "source": "Yahoo Finance"
+          "title": "Elon Musk Just Delivered Fantastic News for Nvidia Stock Investors - The Motley Fool",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMmEwUVVNQ0YtUVFNSFBKdzdWRUxuM19lSkZ6aXk4cFB3Q1lmR193WkhlaGtidG44a2RfTmMwMTd1bGZrV1lJdFQ4czRDNGdSRHpILWViMk94VGwwa2d1MDhCTnBOXy0xdUVmakdBdFUyZTVIcDBhTTJzNVVmdzFmS3REcHF6TzFNNjdLaTM5cERwN3M2T1lySl9URmw2TGx1UnhmY1lhM0RLX245RWc?oc=5",
+          "pub": "Fri, 01 Jan 2027 16:00:03 GMT",
+          "source": "The Motley Fool"
         }
       ]
     },
@@ -89,7 +89,32 @@
       "day_change_pct": -1.7374082143282874,
       "drawdown_pct": 21.848484848484844,
       "name": "Broadcom",
-      "news": []
+      "news": [
+        {
+          "title": "President Trump's Portfolio Sells Broadcom Stock and Buys an AI Stock That Could Soar More Than 60% - The Motley Fool",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQjVvaGtxNzNWb3FfRzRmTzlkc203VGt5cXBzUi1TdEYtREVQbWw4dWJDTzhmN2VFTmItcEFYRGVROHdON01UWEhLUTlJV2I4ZElHWEtEVlNtYmhNSlpVTHJVNE5FU09oRUxJbjk4RjZSdVRnNzI5QTlNeWpXYnZaMnhLdkVMWXlMTnFoNnVKSnQ2dDVoZV96aVdtX0VuNmdoMUE?oc=5",
+          "pub": "Fri, 01 Jan 2027 09:57:02 GMT",
+          "source": "The Motley Fool"
+        },
+        {
+          "title": "Broadcom's AI Business Is Growing at a 245% Pace. Is the Stock Still a Buy for 2027? - The Motley Fool",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTWJPdVU2OFNQeGdvYzlLSkw5NUEwY3Y1a3NLM2pkOTZZSTNCTlJHNVpkd1FkNnlIQVNNQXZXRW81bEVXRkpwVlpKeGhUeGU2RzZ1aE8tejVEdGRHVm1RaFNzMzVTZzVEOTZFZGxwYU43VnBsUm5FZnhlejZkbVk0Tk13NGdBUTdrX3JST3Fubklwd2hzanlVUUFwWlNfbzY4MzU0X18zd3h5YXdrOGVuUENjMXliTENYRFBNblRrX2R5Zw?oc=5",
+          "pub": "Sat, 02 Jan 2027 07:15:02 GMT",
+          "source": "The Motley Fool"
+        },
+        {
+          "title": "In 2028, Anthropic “Will Be Broadcom’s Largest Customer,” per Gil Luria. Broadcom’s Growth Now Rides on Two AI Labs - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdFctNVBLSHFHeXk5STNfSzIyU1BBd09JanA1VFE2WFRCVGNyNmZRSFJvM3F0QUxtWTdNUHprZVNiMzVwOUZSd04zSzZNaTQ5NDllTkRuYjh4OEVmUFhYNlhwNVBjanc5WUN6bEVsWnpSajMzOF9QTXRxY3AyTXJlVUZubWJfLUc1cG1SdHBnOGxFbkxBWEQ0a3U5ZTJGVGFDMG4yRUFoaw?oc=5",
+          "pub": "Thu, 31 Dec 2026 18:26:59 GMT",
+          "source": "Yahoo Finance"
+        },
+        {
+          "title": "Why Samsung Could Be the Next Big Catalyst for Broadcom Stock - Barchart.com",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPeEo0T2drMEU3dGlsdlNXVTN3SHdQMnNMVS14NlVla2hqUmRObzFncGtKSWJmOGV6MnlybHE3cmtwMFZIb1plQnYxeldSd1g0aXFMazFwVHNRZzFJXzFqUGc3VnRoZG92dUNSQjI3T0I5TFJxTFh0VnlMTXhxWFFKREZpTy1xUUR4N0ZEaWtEa1Exc1JYMVRpTDVtN1BtZXM1X0RqQ2h6Ukk?oc=5",
+          "pub": "Thu, 31 Dec 2026 16:47:58 GMT",
+          "source": "Barchart.com"
+        }
+      ]
     },
     {
       "symbol": "AMD",
@@ -142,10 +167,10 @@
       "name": "Rocket Lab",
       "news": [
         {
-          "title": "Rocket Lab's Biggest Business Isn't Rockets - The Motley Fool",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcHQ0LThjS2l4eVEtUlBSMFdlWUdsUWhkNzV5TFN4TVVnSjdxSm5QZ2dKdEktRDJ2QnNsZTJsd2tNQWVRamNBSy1mWmY2X1VpXzhKbFp4RzNQTEtCaTV1YlpyVjRqeE1KdlZYSnJRMVFpeFp3ZGRvLUFPWXZUSGdKMGUtQWgzTVFXS0Q0R0pJQQ?oc=5",
-          "pub": "Thu, 31 Dec 2026 19:48:02 GMT",
-          "source": "The Motley Fool"
+          "title": "Rocket Lab Absorbed 2.62 Million Active Subscribers and Still Bled Under $56—I Can’t Stop Buying - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNekhlcXhKS2V2TGR1Q0tLX2xIY2tlaGw3RmQ3eTZzQTQySlJzNmlHbDgydW1WN3FyVk1pMUxYQnBfNWVFX3E2MUN5eVM0NzlOYTZLYTNpWHk5N1duREF4Y0JWQ2M5cFdBeU52WUlHZUg5b0JjbXFvbUxUT3ZNYmF6OU1xLUZWRTBaQ00tcUxwUVM0RkE?oc=5",
+          "pub": "Thu, 31 Dec 2026 13:45:39 GMT",
+          "source": "Yahoo Finance"
         },
         {
           "title": "Rocket Lab (RKLB) Launch Success Keeps Valuation Questions Front And Center - Yahoo Finance",
@@ -186,9 +211,9 @@
           "source": "TipRanks"
         },
         {
-          "title": "What to Know About the M&A Rumors Impacting IREN Stock Today - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOblR5ZVV4eXp5VEItWHFoQWZncExkbzhIV19OVExyYVJ0LUJrNGxDcVdOYUQyUkNfT0hlMzRLdW11RGp6Zk1nX29fdGxMVzF6ODdzelJzQVRFREVydFNmdWhqSW52QUZpdTloTlBvWTIyTjlpY2Y1NW9kUlhYcVVpMzA5UG8xUkN0SXRDOFVnNHNKb0JkSGVpNg?oc=5",
-          "pub": "Wed, 30 Dec 2026 21:26:40 GMT",
+          "title": "IREN Co-CEO Touts Microsoft, Nvidia Wins As Bitcoin Mining Era Winds Down — So Why Are Investors Still Worried? - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObkc4QThqbEdLbktWVVhtcVJINUxIdmhJRjNQSzNaR282ZUJlZFFZaUwxRkxEaGZxREJJYU9pQi1aZk9scXc1LUQ2eGg3NjJCSnVkaVhjUUZka3NPNFhXMHg0NnBsb3pLaURTa0NPalZJcGNfeWpmRFJXbFdZSk5MeU9DX3FENWVBa1ZBbFFtcVZpNXIzY3VB?oc=5",
+          "pub": "Thu, 31 Dec 2026 05:29:00 GMT",
           "source": "Yahoo Finance"
         },
         {
@@ -198,10 +223,10 @@
           "source": "TIKR.com"
         },
         {
-          "title": "IREN Co-CEO Touts Microsoft, Nvidia Wins As Bitcoin Mining Era Winds Down — So Why Are Investors Still Worried? - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObkc4QThqbEdLbktWVVhtcVJINUxIdmhJRjNQSzNaR282ZUJlZFFZaUwxRkxEaGZxREJJYU9pQi1aZk9scXc1LUQ2eGg3NjJCSnVkaVhjUUZka3NPNFhXMHg0NnBsb3pLaURTa0NPalZJcGNfeWpmRFJXbFdZSk5MeU9DX3FENWVBa1ZBbFFtcVZpNXIzY3VB?oc=5",
-          "pub": "Thu, 31 Dec 2026 05:29:00 GMT",
-          "source": "Yahoo Finance"
+          "title": "What to Know About the M&A Rumors Impacting IREN Stock Today - Barchart.com",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdk11dExqWXJiSEE0Y0huVkhCS2tMS041Q00xNm0xOUJqZTVIeWoxb1I1WjlMcjQ5NjdLSGw1UVJ6Zzc0WWVVQTlkT3l4U04tS2VKQ0poVXdyelZnZC1LQ2g2RHkyd0lUSEpRaGtNXzFoM2hJTkp1M0ZjSXFzbkZzUFE2d2dRUWdiSUtoU01Oajl1RV9heWdqdWVPMTZYS3ZrWWlPd254Yw?oc=5",
+          "pub": "Wed, 30 Dec 2026 21:26:40 GMT",
+          "source": "Barchart.com"
         }
       ]
     },
@@ -216,7 +241,32 @@
       "day_change_pct": -0.2595756571527551,
       "drawdown_pct": 0.5177993527508165,
       "name": "MilDef Group",
-      "news": []
+      "news": [
+        {
+          "title": "MilDef Group (OM:MILDEF) Stock May Look Fully Valued On Current Earnings - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNejBRekhYeXhZSFQwNkdoSm5nV2dFdHNjcjExdTVhSkJtMUNJaXJnOWxwcndiTUxNOEU3cXVJMTBoeTN4cm50TDViUk9HUGZLcXhtaW5FbXRUOG5oVkFrN09naEZwYV90T0pKbHpxX3RjbkN3OGNsRnJOR1NqeDFrS29kYTlXLUdLdlFiUmE5Y3VqMGVNbWxocA?oc=5",
+          "pub": "Tue, 08 Dec 2026 08:00:00 GMT",
+          "source": "Yahoo Finance"
+        },
+        {
+          "title": "Making Battlefield Tech Fuels an 80% Rally for Swedish Stock - Bloomberg",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOWFZjRE0wOVJoN0E4MHI1dUJOOHZySlIzcHRjbXA2LVlnOW9FbGx4VzktajJlaXJ1S0VhRm8zMUVSWjhVekY5RGxsaWR3WWRQZ2pFdjZOQzF0Ml9yb3FJS3FycTJjZExXMy1VcmpwOVdiQjdvaEhONlh2Y28yNDVKRENpRWVoel9nV1VJU2dYMUlybTZkUFlVZEIya3VETV9sTlJ4dEVPd0t5UDFJMU9Ec0ZvRE0?oc=5",
+          "pub": "Fri, 21 Aug 2026 07:00:00 GMT",
+          "source": "Bloomberg"
+        },
+        {
+          "title": "MILDEF Forecast — Price Target — Prediction for 2027 - TradingView",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9hWW9rMkp5VFlIZmlhT1RWd3k5bVQyVTVlLXktUHJfNm43Qld6bURaV0wwTDN1ZmJwZ0c2c2FPNV8wRVYyaVRRNndDaUZOeHdPQTkwS1doZUdWQ180N051Ym91OXZxYW9YRklxUFRIcVFJOFJxbXFVSEl2dWg?oc=5",
+          "pub": "Thu, 25 Jun 2026 11:58:03 GMT",
+          "source": "TradingView"
+        },
+        {
+          "title": "MilDef Group (OM:MILDEF) Stock Forecast & Analyst Predictions - Simply Wall St",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQV9TTFBVOUxkRUxRRFd6bWdhWEs4QThCZE9mVnJzMUZFY09QaWJqM0pjUHBjTkFCRTV5NWtlbDFoSl9CY2l1VUNfbkRvcm1pdmhRVjdCTXZBbzBPX2ZNbmRqNkhEQVRwMW92b1VmRnZicEM3MjdyWTZHd3pjQm5LSFZYbWpuSjZINDk4?oc=5",
+          "pub": "Fri, 23 Oct 2026 07:00:00 GMT",
+          "source": "Simply Wall St"
+        }
+      ]
     },
     {
       "symbol": "IVSO.ST",
